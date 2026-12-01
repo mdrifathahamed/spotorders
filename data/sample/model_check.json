@@ -1,55 +1,55 @@
 {
   "best_half_life_days": 14,
   "test_days": 15,
-  "test_waits": 77,
+  "test_waits": 78,
   "models": {
     "old": {
-      "log_score": -3.771,
-      "log_score_se": 0.16,
-      "brier_10min": 0.23
+      "log_score": -3.75,
+      "log_score_se": 0.159,
+      "brier_10min": 0.228
     },
     "bucket_only": {
-      "log_score": -3.787,
-      "log_score_se": 0.118,
-      "brier_10min": 0.245
+      "log_score": -3.777,
+      "log_score_se": 0.117,
+      "brier_10min": 0.247
     },
     "bayes_hlinf": {
-      "log_score": -3.847,
-      "log_score_se": 0.098,
-      "brier_10min": 0.266
+      "log_score": -3.839,
+      "log_score_se": 0.097,
+      "brier_10min": 0.269
     },
     "bayes_hl30": {
-      "log_score": -3.837,
-      "log_score_se": 0.099,
-      "brier_10min": 0.261
+      "log_score": -3.829,
+      "log_score_se": 0.098,
+      "brier_10min": 0.263
     },
     "bayes_hl14": {
-      "log_score": -3.833,
-      "log_score_se": 0.1,
-      "brier_10min": 0.257
+      "log_score": -3.825,
+      "log_score_se": 0.099,
+      "brier_10min": 0.26
     },
     "bayes_hl7": {
-      "log_score": -3.836,
-      "log_score_se": 0.101,
-      "brier_10min": 0.255
+      "log_score": -3.828,
+      "log_score_se": 0.1,
+      "brier_10min": 0.257
     }
   },
   "alpha_now": 1000.0,
   "gamma_now": 0.0,
   "multipliers_now": {
     "weekend": {
-      "estimate": 0.731,
-      "lo95": 0.419,
-      "hi95": 1.274,
+      "estimate": 0.736,
+      "lo95": 0.423,
+      "hi95": 1.282,
       "n": 17,
       "used": false,
       "factor": 1.0
     },
     "rain": {
-      "estimate": 1.058,
-      "lo95": 0.716,
-      "hi95": 1.564,
-      "n": 647,
+      "estimate": 1.044,
+      "lo95": 0.71,
+      "hi95": 1.534,
+      "n": 831,
       "used": false,
       "factor": 1.0
     }
