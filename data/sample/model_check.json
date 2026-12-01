@@ -38,17 +38,17 @@
   "gamma_now": 0.0,
   "multipliers_now": {
     "weekend": {
-      "estimate": 0.736,
-      "lo95": 0.423,
-      "hi95": 1.282,
+      "estimate": 0.743,
+      "lo95": 0.426,
+      "hi95": 1.298,
       "n": 17,
       "used": false,
       "factor": 1.0
     },
     "rain": {
-      "estimate": 1.044,
-      "lo95": 0.71,
-      "hi95": 1.534,
+      "estimate": 1.066,
+      "lo95": 0.725,
+      "hi95": 1.569,
       "n": 831,
       "used": false,
       "factor": 1.0
