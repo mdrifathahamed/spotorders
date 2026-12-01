@@ -1,12 +1,13 @@
 time_bucket,rank_in_bucket,h3_r8,hex_lat,hex_lon,top_venue,n,raw_mean_wait_min,smoothed_wait_min,prior_wait
-afternoon,1.0,881126d00bfffff,60.21,24.97,K-Market Toukola,2,6.43,16.39,21.37
-afternoon,2.0,881126d15bfffff,60.18,24.98,Putte's Bar & Pizza Sompasaari,1,0.47,17.19,21.37
-afternoon,3.0,881126d06dfffff,60.18,24.95,McDonald's Helsinki Hakaniemi,5,16.56,18.7,21.37
-afternoon,4.0,881126d061fffff,60.19,24.96,Dust & Fry Sörnäinen,2,16.7,19.81,21.37
-afternoon,5.0,881126d067fffff,60.19,24.97,Pretty Boy Redi,2,19.9,20.88,21.37
-afternoon,6.0,881126d00dfffff,60.2,24.97,K-Supermarket Arabia,2,21.8,21.51,21.37
-afternoon,7.0,881126d06bfffff,60.19,24.96,Pizza Express Vallila,2,39.91,27.55,21.37
-afternoon,8.0,881126d04dfffff,60.2,24.93,Hesburger Helsinki Pasila Tripla,1,70.49,31.19,21.37
+afternoon,1.0,881126d00bfffff,60.21,24.97,K-Market Toukola,2,6.43,16.5,21.53
+afternoon,2.0,881126d15bfffff,60.18,24.98,Putte's Bar & Pizza Sompasaari,1,0.47,17.32,21.53
+afternoon,3.0,881126d06dfffff,60.18,24.95,McDonald's Helsinki Hakaniemi,5,16.56,18.77,21.53
+afternoon,4.0,881126d061fffff,60.19,24.96,Dust & Fry Sörnäinen,2,16.7,19.92,21.53
+afternoon,5.0,881126d067fffff,60.19,24.97,Pretty Boy Redi,2,19.9,20.99,21.53
+afternoon,6.0,881126d00dfffff,60.2,24.97,K-Supermarket Arabia,2,21.8,21.62,21.53
+afternoon,7.0,881126d009fffff,60.21,24.96,(no known venue),1,24.34,22.09,21.53
+afternoon,8.0,881126d06bfffff,60.19,24.96,Pizza Express Vallila,2,39.91,27.66,21.53
+afternoon,9.0,881126d04dfffff,60.2,24.93,Hesburger Helsinki Pasila Tripla,1,70.49,31.32,21.53
 dinner,1.0,881126d15bfffff,60.18,24.98,K-Market Nihti,3,4.13,12.78,19.26
 dinner,2.0,881126d06bfffff,60.19,24.96,Power Pizza,4,7.27,13.26,19.26
 dinner,3.0,881126d009fffff,60.21,24.96,Pizzeria Parmesan Kumpula,3,5.5,13.36,19.26
