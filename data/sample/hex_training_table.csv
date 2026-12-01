@@ -1,10 +1,10 @@
 h3_r8,time_bucket,day_type,weather_class,n_orders,n_shifts,median_wait_min,mean_distance_km,top_venue,hex_lat,hex_lon
 881126d067fffff,dinner,weekday,dry,21,12,24.57,1.64,Taco Bell Redi,60.185,24.974
 881126d06dfffff,lunch,weekday,dry,11,7,12.54,1.837,SOUP+MORE Hakaniemi,60.181,24.952
+881126d06dfffff,dinner,weekday,wet,9,3,13.825,1.301,Hesburger Helsinki Hakaniemi,60.181,24.952
 881126d00dfffff,lunch,weekday,cold_dry,9,2,3.33,1.05,K-Supermarket Arabia,60.2,24.967
 881126d06dfffff,dinner,weekday,dry,8,6,20.79,1.749,Hesburger Helsinki Hakaniemi,60.181,24.952
 881126d00dfffff,dinner,weekday,dry,7,7,16.66,1.446,K-Supermarket Arabia,60.2,24.967
-881126d06dfffff,dinner,weekday,wet,7,2,13.825,1.301,Hesburger Helsinki Hakaniemi,60.181,24.952
 881126d009fffff,dinner,weekday,dry,7,6,0.67,1.779,Pizzeria Parmesan Kumpula,60.208,24.964
 881126d00dfffff,lunch,weekday,dry,6,3,0.0,1.664,Subway Arabia,60.2,24.967
 881126d061fffff,dinner,weekday,dry,6,3,14.855,0.84,McDonald's Helsinki Teollisuuskatu,60.187,24.961
