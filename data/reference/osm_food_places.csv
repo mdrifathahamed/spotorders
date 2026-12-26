@@ -30,7 +30,7 @@ n60068035,Cafe Java,cafe,,60.169967,24.937518,Mo-Tu 09:00-21:00; We-Th 09:00-22:
 n60072062,Ravintola Lehtovaara,restaurant,,60.183509,24.915903,Tu-Fr 11:00-22:00; Sa 16:00-22:00,881126d319fffff,891126d318bffff,False,1.2,True,-1
 n60072511,Café Succès,cafe,,60.159927,24.946421,Mo-Fr 08:00-18:00; Sa 10:00-17:00; Su 12:00-17:00; Jul 01-31 Sa-Su off; PH off,881126d335fffff,891126d3353ffff,False,0.6,True,1
 n60123842,Uuno,restaurant,,60.185817,25.032055,Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-20:00,881126d1c5fffff,891126d1c57ffff,False,1.2,True,-1
-n60133792,Ateljé Finne,restaurant,,60.171079,24.928585,Mo-Th 17:00-23:00; Fr-Sa 16:00-23:00,881126d339fffff,891126d3397ffff,False,1.2,True,53
+n60133792,Ateljé Finne,restaurant,,60.171084,24.928647,Mo-Th 17:00-23:00; Fr-Sa 16:00-23:00,881126d339fffff,891126d3397ffff,False,1.2,True,53
 n60248667,McDonald's,fast_food,McDonald's,60.213689,24.880115,24/7,881126d20dfffff,891126d20cfffff,False,1.5,True,-1
 n60258042,Lentävä Lautanen,restaurant,,60.249482,25.045408,Mo-Fr 09:00-15:30,881126d081fffff,891126d0807ffff,False,1.2,True,-1
 n60324054,Kivikko Pizza & Pub,restaurant,,60.2331,25.061643,,881126d0a1fffff,891126d0a17ffff,False,1.2,False,-1
@@ -66,8 +66,8 @@ n92975181,K-Market,convenience,K-Market,60.215984,24.958084,Mo-Fr 07:00-22:00; S
 n92976777,K-Supermarket,supermarket,K-Supermarket,60.221788,24.948005,24/7,881126d059fffff,891126d058bffff,False,1.5,True,-1
 n93455942,Bistro Vilho,restaurant,,60.172137,24.945746,,881126d331fffff,891126d33abffff,False,1.2,False,-1
 n96519795,K-Market,convenience,K-Market,60.201926,25.059215,"Mo-Th 00:00-00:00, Fr 00:00-23:00, Sa 07:00-23:00, Su 09:00-24:00",881126d18bfffff,891126d18b3ffff,False,1.0,True,-1
-n96592213,King Kebab,fast_food,,60.195007,24.956583,"Mo-Th 10:00-22:30, Fr,Sa 10:00-24:00, Su 10:00-22:30",881126d06bfffff,891126d06a3ffff,True,4.5,True,3
-n96592455,Subway,fast_food,Subway,60.195114,24.956755,"Mo-Fr 09:00-23:00; Sa,Su 10:00-23:00",881126d06bfffff,891126d06a3ffff,True,4.5,True,3
+n96592213,King Kebab,fast_food,,60.194974,24.956633,"Mo-Th 10:00-22:30, Fr,Sa 10:00-24:00, Su 10:00-22:30",881126d06bfffff,891126d06a3ffff,True,4.5,True,3
+n96592455,Subway,fast_food,Subway,60.195043,24.956602,"Mo-Fr 09:00-23:00; Sa,Su 10:00-23:00",881126d06bfffff,891126d06a3ffff,True,4.5,True,3
 n96594471,Lebanese food,restaurant,,60.197219,24.951165,Mo-Fr 10:00-22:00; Sa-Su 11:00-22:00,881126d045fffff,891126d044fffff,False,1.2,True,4
 n96596257,Ravintola Sophie,restaurant,,60.208817,24.947794,Mo-Th 11:00-23:00; Fr 11:00-02:00; Sa 15:00-02:00,881126d043fffff,891126d0433ffff,False,1.2,True,-1
 n96597060,Käpygrilli,restaurant,,60.210649,24.950218,Mo-Su 10:00-02:00,881126d043fffff,891126d0423ffff,False,1.2,True,-1
@@ -86,11 +86,11 @@ n119226383,Ravintola Mashiro,restaurant,,60.193738,24.957922,"Mo-Fr 10:30-23:00;
 n119230655,Alepa,convenience,Alepa,60.191773,24.962078,Mo-Fr 06:30-23:00; Sa 08:00-23:00; Su 09:00-23:00,881126d06bfffff,891126d06abffff,False,1.0,True,-1
 n123432045,Vihreä Keidas ry,fast_food,,60.186962,24.965591,,881126d061fffff,891126d060fffff,False,1.5,False,61
 n143520127,Chico's Viikki,restaurant,,60.227259,25.00929,Mo-Fr 10:30-20:00; Sa 11:00-20:00; Su 11:00-19:00,881126d0e9fffff,891126d0167ffff,False,1.2,True,-1
-n143595896,Neste K,convenience,Neste K,60.23775,24.889009,Mo-Fr 06:00-23:00; Sa-Su 08:00-23:00,881126d219fffff,891126d218bffff,False,1.0,True,24
+n143595896,Neste,cafe,,60.23775,24.889009,Mo-Fr 06:00-21:00; Sa 08:00-21:00; Su 09:00-21:00,881126d219fffff,891126d218bffff,False,0.6,True,24
 n146456045,Fournos Cafe,cafe,Espresso House,60.16294,24.914377,,881126d301fffff,891126d300bffff,False,0.6,False,5
 n146464359,Meritähti,restaurant,,60.162667,24.914306,Mo-Th 10:00-23:00; Fr 10:00-00:00; Sa 10:00-23:00; Su 10:00-22:00,881126d301fffff,891126d300bffff,False,1.2,True,5
 n146489323,Café Cable,cafe,,60.162916,24.906159,,881126d301fffff,891126d301bffff,False,0.6,False,-1
-n146506541,Picnic Ruoholahti,cafe,,60.163545,24.915281,Mo-Fr 06:45-18:30; Sa 09:00-18:00; Su off,881126d301fffff,891126d3073ffff,False,0.6,True,5
+n146506541,Picnic Ruoholahti,cafe,,60.163545,24.915281,Mo-Fr 06:45-18:30; Sa 09:00-17:00,881126d301fffff,891126d3073ffff,False,0.6,True,5
 n146507636,Sewa,restaurant,,60.163238,24.915711,Mo-Fr 10:30-22:00; Sa 12:00-22:00; Su 12:00-21:00,881126d307fffff,891126d3073ffff,False,1.2,True,5
 n146516750,Sushi Sama,restaurant,,60.225226,24.972555,Mo-Fr 10:30-21:30; Sa 11:00-22:00; Su 12:00-21:00,881126d019fffff,891126d0567ffff,True,3.5999999999999996,True,-1
 n146517294,Everest View,restaurant,,60.225112,24.972496,Mo-Fr 11:00-24:00; Sa 12:00-24:00; Su 12:00-23:00,881126d019fffff,891126d0567ffff,False,1.2,True,-1
@@ -153,7 +153,7 @@ n249718981,Alepa,convenience,Alepa,60.186321,25.008139,Mo-Su 00:00-24:00,881126d
 n249719339,Chengdu Ravintola,restaurant,,60.18638,25.00779,"Mo,We-Fr 11:00-21:00; Sa,Su 12:00-21:00",881126d027fffff,891126d027bffff,False,1.2,True,-1
 n250225498,White Lady,restaurant,,60.195393,24.903534,Mo-Fr 16:00-22:00; Sa 14:00-22:00; Su 14:00-20:00,881126d225fffff,891126d2257ffff,False,1.2,True,-1
 n250675936,Manala,restaurant,,60.174093,24.9313,"Su-Th 14:00-23:00, Fr,Sa 14:00-24:00",881126d315fffff,891126d314bffff,False,1.2,True,11
-n256200068,UniCafe Kaivopiha,restaurant,UniCafe,60.169365,24.940814,Mo-Fr 11:00-19:45; Sa 11:30-17:00,881126d331fffff,891126d3313ffff,False,1.2,True,81
+n256200068,UniCafe Kaivopiha,restaurant,UniCafe,60.169365,24.940814,Mo-Fr 11:00-19:45; Sa 11:30-17:00,881126d331fffff,891126d3313ffff,False,1.2,True,88
 n256705026,Alepa,convenience,Alepa,60.16802,24.974994,Mo-Fr 06:30-22:00; Sa 08:00-22:00; Su 09:00-22:00,881126d15dfffff,891126d15c7ffff,False,1.0,True,-1
 n257114279,Alepa,convenience,Alepa,60.229969,24.895654,24/7,881126d21dfffff,891126d21cbffff,False,1.0,True,12
 n257114760,Ravintola Tupla Ässä,fast_food,,60.229643,24.895612,Mo-Fr 10:00-22:00; Sa-Su 11:00-22:00,881126d21dfffff,891126d21cbffff,False,1.5,True,12
@@ -179,7 +179,7 @@ n281570094,Kahvila-lähikauppa Airo,convenience,,60.177189,24.914023,Mo-Fr 08:00
 n282213859,Factory,restaurant,,60.197134,24.928244,Mo-Fr 10:30-14:00,881126d04dfffff,891126d04d3ffff,False,1.2,True,38
 n282571151,Käpylän Pizza & Kebab Palvelu,fast_food,,60.216271,24.958651,Mo-Th 10:30-23:00; Fr 10:30-01:00; Sa 11:00-01:00; Su 11:00-23:00,881126d055fffff,891126d0543ffff,False,1.5,True,-1
 n282571152,Kotipizza,fast_food,Kotipizza,60.231193,24.968264,"Mo-Th 11:00-21:00; Fr,Sa 11:00-22:00; Su 11:00-21:00",881126d053fffff,891126d0527ffff,False,1.5,True,-1
-n282612359,Napule,restaurant,,60.170147,24.941793,Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 12:00-21:00,881126d331fffff,891126d3317ffff,False,1.2,True,81
+n282612359,Napule,restaurant,,60.170147,24.941793,Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 12:00-21:00,881126d331fffff,891126d3317ffff,False,1.2,True,89
 n282958367,K-Market,convenience,K-Market,60.183922,24.918584,Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 09:00-22:00,881126d311fffff,891126d3113ffff,False,1.0,True,14
 n283089633,Ravintola Belmanni,restaurant,,60.198869,24.925567,,881126d04dfffff,891126d04d3ffff,False,1.2,False,-1
 n283300371,Bambu Sushi,restaurant,,60.187353,24.959103,Mo-Sa 11:00-02:00; Su 12:00-22:00,881126d061fffff,891126d0603ffff,False,1.2,True,61
@@ -190,7 +190,7 @@ n284350812,Alepa,convenience,Alepa,60.228029,24.926752,Mo-Sa 06:30-23:00; Su 09:
 n288130404,S-market,supermarket,S-market,60.170655,24.938688,24/7,881126d339fffff,891126d338fffff,False,1.5,True,-1
 n293903989,Hesburger,fast_food,Hesburger,60.169286,24.930415,Mo-Sa 10:30-21:00; Su 12:00-21:00,881126d339fffff,891126d3383ffff,False,1.5,True,71
 n293903991,Hesburger,fast_food,Hesburger,60.165307,24.948292,Mo-Th 10:00-21:00; Sa 11:30-05:00; PH off,881126d331fffff,891126d330bffff,False,1.5,True,-1
-n293903992,Hesburger,fast_food,Hesburger,60.170606,24.940572,Mo-Fr 10:30-22:00; Sa 11:00-22:00; Su 12:00-21:00,881126d331fffff,891126d3317ffff,False,1.5,True,81
+n293903992,Hesburger,fast_food,Hesburger,60.170606,24.940572,Mo-Fr 10:30-22:00; Sa 11:00-22:00; Su 12:00-21:00,881126d331fffff,891126d3317ffff,False,1.5,True,-1
 n294976827,Hesburger,fast_food,Hesburger,60.186336,24.947975,Mo-Th 10:00-24:00; Fr-Sa 10:00-01:00; Su 10:00-23:00,881126d069fffff,891126d069bffff,False,1.5,True,-1
 n294976829,Hesburger,fast_food,Hesburger,60.184197,24.924018,Mo-Th 10:00-22:00; Fr 10:00-23:00; Sa 11:00-23:00; Su 11:00-18:00,881126d311fffff,891126d3103ffff,False,1.5,True,15
 n294976831,Hesburger,fast_food,Hesburger,60.180141,24.950007,"Mo-Th 10:00-23:00; Fr,Sa 10:00-23:30; Su 10:00-23:00",881126d06dfffff,891126d06dbffff,True,4.5,True,60
@@ -220,18 +220,18 @@ n311101212,Ravintola Bank,restaurant,,60.166013,24.951022,Mo-Fr 11:00-14:00,8811
 n311744871,Noodle Story,restaurant,,60.166231,24.934114,Mo-Fr 11:00-21:00; Sa-Su 12:00-21:00,881126d339fffff,891126d338bffff,False,1.2,True,70
 n311747780,Teemaa,cafe,,60.166403,24.937813,Mo-Fr 10:00-19:00; Sa-Su 12:00-18:00,881126d33dfffff,891126d33c7ffff,False,0.6,True,73
 n312000736,Ravello,fast_food,,60.213064,24.943925,Mo-Th 10:00-22:00; Fr 10:00-23:00; Sa 11:00-23:00; Su 11:00-22:00,881126d04bfffff,891126d05dbffff,False,1.5,True,-1
-n312826493,K-Market,convenience,K-Market,60.199158,24.941612,Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 10:00-21:00,881126d045fffff,891126d0457ffff,False,1.0,True,21
+n312826493,K-Market Pasaati,convenience,K-Market,60.199158,24.941612,Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 10:00-21:00,881126d045fffff,891126d0457ffff,False,1.0,True,21
 n313598974,Papa's Pizza,restaurant,,60.243103,25.029479,Mo-We10:00-22:00; Th-Fr 10:00-24:00; Sa 10:00-23:00; Su 10:00-22:00,881126d08dfffff,891126d08d7ffff,False,1.2,False,-1
 n315519186,Ravintola Salpimienta,restaurant,,60.184836,24.953272,,881126d06dfffff,891126d06c7ffff,False,1.2,False,62
 n315727472,Alepa,convenience,Alepa,60.185097,24.947098,Mo-Sa 06:30-23:00; Su 09:00-23:00,881126d069fffff,891126d069bffff,False,1.0,True,-1
 n316259847,Lie Mi,restaurant,,60.181093,24.925267,Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 12:00-23:00; Su 12:00-22:00,881126d311fffff,891126d3157ffff,False,1.2,True,9
-n316414960,Burger King,fast_food,Burger King,60.170198,24.942346,24/7,881126d331fffff,891126d3317ffff,False,1.5,True,81
+n316414960,Burger King,fast_food,Burger King,60.170198,24.942346,24/7,881126d331fffff,891126d3317ffff,False,1.5,True,-1
 n316422245,Ducky Bubble Tea & More,cafe,,60.175274,24.950636,Mo-Th 11:00-20:00; Fr-Sa 11:00-21:00; Su 12:00-18:00,881126d333fffff,891126d3337ffff,False,0.6,True,20
 n316554072,Villetta,restaurant,,60.182205,24.923945,Mo-Th 15:00-22:00; Fr 15:00-23:00; Sa 12:00-23:00; Su 13:00-20:00,881126d311fffff,891126d311bffff,False,1.2,True,15
 n316561981,Alepa,convenience,Alepa,60.191738,24.942865,24/7,881126d069fffff,891126d0697ffff,False,1.0,True,-1
-n317766538,Robert's Coffee,cafe,,60.171238,24.941562,Mo-Sa 06:00-23:00; Su 07:00-21:00,881126d331fffff,891126d3317ffff,False,0.6,True,81
-n318107355,Pho Viet,restaurant,,60.169558,24.945158,Mo-Sa 10:30-22:30; Su 12:00-22:00,881126d331fffff,891126d3303ffff,False,1.2,True,82
-n319519420,Joe & The Juice,cafe,Joe & The Juice,60.169081,24.948289,"Mo-Fr 07:30-20:00, 09:00-20:00, 10:00-18:00",881126d331fffff,891126d330fffff,False,0.6,True,85
+n317766538,Robert's Coffee,cafe,,60.171238,24.941562,Mo-Sa 06:00-23:00; Su 07:00-21:00,881126d331fffff,891126d3317ffff,False,0.6,True,92
+n318107355,Pho Viet,restaurant,,60.169558,24.945158,Mo-Sa 10:30-22:30; Su 12:00-22:00,881126d331fffff,891126d3303ffff,False,1.2,True,81
+n319519420,Joe & The Juice,cafe,Joe & The Juice,60.169081,24.948289,"Mo-Fr 07:30-20:00, 09:00-20:00, 10:00-18:00",881126d331fffff,891126d330fffff,False,0.6,True,84
 n319887586,Singapore,restaurant,,60.167411,24.924412,,881126d307fffff,891126d3067ffff,False,1.2,False,-1
 n319887587,Tacoya,restaurant,,60.167267,24.92551,Tu-Th 11:00-21:00; Fr 11:00-22:00; Sa 13:00-22:00,881126d307fffff,891126d3067ffff,False,1.2,True,-1
 n319917196,Ravintola Carelia,restaurant,,60.181409,24.92701,,881126d311fffff,891126d310bffff,False,1.2,False,9
@@ -240,7 +240,7 @@ n324162327,Kanniston leipomo,bakery,,60.159268,24.936885,,881126d33dfffff,891126
 n324162328,Nerone,restaurant,,60.158701,24.934894,"Mo-Fr 10:30-22:00; Sa,Su 11:30-22:00",881126d33dfffff,891126d33dbffff,False,1.2,True,19
 n324162964,Himalaya,restaurant,,60.163658,24.945449,Mo-Fr 11:00-23:00; Sa-Su 12:00-23:00,881126d335fffff,891126d3357ffff,False,1.2,True,55
 n324163194,Ryan Thai,restaurant,,60.172344,24.947215,Mo-Su 11:00-21:00,881126d331fffff,891126d3307ffff,False,1.2,True,59
-n330177842,Persilja,restaurant,,60.157896,24.880675,Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00,881126d345fffff,891126d3447ffff,False,1.2,True,-1
+n330177842,Persilja,restaurant,,60.157896,24.880675,Mo-Th 10:30-21:00; Sa 12:00-22:00; Su 12:00-20:00; Fr 10:30-22:00,881126d345fffff,891126d3447ffff,False,1.2,True,-1
 n330264523,Ka-Shing,restaurant,,60.160668,24.886865,Mo-Fr 10:30-21:00; Sa-Su 12:00-21:00,881126d347fffff,891126d3463ffff,False,1.2,True,-1
 n331439813,Thai & China,restaurant,,60.153407,24.88138,Mo-Fr 10:30-21:00; Sa-Su 12:00-21:00,881126d345fffff,891126d344bffff,False,1.2,True,8
 n340927266,Dong Bei House,restaurant,,60.17169,24.954123,"Mo-Fr 11:00-21:00, Sa-Su 12:00-21:00",881126d333fffff,891126d333bffff,False,1.2,True,-1
@@ -251,7 +251,7 @@ n344399659,DFH Asian Market,convenience,,60.179955,24.953241,"Mo-Fr 09:30-20:00,
 n344401677,Mono sushi,restaurant,,60.188235,24.963104,Mo-Th 11:00-21:00; Fr 11:00-22:00; Su 12:00-20:00,881126d061fffff,891126d0603ffff,False,1.2,True,61
 n347379354,Le Coucou Vert,restaurant,,60.16328,24.93444,Tu-Fr 17:00-24:00; Sa 16:00-24:00,881126d33dfffff,891126d33c3ffff,False,1.2,True,29
 n354513857,Ristorante Da Vinci,restaurant,,60.180261,24.949959,Mo-Th 10:30-22:00; Fr 10:30-23:00; Sa 11:30-23:00; Su 12:00-21:00,881126d06dfffff,891126d06c3ffff,False,1.2,True,60
-n354873588,Boneless,fast_food,,60.188095,24.953289,Mo-Th 10:30-21:00; Fr 10:30-22:00; Sa 11:00-22:00; Su 12:00-20:00,881126d069fffff,891126d068fffff,False,1.5,True,62
+n354873588,Boneless,fast_food,,60.188095,24.953286,Mo-Th 10:30-21:00; Fr 10:30-22:00; Sa 11:00-22:00; Su 12:00-20:00,881126d069fffff,891126d068fffff,False,1.5,True,62
 n355150781,K-Market,convenience,K-Market,60.174207,24.954039,"Mo-Fr 07:00-23:00; Sa,Su 09:00-23:00",881126d333fffff,891126d3323ffff,True,3.0,True,20
 n356283889,Yarsa,restaurant,,60.191364,24.945149,Mo-Th 10:30-22:00; Fr 10:30-23:00; Sa 12:00-23:00; Su 12:00-22:00,881126d069fffff,891126d0697ffff,False,1.2,True,22
 n359570349,Viaporin Deli & Café,cafe,,60.148816,24.985408,Mo-Su 11:00-18:00,881126d147fffff,891126d146fffff,False,0.6,True,-1
@@ -298,7 +298,7 @@ n446883699,Kulmakahvi 48,cafe,,60.164014,24.926621,"Mo-Fr 07:00-17:30; Sa,Su 08:
 n448121524,Lidl,supermarket,Lidl,60.154546,24.880449,Mo-Sa 08:00-21:00; Su 09:00-21:00,881126d345fffff,891126d344bffff,False,1.5,True,8
 n448156822,Samovar,restaurant,,60.16867,24.952283,"""for request only""",881126d331fffff,891126d330fffff,False,1.2,True,54
 n448156823,Pizzeria Via Tribunali,restaurant,,60.168475,24.952034,Mo-Th 11:00-22:00; Fr 11:00-22:30; Sa 12:00-22:30; Su 12:00-20:00,881126d331fffff,891126d330fffff,False,1.2,True,54
-n448156834,Ravintola EMO,restaurant,,60.16624,24.947522,Mo-Fr 11:30-00:00; Sa 14:00-01:00,881126d331fffff,891126d330bffff,False,1.2,True,83
+n448156834,Ravintola EMO,restaurant,,60.16624,24.947522,Mo-Fr 11:30-00:00; Sa 14:00-01:00,881126d331fffff,891126d330bffff,False,1.2,True,82
 n456825589,Koskenranta,restaurant,,60.216104,24.985007,"""tilausravintola""",881126d01dfffff,891126d01cbffff,False,1.2,True,-1
 n461636218,Jäähallin kahvila,cafe,,60.212243,25.069742,,881126d199fffff,891126d199bffff,False,0.6,False,-1
 n462516644,K-Market,convenience,K-Market,60.212046,24.978492,Mo-Fr 06:30-23:00; Sa 08:00-23:00; Su 08:00-22:00,881126d00bfffff,891126d00abffff,True,3.0,True,-1
@@ -351,21 +351,21 @@ n600082975,Kolme Kruunua,restaurant,,60.174361,24.9589,Su 14:00-01:00; Mo-Tu 16:
 n600091160,Espresso Edge,cafe,,60.174152,24.951341,Mo-Th 08:30-17:00; Fr 08:30-15:00; Sa 11:00-16:00,881126d333fffff,891126d3333ffff,False,0.6,True,20
 n600096224,Bistro O,restaurant,,60.160512,24.959131,,881126d14bfffff,891126d14b7ffff,False,1.2,False,-1
 n600096227,S-market,supermarket,S-market,60.16122,24.930618,Mo-Sa 07:00-22:00; Su 09:00-22:00,881126d33dfffff,891126d33d3ffff,False,1.5,True,-1
-n600140089,Kellotorni,restaurant,,60.171082,24.942247,Mo-Th 10:00-24:00; Fr-Sa 10:00-02:00; Su 13:00-22:00,881126d331fffff,891126d3317ffff,False,1.2,True,81
+n600140089,Kellotorni,restaurant,,60.171082,24.942247,Mo-Th 10:00-24:00; Fr-Sa 10:00-02:00; Su 13:00-22:00,881126d331fffff,891126d3317ffff,False,1.2,True,-1
 n600388158,Daddy Greens Pizzabar,fast_food,,60.162842,24.940619,Mo-Th 16:00-22:00; Fr 11:00-01:00; Sa 12:00-01:00; Su 12:00-20:00,881126d33dfffff,891126d33cfffff,False,1.5,True,55
 n600388161,Moshi Moshi,restaurant,,60.163228,24.941745,Mo-Th 10:30-21:00; Fr 10:30-22:00; Sa 12:00-22:00; Su 12:00-21:00,881126d33dfffff,891126d33cfffff,False,1.2,True,55
-n600394446,Picnic,cafe,,60.166015,24.94755,Mo-Fr 07:00-18:00; Sa 09:30-16:00; PH off,881126d331fffff,891126d330bffff,False,0.6,True,83
+n600394446,Picnic,cafe,,60.166015,24.94755,Mo-Fr 07:00-18:00; Sa 09:30-16:00; PH off,881126d331fffff,891126d330bffff,False,0.6,True,82
 n600394447,Ravintola Olo,restaurant,,60.168097,24.954877,,881126d337fffff,891126d3377ffff,False,1.2,False,54
-n600394449,Gillet Bar & Bistro,restaurant,,60.166354,24.947913,Mo-Th 15:00-22:00; Fr-Sa 15:00-23:00,881126d331fffff,891126d330bffff,False,1.2,True,83
+n600394449,Gillet Bar & Bistro,restaurant,,60.166354,24.947913,Mo-Th 15:00-22:00; Fr-Sa 15:00-23:00,881126d331fffff,891126d330bffff,False,1.2,True,82
 n600394450,Robert’s Coffee Jugend,cafe,,60.167971,24.95045,Mo-Sa 10:00-19:00; Su 10:00-18:00,881126d331fffff,891126d330fffff,False,0.6,True,54
 n600396813,Pizza Express Kruununhaka,fast_food,,60.172147,24.956296,Mo-Th 10:00-22:00; Fr 10:00-24:00; Sa 11:00-24:00; Su 11:00-22:00,881126d333fffff,891126d332bffff,False,1.5,True,20
 n600396815,Mariankatu 18,cafe,,60.172241,24.956285,Mo-Fr 08:00-20:00; Sa 09:00-15:00; Su 10:00-15:00,881126d333fffff,891126d332bffff,False,0.6,True,20
 n600396821,Korea House,restaurant,,60.172946,24.956653,Mo-Fr 11:00-22:00; Sa 12:00-22:00,881126d333fffff,891126d3323ffff,False,1.2,True,20
 n600428205,Grotesk Restaurant & Bar,restaurant,,60.165664,24.944316,We-Th 19:00-01:00; Fr-Sa 18:00-02:00,881126d331fffff,891126d331bffff,False,1.2,True,-1
 n603743672,Ravintola Teatteri,restaurant,,60.167388,24.943983,Mo-Tu 11:00-19:00; We-Th 11:00-00:00; Fr 11:00-02:00; Sa 12:00-02:00,881126d331fffff,891126d3303ffff,False,1.2,True,-1
-n603743681,Samrat,restaurant,,60.166504,24.944716,,881126d331fffff,891126d331bffff,False,1.2,False,84
-n603743685,Manhattan Steak House,restaurant,,60.166748,24.944439,Mo-Th 10:30-23:00; Fr 10:30-24:00; Sa 12:00-24:00; Su 12:00-23:00,881126d331fffff,891126d331bffff,False,1.2,True,84
-n603743691,Ravintola Bronda,restaurant,,60.167013,24.945567,Mo-Th 11:30-22:00; Fr 11:30-00:00; Sa 14:00-02:00,881126d331fffff,891126d3303ffff,False,1.2,True,84
+n603743681,Samrat,restaurant,,60.166504,24.944716,,881126d331fffff,891126d331bffff,False,1.2,False,83
+n603743685,Manhattan Steak House,restaurant,,60.166748,24.944439,Mo-Th 10:30-23:00; Fr 10:30-24:00; Sa 12:00-24:00; Su 12:00-23:00,881126d331fffff,891126d331bffff,False,1.2,True,83
+n603743691,Ravintola Bronda,restaurant,,60.167013,24.945567,Mo-Th 11:30-22:00; Fr 11:30-00:00; Sa 14:00-02:00,881126d331fffff,891126d3303ffff,False,1.2,True,83
 n603743719,Pompier ESPA,restaurant,,60.167077,24.949307,Mo 11:00-14:00; Tu-Fr 11:00-22:00; Sa 16:00-22:00,881126d331fffff,891126d330bffff,False,1.2,True,54
 n603743752,Salutorget,restaurant,,60.16804,24.952001,Mo-Fr 11:30-22:00; Sa 12:00-22:00,881126d331fffff,891126d330fffff,False,1.2,True,54
 n603743765,Kuurna,restaurant,,60.170133,24.958475,Mo-Sa 17:00-23:00; Su off,881126d337fffff,891126d332bffff,False,1.2,True,2
@@ -386,11 +386,11 @@ n606981020,Hoku,restaurant,,60.160554,24.946355,Mo-Fr 11:00-15:00; Sa 12:00-16:0
 n606981021,Sis. Deli + Cafe,fast_food,,60.160707,24.946348,Mo-Fr 07:00-19:00; Sa-Su 09:00-16:00; PH off,881126d335fffff,891126d3353ffff,False,1.5,True,1
 n606996894,Fuji Biyori,restaurant,,60.166568,24.946026,"Mo-Th 11:00-15:00, 17:00-22:00; Fr 11:00-15:00, 17:00-22:00; Sa 12:00-22:00; Su 12:00-20:00",881126d331fffff,891126d3303ffff,False,1.2,True,-1
 n606996900,Café Strindberg,cafe,,60.167864,24.946117,Mo-Th 09:00-21:00; Fr 09:00-22:00; Sa 10:00-22:00; Su 11:00-20:00,881126d331fffff,891126d3303ffff,False,0.6,True,-1
-n606996903,Kämp Brasserie & Bar,cafe,,60.167918,24.947319,Mo-Th 11:30-22:00; Fr 11:30-23:00; Sa 12:00-23:00; Su 12:00-22:00,881126d331fffff,891126d3303ffff,False,0.6,True,88
-n606996912,Karl Fazer Café,cafe,Fazer,60.168505,24.947686,Mo-Fr 07:30-22:00; Sa 09:00-22:00; Su 10:00-20:00,881126d331fffff,891126d3303ffff,False,0.6,True,88
-n606996930,Frans & Amélie,restaurant,,60.169478,24.947214,Mo-Th 11:00-23:00; Fr 11:00-00:00; Sa 12:00-00:00; Su 13:00-19:00,881126d331fffff,891126d3307ffff,False,1.2,True,85
+n606996903,Kämp Brasserie & Bar,cafe,,60.167918,24.947319,Mo-Th 11:30-22:00; Fr 11:30-23:00; Sa 12:00-23:00; Su 12:00-22:00,881126d331fffff,891126d3303ffff,False,0.6,True,87
+n606996912,Karl Fazer Café,cafe,Fazer,60.168505,24.947686,Mo-Fr 07:30-22:00; Sa 09:00-22:00; Su 10:00-20:00,881126d331fffff,891126d3303ffff,False,0.6,True,87
+n606996930,Frans & Amélie,restaurant,,60.169478,24.947214,Mo-Th 11:00-23:00; Fr 11:00-00:00; Sa 12:00-00:00; Su 13:00-19:00,881126d331fffff,891126d3307ffff,False,1.2,True,84
 n607014800,Ego Ravintola,restaurant,,60.163948,24.946288,"Tu-Fr 11:30-14:00,17:00-24:00; Sa 14:00-24:00",881126d335fffff,891126d3357ffff,False,1.2,True,55
-n610214073,Pauli's,restaurant,,60.1697,24.947048,Mo-Fr 11:00-22:30; Sa 14:00-22:30; Su off,881126d331fffff,891126d3307ffff,False,1.2,True,85
+n610214073,Pauli's,restaurant,,60.1697,24.947048,Mo-Fr 11:00-22:30; Sa 14:00-22:30; Su off,881126d331fffff,891126d3307ffff,False,1.2,True,84
 n610391715,Bambu Sushi Konepaja,restaurant,,60.192479,24.944484,,881126d045fffff,891126d0697ffff,False,1.2,False,48
 n610392076,Maharaja (Indian restaurant),restaurant,,60.184627,24.923392,,881126d311fffff,891126d3103ffff,False,1.2,False,15
 n610392079,Megobaro,restaurant,,60.188745,24.917431,Mo-Th 15:00-22:00; Fr 15:00-23:00; Sa 13:00-23:00,881126d319fffff,891126d31bbffff,False,1.2,True,10
@@ -446,7 +446,7 @@ n806783203,Itsudemo,restaurant,,60.170493,24.934499,Mo-Fr 11:00-21:00; Sa 12:00-
 n828448381,Hot Chick,fast_food,,60.188607,24.95606,Mo-Fr 11:00-01:00; Sa 12:00-01:00; Su 12:00-22:00,881126d061fffff,891126d0617ffff,False,1.5,True,62
 n828455127,Happy Garden,restaurant,,60.188516,24.960762,,881126d061fffff,891126d0603ffff,False,1.2,False,-1
 n828456015,Saigon Bistro,restaurant,,60.186429,24.951661,Mo-Th 10:30-20:00; Fr 10:30-21:00; Sa 11:00-21:00; Su 11:30-18:00,881126d069fffff,891126d068bffff,False,1.2,True,62
-n837439208,K-Market,convenience,K-Market,60.239314,24.991699,Mo-Fr 07:00-21:00; Sa 08:00-21:00; Su 09:00-21:00,881126d2a7fffff,891126d2a6fffff,False,1.0,True,-1
+n837439208,K-Market,convenience,K-Market,60.239314,24.991699,,881126d2a7fffff,891126d2a6fffff,False,1.0,False,-1
 n875845806,Satama Bar & Bistro,restaurant,,60.192834,25.034163,,881126d1c1fffff,891126d1c03ffff,False,1.2,False,36
 n877075619,Sotto Pizzeria Munkkiniemi,restaurant,,60.199364,24.877363,"Mo,Tu 17:00-22:00; We-Su 12:00-22:00",881126d267fffff,891126d2677ffff,False,1.2,True,-1
 n894066264,Meritorppa,restaurant,,60.192669,24.872198,,881126d265fffff,891126d2643ffff,False,1.2,False,-1
@@ -465,7 +465,7 @@ n962999975,Kakkugalleria,restaurant,,60.162958,24.933526,Mo-Fr 09:00-18:00; Sa 1
 n962999980,Cafferino Oba,cafe,,60.164387,24.929243,Mo 09:00-18:00; Tu-Fr 09:00-20:00; Sa-Su 10:00-17:00,881126d307fffff,891126d306fffff,False,0.6,True,7
 n968049244,Ruokalähettiläs,cafe,,60.171342,24.931189,,881126d339fffff,891126d3397ffff,False,0.6,False,-1
 n969884623,Lounasravintola Brasserie,restaurant,,60.165712,24.96648,,881126d15dfffff,891126d15d3ffff,False,1.2,False,51
-n977338108,Picnic Melkonkatu,cafe,Picnic,60.153694,24.881259,,881126d345fffff,891126d344bffff,False,0.6,False,8
+n977338108,Picnic Melkonkatu,cafe,Picnic,60.153694,24.881259,Mo-Fr 07:30-18:00; Sa 09:00-17:00,881126d345fffff,891126d344bffff,False,0.6,True,8
 n1007190010,Ravintola Puisto (Park Hotel Käpylä),restaurant,,60.216683,24.953126,,881126d05dfffff,891126d05cfffff,False,1.2,False,-1
 n1007416273,Théhuone,cafe,,60.167125,24.935341,"Mo-Fr 10:00-19:00; Sa, Su 10:00-17:00",881126d339fffff,891126d338bffff,False,0.6,True,70
 n1007873319,Särdough,restaurant,,60.162889,24.929081,We-Th 11:00-22:00; Fr-Sa 11:00-23:00,881126d307fffff,891126d33d3ffff,False,1.2,True,7
@@ -473,7 +473,7 @@ n1007988735,UniCafe Soc&Kom,restaurant,UniCafe,60.172984,24.952711,Mo-Fr 09:00-1
 n1007988748,UniCafe Olivia,restaurant,UniCafe,60.175796,24.953215,Mo-Fr 08:30-15:00,881126d333fffff,891126d3337ffff,False,1.2,True,-1
 n1007988753,UniCafe Topelias,restaurant,UniCafe,60.171881,24.94935,Mo-Fr 09:00-15:00,881126d333fffff,891126d3307ffff,False,1.2,True,-1
 n1007988780,UniCafe Metsätalo,restaurant,UniCafe,60.172658,24.949232,Mo-Fr 08:30-15:00,881126d333fffff,891126d3333ffff,False,1.2,True,-1
-n1007988785,UniCafe Porthania,restaurant,UniCafe,60.170075,24.948912,closed,881126d331fffff,891126d3307ffff,False,1.2,True,85
+n1007988785,UniCafe Porthania,restaurant,UniCafe,60.170075,24.948912,closed,881126d331fffff,891126d3307ffff,False,1.2,True,84
 n1008002685,UniCafe Exactum,restaurant,UniCafe,60.20442,24.961769,Mo-Fr 09:00-14:00,881126d009fffff,891126d009bffff,False,1.2,True,-1
 n1011432502,Monal,restaurant,,60.163071,24.942007,Mo-Fr 10:30-22:00; Sa 12:00-22:00; Su 12:00-21:00,881126d33dfffff,891126d33cfffff,False,1.2,True,55
 n1016169245,Frendi,restaurant,,60.21029,24.886273,"Su-Th 09:00-02:00, Fr,Sa 09:00-04:00",881126d205fffff,891126d2043ffff,False,1.2,True,-1
@@ -512,24 +512,24 @@ n1309640537,Kirstin keidas,restaurant,,60.185577,24.947115,Mo-Fr 11:00-12:45,881
 n1317064120,Huili,cafe,Huili,60.192425,24.977309,,881126d063fffff,891126d062fffff,False,0.6,False,-1
 n1324788977,S-market,supermarket,S-market,60.228605,24.963235,Mo-Sa 06:30-22:00; Su 09:00-22:00,881126d053fffff,891126d0533ffff,False,1.5,True,-1
 n1367785702,McDonald's,fast_food,McDonald's,60.195453,24.890816,Mo-Fr 07:30-23:00; Sa-Su 10:00-23:00,881126d22dfffff,891126d22d3ffff,False,1.5,True,-1
-n1369465568,Casa Largo,restaurant,,60.170316,24.939098,"We,Th 12:00-24:00, Fr,Sa 12:00-02:00, Su-Tu 12:00-23:00",881126d339fffff,891126d338fffff,False,1.2,True,81
+n1369465568,Casa Largo,restaurant,,60.170316,24.939098,"We,Th 12:00-24:00, Fr,Sa 12:00-02:00, Su-Tu 12:00-23:00",881126d339fffff,891126d338fffff,False,1.2,True,-1
 n1369465571,Coffee House,cafe,Coffee House,60.170758,24.939014,Mo-Fr 09:00-19:00; Sa-Su 10:00-18:00,881126d339fffff,891126d338fffff,False,0.6,True,-1
-n1369465577,Taulu,restaurant,,60.170946,24.94218,Mo-Tu 08:00-23:00; We-Fr 08:00-00:00; Sa 09:00-00:00; Su 09:00-23:00,881126d331fffff,891126d3317ffff,False,1.2,True,81
-n1369465615,10. Kerros,restaurant,,60.170255,24.93887,"06:30-10:00, 11:00-23:00",881126d339fffff,891126d338fffff,False,1.2,True,81
+n1369465577,Taulu,restaurant,,60.170946,24.94218,Mo-Tu 08:00-23:00; We-Fr 08:00-00:00; Sa 09:00-00:00; Su 09:00-23:00,881126d331fffff,891126d3317ffff,False,1.2,True,-1
+n1369465615,10. Kerros,restaurant,,60.170255,24.93887,"06:30-10:00, 11:00-23:00",881126d339fffff,891126d338fffff,False,1.2,True,-1
 n1369465624,McDonald's,fast_food,McDonald's,60.168865,24.939384,24/7,881126d331fffff,891126d3313ffff,False,1.5,True,-1
 n1369465630,Mount Everest,restaurant,,60.172104,24.944563,Mo-Th 10:30-22:00; Fr 10:30-23:00; Sa 11:00-23:00; Su 12:00-21:00,881126d33bfffff,891126d33abffff,False,1.2,True,-1
 n1369465635,Bröner Berlin Döner,fast_food,,60.172044,24.940427,,881126d33bfffff,891126d33bbffff,False,1.5,False,-1
 n1369465663,Rautatieaseman grilli,fast_food,,60.170724,24.94293,,881126d331fffff,891126d3317ffff,False,1.5,False,-1
-n1369465671,Friends & Brgrs,fast_food,,60.169696,24.945144,Mo-Th 10:30-23:00; Fr 10:30-24:00; Sa 11:00-24:00; Su 11:00-21:00,881126d331fffff,891126d3303ffff,False,1.5,True,82
-n1369465673,Brasserie Le Havre,restaurant,,60.170075,24.93951,,881126d331fffff,891126d338fffff,False,1.2,False,81
-n1369465701,Zetor,restaurant,,60.169387,24.940811,Mo-Th 15:00-00:30; Fr-Sa 13:00-04:30; Su 13:00-22:00,881126d331fffff,891126d3317ffff,False,1.2,True,81
+n1369465671,Friends & Brgrs,fast_food,,60.169696,24.945144,Mo-Th 10:30-23:00; Fr 10:30-24:00; Sa 11:00-24:00; Su 11:00-21:00,881126d331fffff,891126d3303ffff,False,1.5,True,81
+n1369465673,Brasserie Le Havre,restaurant,,60.170075,24.93951,,881126d331fffff,891126d338fffff,False,1.2,False,-1
+n1369465701,Zetor,restaurant,,60.169387,24.940811,Mo-Th 15:00-00:30; Fr-Sa 13:00-04:30; Su 13:00-22:00,881126d331fffff,891126d3317ffff,False,1.2,True,88
 n1371731167,Bistro Manu,restaurant,,60.170316,24.932524,Mo-Th 11:00-22:00; Fr 11:00-22:30; Sa 15:00-22:30; Su off,881126d339fffff,891126d3383ffff,False,1.2,True,-1
 n1371746679,D'Wok,fast_food,,60.169207,24.935521,,881126d339fffff,891126d338fffff,False,1.5,False,77
 n1371747504,Phở Việt Vietnamese Kitchen,restaurant,,60.16781,24.937597,Mo-Sa 10:30-22:30; Su 12:00-22:00,881126d339fffff,891126d338bffff,False,1.2,True,80
 n1373165109,Ravintola Saari,restaurant,,60.152075,24.942496,,881126d323fffff,891126d322bffff,False,1.2,False,-1
 n1373215717,Uunisaari,cafe,,60.153058,24.952331,,881126d149fffff,891126d1483ffff,False,0.6,False,-1
 n1375925295,Bistro Gimis,restaurant,,60.162115,24.924249,"Mo-Fr 06:30-10:00, Sa,Su 07:30-11:30, Sa 17:00-23:00, Mo-Fr 18:00-23:00",881126d307fffff,891126d306bffff,False,1.2,True,-1
-n1376320188,Kappeli,restaurant,,60.167389,24.950305,Mo-Su 09:00-24:00,881126d331fffff,891126d330fffff,False,1.2,True,54
+n1376320188,Kappeli,restaurant,,60.167389,24.950305,Mo-Th 10:00-23:00; Fr-Sa 10:00-24:00; Su 10:00-22:00,881126d331fffff,891126d330fffff,False,1.2,True,54
 n1376356004,Arthur,restaurant,,60.172964,24.947954,"Mo-Fr 06:30-10:00,11:00-14:00; Sa,Su,PH 07:30-11:00",881126d333fffff,891126d3333ffff,False,1.2,True,-1
 n1376356022,Roasberg,cafe,,60.170444,24.945565,24/7,881126d331fffff,891126d3307ffff,False,0.6,True,-1
 n1376356025,Vapiano,restaurant,Vapiano,60.170952,24.945571,Mo-Tu 11:00-22:00; We-Fr 11:00-23:00; Sa 11:00-23:00; Su 11:00-22:00,881126d331fffff,891126d3307ffff,True,3.5999999999999996,True,57
@@ -560,7 +560,7 @@ n1378951619,Satkar,restaurant,,60.169224,24.929722,"Mo-Fr 11:00-22:00; Sa,Su 12:
 n1379054404,Taco Bell,fast_food,Taco Bell,60.16795,24.94012,Mo-Th 11:00-21:00; Fr-Sa 11:00-24:00; Su 12:00-21:00,881126d331fffff,891126d3313ffff,False,1.5,True,79
 n1379539170,Saslik,restaurant,,60.158589,24.94882,Mo-Fr 12:00-23:00; Jun 21 - Aug 13 off; PH off,881126d335fffff,891126d335bffff,False,1.2,True,-1
 n1379557486,Sea Horse,restaurant,,60.158764,24.946556,Mo-Th 10:30-24:00; Fr 10:30-01:00; Sa 12:00-01:00; Su 12:00-24:00; PH off,881126d335fffff,891126d335bffff,False,1.2,True,1
-n1380974068,Ravintola Penélope,restaurant,,60.169902,24.945648,Tu-Fr 17:00-23:00; Sa 15:00-23:00,881126d331fffff,891126d3307ffff,False,1.2,True,82
+n1380974068,Ravintola Penélope,restaurant,,60.169902,24.945648,Tu-Fr 17:00-23:00; Sa 15:00-23:00,881126d331fffff,891126d3307ffff,False,1.2,True,81
 n1380974071,Korea Bowl,restaurant,,60.16921,24.933477,,881126d339fffff,891126d3383ffff,False,1.2,False,67
 n1380976598,Ravintola Kosmos,restaurant,,60.168026,24.939735,Mo-Fr 11:30-00:00; Sa 16:00-00:00,881126d331fffff,891126d3313ffff,False,1.2,True,79
 n1380991231,Nori Sushibar,restaurant,,60.178537,24.94934,,881126d06dfffff,891126d06dbffff,False,1.2,False,65
@@ -574,18 +574,18 @@ n1382297421,Halikarnas,restaurant,,60.165008,24.926095,,881126d307fffff,891126d3
 n1382693024,KuuKuu,restaurant,,60.175208,24.924985,,881126d315fffff,891126d315bffff,False,1.2,False,-1
 n1382693032,Marocco,cafe,,60.174913,24.928263,Mo-Fr 06:30-18:00; Sa 09:00-15:00,881126d315fffff,891126d315bffff,False,0.6,True,31
 n1385407342,Levain,cafe,,60.173058,24.923157,Mo-Fr 08:00-17:00; Sa 08:30-17:00; Su 09:00-17:00,881126d303fffff,891126d302fffff,False,0.6,True,-1
-n1385680064,Alepa,convenience,Alepa,60.174808,24.921713,Mo-Sa 07:00-23:00; Su 10:00-23:00,881126d303fffff,891126d3027ffff,False,1.0,True,47
+n1385680064,Alepa Caloniuksenkatu,convenience,Alepa,60.174808,24.921713,Mo-Sa 07:00-23:00; Su 10:00-23:00,881126d303fffff,891126d3027ffff,False,1.0,True,47
 n1385777215,Tennis Club Taivallahti,cafe,,60.174893,24.914729,,881126d303fffff,891126d3037ffff,False,0.6,False,-1
 n1385895247,Flamingo Juice Bar,cafe,,60.174975,24.92748,Mo-Fr 09:00-20:00; Sa 10:00-16:00,881126d315fffff,891126d315bffff,False,0.6,True,31
 n1386457750,Kyläkauppa,convenience,,60.174778,24.927181,,881126d315fffff,891126d315bffff,False,1.0,False,31
 n1387035820,Elite,restaurant,,60.176559,24.923065,Mo-Tu 12:00-22:00; We-Fr 12:00-23:00; Sa 13:00-23:00; Su 13:00-22:00,881126d315fffff,891126d3153ffff,False,1.2,True,47
-n1387103393,Café Tin Tin Tango,cafe,,60.178671,24.925175,"Mo-We 07:00-22:00; Sa 09:00-23:00; Su 10:00-21:00; Th,Fr 07:00-23:00",881126d315fffff,891126d3157ffff,False,0.6,True,9
+n1387103393,Café Tin Tin Tango,cafe,,60.178575,24.925175,"Mo-We 07:00-22:00; Sa 09:00-23:00; Su 10:00-21:00; Th,Fr 07:00-23:00",881126d315fffff,891126d3157ffff,False,0.6,True,9
 n1387113672,Kuu,restaurant,,60.180181,24.925171,Mo-Fr 16:00-23:00; Sa 14:00-23:00; Su 16:00-23:00,881126d315fffff,891126d3157ffff,False,1.2,True,9
 n1387281666,Umeshu,restaurant,,60.17745,24.924464,,881126d315fffff,891126d3153ffff,False,1.2,False,-1
 n1387650186,Coma,restaurant,,60.174712,24.927796,,881126d315fffff,891126d315bffff,False,1.2,False,31
 n1411539807,Maison Cafe,cafe,,60.170296,24.925697,,881126d339fffff,891126d3393ffff,False,0.6,False,-1
 n1412998560,UniCafe Physicum,cafe,UniCafe,60.204898,24.962891,Mo-Th 08:00-16:30; Fr 08:00-15:00,881126d009fffff,891126d009bffff,False,0.6,True,-1
-n1418015240,Kokoro Sushi,restaurant,,60.193948,24.950846,Mo 10:45-14:00; Tu-Th 10:45-20:00; Fr 10:45-21:00; Sa 15:00-20:30; Su 15:00-20:00,881126d06bfffff,891126d06b3ffff,False,1.2,True,-1
+n1418015240,Kokoro Sushi,restaurant,,60.193948,24.950846,Mo off; Tu-Th 10:45-20:00; Fr 10:45-21:00; Sa 15:00-20:30; Su 15:00-20:00,881126d06bfffff,891126d06b3ffff,False,1.2,True,-1
 n1437295052,Ristorante Bello,restaurant,,60.229084,25.028197,Mo-Th 10:30-22:00; Fr 10:30-23:00; Sa 11:00-23:00; Su 11:00-22:00,881126d0e1fffff,891126d0e17ffff,False,1.2,True,-1
 n1438450030,K-Market,convenience,K-Market,60.195088,24.892333,Mo-Fr 07:00-22:00; Sa 09:00-22:00; Su 09:00-22:00,881126d22dfffff,891126d22d3ffff,False,1.0,True,-1
 n1455269794,K-Market,convenience,K-Market,60.18696,25.030891,Mo-Su 06:30-23:00,881126d1cdfffff,891126d1ccfffff,False,1.0,True,-1
@@ -598,7 +598,7 @@ n1513653542,Nanking,restaurant,,60.165704,24.933684,Mo-Fr 11:00-22:00; Sa-Su 12:
 n1514631250,Viinikahvila Viola,restaurant,,60.175897,24.946541,Mo-Sa 10:00-18:00,881126d33bfffff,891126d33afffff,False,1.2,True,-1
 n1516439278,K-Supermarket Fortuna,supermarket,K-Supermarket,60.197568,24.900363,Mo-Fr 07:00-22:00; Sa 08:00-21:00; Su 09:00-21:00,881126d22dfffff,891126d22cfffff,False,1.5,True,-1
 n1516439309,Alepa,convenience,Alepa,60.195077,24.901211,Mo-Fr 06:30-23:00; Su 09:00-23:00; Sa 08:00-23:00,881126d22dfffff,891126d22cfffff,False,1.0,True,-1
-n1516563402,Ravintola Hook,restaurant,,60.182834,24.926664,"Mo,Tu 16:00-22:00, We,Th 16:00-23:00, Fr 15:00-24:00, Sa 13:00-24:00, Su 13:00-22:00",881126d311fffff,891126d310bffff,False,1.2,True,15
+n1516563402,Ravintola Hook,restaurant,,60.182834,24.926664,"Mo,Tu 16:00-22:00, We,Th 16:00-23:00, Fr 15:00-24:00, Sa 13:00-24:00, Su 13:00-22:00",881126d311fffff,891126d310bffff,False,1.2,True,-1
 n1517196274,Hanami Sushi Töölö,restaurant,,60.185505,24.915895,Mo-Fr 11:00-21:00; Sa-Su 12:00-21:00,881126d319fffff,891126d318bffff,False,1.2,True,-1
 n1519800269,Kaisan Pitseria,fast_food,,60.161907,24.946555,Mo-Fr 15:00-21:00,881126d335fffff,891126d3357ffff,False,1.5,True,-1
 n1523077317,Shabu House,restaurant,,60.187666,24.96314,Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 16:00-23:00; Su 16:00-22:00,881126d061fffff,891126d0603ffff,False,1.2,True,61
@@ -621,7 +621,7 @@ n1562375024,Se,bakery,,60.163066,24.91381,Mo-Fr 07:30-18:00; Sa 09:00-16:00,8811
 n1562375061,Ravintola Il Trio,restaurant,,60.190591,24.914984,Tu-Fr 11:00-23:00; Sa 12:00-23:00,881126d31bfffff,891126d3187ffff,False,1.2,True,-1
 n1586586369,Roji,restaurant,,60.182864,24.947544,Tu-Fr 11:00-18:00; Sa-Su 12:00-18:00,881126d06dfffff,891126d06d7ffff,False,1.2,True,-1
 n1589624928,Yummy Buffet,restaurant,,60.171046,24.945991,,881126d331fffff,891126d3307ffff,False,1.2,False,57
-n1589624953,La Famiglia,restaurant,,60.168494,24.943199,"Mo-Th 11:00-22:00; Fr,Sa 11:00-23:00; Su 12:00-21:00",881126d331fffff,891126d3303ffff,False,1.2,True,81
+n1589624953,La Famiglia,restaurant,,60.168494,24.943199,"Mo-Th 11:00-22:00; Fr,Sa 11:00-23:00; Su 12:00-21:00",881126d331fffff,891126d3303ffff,False,1.2,True,-1
 n1590334306,Sunn,restaurant,,60.168913,24.951658,Mo-Tu 10:30-23:00;We-Fr 10:30-24:00; Sa 10:00-24:00; Su 10:00-22:00,881126d331fffff,891126d330fffff,False,1.2,True,54
 n1604685371,Gaijin,restaurant,,60.165897,24.941994,Mo 17:00-00:30;Tu-Fr 11:30-00:30;Sa 17:00-00:30;Su 17:00-23:00,881126d331fffff,891126d331bffff,False,1.2,True,58
 n1606508280,Kartanon Grilli,fast_food,,60.24758,24.862253,Mo-Th 10:00-22:00; Fr 10:00-02:00; Sa 11:00-02:00; Su 11:00-22:00,8808996d67fffff,8908996d66bffff,False,1.5,True,13
@@ -645,7 +645,7 @@ n1686189018,Bon Temps Cafe,cafe,,60.193367,24.906143,Sep-May Tu-Fr 08:00-17:30; 
 n1691755412,Ravintola Meelom,restaurant,,60.213258,24.957376,"Mo-Fr 11:00-20:00; Sa,Su 12:00-20:00",881126d055fffff,891126d055bffff,True,3.5999999999999996,True,-1
 n1692159975,Lassilan Pizzapalvelu,restaurant,,60.229825,24.881516,,881126d20bfffff,891126d256bffff,False,1.2,False,-1
 n1734300492,Tuk Tuk,restaurant,,60.188481,24.956442,"Mo-Fr 11:00-21:00; Sa,Su 12:00-21:00",881126d061fffff,891126d0617ffff,False,1.2,True,62
-n1749881063,Tapas BarCelona,restaurant,,60.168201,24.945006,,881126d331fffff,891126d3303ffff,False,1.2,False,81
+n1749881063,Tapas BarCelona,restaurant,,60.168201,24.945006,,881126d331fffff,891126d3303ffff,False,1.2,False,-1
 n1772361176,Ravintola Caruzello,restaurant,,60.1888,24.939325,,881126d313fffff,891126d312bffff,False,1.2,False,32
 n1772934859,Minikauppa,convenience,,60.163907,25.046653,Mo-Su 12:00-21:00,881126d133fffff,891126d1337ffff,False,1.0,True,-1
 n1776352373,Lazy Fox,restaurant,,60.187287,24.954706,Mo-Tu 08:00-15:00; We-Th 08:00-23:00; Fr-Sa 08:00-02:00; Su 09:00-15:00,881126d061fffff,891126d0613ffff,False,1.2,True,62
@@ -661,7 +661,7 @@ n1859051552,Fat Tony's,restaurant,,60.192178,24.952955,"Mo-We 11:00-24:00, Th,Fr
 n1859059766,Lounasravintola Gusto,restaurant,,60.198788,24.96476,Mo-Fr 10:30-14:00,881126d00dfffff,891126d00dbffff,False,1.2,True,-1
 n1861218120,The Saigonese,restaurant,,60.167117,24.926584,Mo-Fr 11:00-20:00; Sa-Su 12:00-19:00,881126d307fffff,891126d3067ffff,False,1.2,True,-1
 n1873095204,Kahvila-Ravintola Nuppu,restaurant,,60.189127,24.947996,Mo-Tu 11:00-22:00; We-Fr 11:00-24:00; Sa 16:00-24:00; Su off,881126d069fffff,891126d0683ffff,False,1.2,True,-1
-n1876042175,K-Market,convenience,K-Market,60.170608,24.940663,Su 10:00-22:00; Mo-Fr 06:30-22:00; Sa 07:00-22:00,881126d331fffff,891126d3317ffff,False,1.0,True,81
+n1876042175,K-Market,convenience,K-Market,60.170608,24.940663,Su 10:00-22:00; Mo-Fr 06:30-22:00; Sa 07:00-22:00,881126d331fffff,891126d3317ffff,False,1.0,True,-1
 n1883067129,Ravintola Hurlumhei,restaurant,,60.188301,24.943028,,881126d069fffff,891126d0693ffff,False,1.2,False,50
 n1886663850,Hesburger,fast_food,Hesburger,60.224209,25.075251,Mo-Fr 09:30-22:00; Sa 10:00-22:00; Su 11:30-21:00,881126d0a7fffff,891126d0a7bffff,False,1.5,True,34
 n1886663858,Mega Pizza & Kebab,fast_food,,60.224455,25.075074,Mo-Su 10:00-22:00,881126d0a7fffff,891126d0a7bffff,False,1.5,True,34
@@ -671,10 +671,10 @@ n1926794659,Lintsi Cafe,cafe,,60.191589,24.941762,"Mo-Fr 07:30-18:00; Sa 10:00-1
 n1965371224,,cafe,,60.189624,24.93158,,881126d313fffff,891126d3133ffff,False,0.6,False,-1
 n1972086284,Alepa,convenience,Alepa,60.164124,24.922841,Mo-Sa 07:00-23:00; Su 09:00-23:00,881126d307fffff,891126d3063ffff,False,1.0,True,-1
 n1975276944,BLINIt,restaurant,,60.187937,24.945188,Mo-Fr 13:00-22:00; Sa-Su 12:00-22:00,881126d069fffff,891126d0693ffff,False,1.2,True,50
-n1985595324,Roberts Coffee Citykäytävä,cafe,,60.169201,24.941689,Mo-Th 07:00-21:00; Fr 07:00-22:00; Sa 08:00-22:00; Su 09:00-21:00,881126d331fffff,891126d3317ffff,False,0.6,True,81
-n1985596203,La Torrefazione,cafe,,60.168735,24.943798,Mo-Fr 07:30-19:00; Sa 10:00-18:00; Su 11:00-17:00,881126d331fffff,891126d3303ffff,False,0.6,True,81
+n1985595324,Roberts Coffee Citykäytävä,cafe,,60.169201,24.941689,Mo-Th 07:00-21:00; Fr 07:00-22:00; Sa 08:00-22:00; Su 09:00-21:00,881126d331fffff,891126d3317ffff,False,0.6,True,90
+n1985596203,La Torrefazione,cafe,,60.168735,24.943798,Mo-Fr 07:30-19:00; Sa 10:00-18:00; Su 11:00-17:00,881126d331fffff,891126d3303ffff,False,0.6,True,-1
 n1985596326,Amarillo,restaurant,Amarillo,60.168713,24.944955,"Mo-We 11:00-24:00; Th,Fr 00:00-02:00,11:00-24:00; Sa 00:00-03:00,11:00-24:00; Su 00:00-03:00,11:00-22:00",881126d331fffff,891126d3303ffff,False,1.2,True,-1
-n1985598534,Brasserie Lionne,restaurant,,60.167826,24.944593,Mo-Fr 08:00-23:00; Sa 09:00-24:00; Su 10:00-22:00,881126d331fffff,891126d3303ffff,False,1.2,True,81
+n1985598534,Brasserie Lionne,restaurant,,60.167826,24.944593,Mo-Fr 08:00-23:00; Sa 09:00-24:00; Su 10:00-22:00,881126d331fffff,891126d3303ffff,False,1.2,True,-1
 n1989400694,Pihlajiston Pizzeria,fast_food,,60.231168,24.999307,Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 11:00-22:00,881126d013fffff,891126d0133ffff,False,1.5,True,-1
 n2000244389,Sushi Wagocoro,restaurant,,60.180684,24.925227,,881126d315fffff,891126d3157ffff,False,1.2,False,9
 n2002425876,DesignCafe Helsinki,cafe,,60.194046,24.955645,Mo-Fr 08:00-15:00,881126d06bfffff,891126d06a3ffff,False,0.6,True,3
@@ -720,8 +720,8 @@ n2212007020,Dai Ga Log,restaurant,,60.194835,25.028471,,881126d1c1fffff,891126d1
 n2213149019,Hermannin Pizza,fast_food,,60.194755,24.966534,,881126d063fffff,891126d0637ffff,False,1.5,False,-1
 n2213149021,Palema,restaurant,,60.189895,24.971392,,881126d063fffff,891126d062bffff,False,1.2,False,27
 n2222510493,Beard Park Cafe,cafe,,60.184322,24.951897,Mo-Fr 09:00-19:00; Sa-Su 09:30-18:00,881126d06dfffff,891126d06c7ffff,False,0.6,True,-1
-n2225393048,Ho Khao,restaurant,,60.165728,24.949086,Mo-Fr 10:30-21:00; Sa 12:00-21:00,881126d331fffff,891126d330bffff,False,1.2,True,86
-n2225393050,Eromanga,cafe,,60.165581,24.950259,Mo-Fr 07:30-15:00; Sa 10:00-15:00; Su off,881126d331fffff,891126d330bffff,False,0.6,True,86
+n2225393048,Ho Khao,restaurant,,60.165728,24.949086,Mo-Fr 10:30-21:00; Sa 12:00-21:00,881126d331fffff,891126d330bffff,False,1.2,True,85
+n2225393050,Eromanga,cafe,,60.165581,24.950259,Mo-Fr 07:30-15:00; Sa 10:00-15:00; Su off,881126d331fffff,891126d330bffff,False,0.6,True,85
 n2225393060,Cafe Le Paris,cafe,,60.167773,24.962608,,881126d337fffff,891126d336fffff,False,0.6,False,-1
 n2246454424,Sushi'n'Roll,restaurant,,60.15717,24.945546,Mo-Th 11:00-21:00; Fr 11:00-21:30; Sa 14:00-21:30; Su 14:00-21:00; PH off,881126d335fffff,891126d335bffff,False,1.2,True,-1
 n2247984027,Natura Restaurant,restaurant,,60.16364,24.942292,We-Su 17:00-24:00,881126d33dfffff,891126d33cfffff,False,1.2,True,55
@@ -742,13 +742,13 @@ n2268402717,Café Johan & Nyström,cafe,,60.169028,24.960166,Mo-Fr 09:00-18:00; 
 n2268402718,Bacco,restaurant,,60.168059,24.95375,Mo-Th 11:00-22:00; Fr 11:00-24:00; Sa 12:00-24:00; Su 12:00-21:00,881126d337fffff,891126d3377ffff,False,1.2,True,54
 n2268402719,Ravintola Nokka,restaurant,,60.169054,24.961159,Mo-Th 17:00-23:00; Fr-Sa 17:00-24:00; Su off,881126d337fffff,891126d3367ffff,False,1.2,True,2
 n2269291121,Baicha,restaurant,,60.189261,24.91756,,881126d31bfffff,891126d31bbffff,False,1.2,False,10
-n2270234280,Café Aalto,cafe,,60.168198,24.943672,Mo-Sa 09:00-21:00; Sa 09:00-19:00; Su 11:00-18:00,881126d331fffff,891126d3303ffff,False,0.6,True,81
+n2270234280,Café Aalto,cafe,,60.168198,24.943672,Mo-Sa 09:00-21:00; Sa 09:00-19:00; Su 11:00-18:00,881126d331fffff,891126d3303ffff,False,0.6,True,-1
 n2270234283,Musiikkitalon kahvila,cafe,,60.173567,24.935675,Mo-Sa 11:00-18:00; Su off,881126d339fffff,891126d3387ffff,False,0.6,True,-1
 n2271981046,IKI,restaurant,,60.168234,24.940071,,881126d331fffff,891126d3313ffff,False,1.2,False,79
 n2272155459,Messi,cafe,,60.167799,25.059889,,881126d1e5fffff,891126d1e4fffff,False,0.6,False,-1
 n2279773355,Maritori,restaurant,,60.195208,25.041809,,881126d1c3fffff,891126d1c3bffff,False,1.2,False,-1
 n2288147668,Ravintola Satyam,restaurant,,60.175597,24.937799,Mo-Fr 10:30-15:00,881126d33bfffff,891126d33b3ffff,False,1.2,True,-1
-n2288185043,Casa Mare,restaurant,,60.16011,24.877159,Mo-Th 11:00-22:00; Fr 11:00-21:00; Sa 11:00-23:00; Su off,881126d345fffff,891126d340bffff,False,1.2,True,-1
+n2288185043,Casa Mare,restaurant,,60.16011,24.877159,Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-19:00,881126d345fffff,891126d340bffff,False,1.2,True,-1
 n2288185046,Pizza Express Lauttasaari,fast_food,,60.160989,24.886657,Mo-Th 10:00-22:00; Fr 10:00-23:00; Sa 11:00-23:00; Su 11:00-22:00,881126d347fffff,891126d3463ffff,False,1.5,True,-1
 n2291064674,Fafa's Iso Roba,fast_food,,60.163998,24.943956,Mo-Th 11:00-21:00; Fr 11:00-04:00; Sa 12:00-04:00; Su off,881126d331fffff,891126d331bffff,False,1.5,True,55
 n2291085087,Cafe Köket,cafe,,60.168906,24.951331,,881126d331fffff,891126d330fffff,False,0.6,False,54
@@ -820,8 +820,8 @@ n3142133733,Sports Cafe 52,cafe,,60.198876,24.910989,,881126d227fffff,891126d227
 n3145451463,Loving Hut,restaurant,Loving Hut,60.182868,24.948403,Tu-Fr 11:00-20:30; Sa 12:00-20:30; Su 13:00-20:30,881126d06dfffff,891126d06d7ffff,True,3.5999999999999996,True,60
 n3223504268,Yeastie Boi,restaurant,,60.168001,24.936128,"Tu-Th 11:00-22:00; Fr, Sa 11:00-23:00",881126d339fffff,891126d338bffff,False,1.2,True,70
 n3242763110,Spaghetteria,restaurant,,60.237283,24.891065,Mo-Fr 11:00-20:00; Sa11:00-19:00; Su 12:00-18:00,881126d219fffff,891126d218bffff,False,1.2,False,24
-n3258906559,K-Market,convenience,K-Market,60.16701,24.945284,24/7,881126d331fffff,891126d3303ffff,False,1.0,True,84
-n3304026698,Burger King,fast_food,Burger King,60.169037,24.947023,Mo-Sa 10:00-21:00; Su 11:00-20:00,881126d331fffff,891126d3303ffff,False,1.5,True,85
+n3258906559,K-Market,convenience,K-Market,60.16701,24.945284,24/7,881126d331fffff,891126d3303ffff,False,1.0,True,83
+n3304026698,Burger King,fast_food,Burger King,60.169037,24.947023,Mo-Sa 10:00-21:00; Su 11:00-20:00,881126d331fffff,891126d3303ffff,False,1.5,True,84
 n3304362496,K-Market,convenience,K-Market,60.18359,24.920686,Mo-Fr 06:30-23:00; Sa 08:00-22:00; Su 09:00-22:00,881126d311fffff,891126d3113ffff,False,1.0,True,14
 n3345295966,Delhi Lounasravintola,restaurant,,60.189259,24.973698,Mo-Fr 10:00-15:00,881126d067fffff,891126d062bffff,False,1.2,True,27
 n3345320894,Muru,restaurant,,60.16524,24.93599,Tu-Sa 17:00-23:30,881126d33dfffff,891126d33c7ffff,False,1.2,True,69
@@ -847,7 +847,6 @@ n3470737193,K-Market,convenience,K-Market,60.209179,24.945822,Mo-Fr 07:00-22:00;
 n3473995521,Kanniston Leipomo,bakery,,60.196771,24.884144,Mo-Fr 07:30-18:00; Sa 09:00-16:00; Su off,881126d267fffff,891126d2663ffff,False,0.5,True,-1
 n3474122099,Seagrill,restaurant,,60.167001,24.95816,,881126d337fffff,891126d3363ffff,False,1.2,False,-1
 n3475506031,Sushi Forest,restaurant,,60.183804,24.958743,Mo-Fr 11:00-19:00; Sa 12:00-19:00,881126d061fffff,891126d061bffff,False,1.2,True,66
-n3475672764,,supermarket,,60.20926,24.945855,,881126d043fffff,891126d0433ffff,False,1.5,False,-1
 n3495109602,Burger King,fast_food,Burger King,60.163626,24.912178,Mo-Sa 10:00-22:00; Su 11:00-21:00,881126d301fffff,891126d300bffff,False,1.5,True,-1
 n3580039687,Lidl,supermarket,Lidl,60.192047,24.975895,Mo-Sa 07:00-22:00; Su 10:00-22:00,881126d063fffff,891126d062fffff,False,1.5,True,-1
 n3597131356,,cafe,,60.180941,24.989587,,881126d02dfffff,891126d02cbffff,False,0.6,False,-1
@@ -864,17 +863,17 @@ n3675425327,Leimu Café & Eatery,cafe,,60.208781,24.976256,,881126d001fffff,8911
 n3679339750,Mount Kailash,restaurant,,60.158191,24.921383,Mo-Fr 10:30-22:00; Sa 12:00-22:00; Su 12:00-21:00,881126d32bfffff,891126d32b7ffff,False,1.2,True,-1
 n3681883933,Hima Organic Café,cafe,,60.17638,24.953158,,881126d333fffff,891126d3337ffff,False,0.6,False,-1
 n3688552937,Cafe Hausen,restaurant,,60.172114,24.952253,,881126d333fffff,891126d333bffff,False,1.2,False,-1
-n3722507687,Scandinavia Cafe,cafe,,60.166267,24.952756,Mo-Fr 08:00-16:00,881126d337fffff,891126d3373ffff,False,0.6,True,87
+n3722507687,Scandinavia Cafe,cafe,,60.166267,24.952756,Mo-Fr 08:00-16:00,881126d337fffff,891126d3373ffff,False,0.6,True,86
 n3747131160,Roihuvuoren Rio,cafe,,60.198323,25.057725,We-Su 10:00-20:00,881126d189fffff,891126d1887ffff,False,0.6,True,-1
 n3775525361,Hanko Aasia,restaurant,,60.236908,24.89126,Mo-Fr 10:30-20:00; Sa 11:00-20:00; Su 12:00-19:00,881126d219fffff,891126d218bffff,False,1.2,True,24
-n3823271812,Sushi Panda,restaurant,,60.183395,24.923956,,881126d311fffff,891126d311bffff,False,1.2,False,15
+n3823271812,Sushi Panda,restaurant,,60.183417,24.923929,,881126d311fffff,891126d311bffff,False,1.2,False,15
 n3827360135,La Bella Trattoria,restaurant,,60.182922,24.981602,Mo-Fr 10:30-22:00; Sa 11:00-22:00; Su 12:00-21:00,881126d02dfffff,891126d02d3ffff,False,1.2,True,-1
 n3860794938,Kahvila Helmi,cafe,,60.237779,24.928994,Mo-Fr 08:00-17:00; Sa 10:00-16:00,881126d2edfffff,891126d2ec7ffff,False,0.6,True,-1
 n3870612063,Cafe Cardemumma,cafe,,60.186485,24.95177,Mo-Fr 08:30-16:00; Sa 11:00-17:00,881126d069fffff,891126d068bffff,False,0.6,True,62
 n3874242157,Rax Buffet,fast_food,,60.169037,24.94692,Mo-Th 10:30-21:00; Fr 10:30-22:00; Sa 11:00-22:00; Su 11:00-20:00,881126d331fffff,891126d3303ffff,False,1.5,True,-1
 n3900514148,Krog Roba,restaurant,,60.164341,24.947554,"Mo-Fr 07:00-10:00, 11:30-13:30, 17:00-23:00; Sa 08:00-11:00, 12:30-15:00, 17:00-23:00; Su 08:00-11:00, 12:30-15:00",881126d335fffff,891126d3357ffff,False,1.2,True,-1
 n3924716857,Le Grenier,bakery,,60.192193,24.906723,Mo-Fr 08:00-17:00; Sa-Su 08:00-14:00,881126d225fffff,891126d225bffff,False,0.5,True,-1
-n3934131773,Konttiravintola Morton,restaurant,,60.16287,24.922448,Mo-Th 09:00-21:30; Fr-Sa 09:00-22:30; Su 11:00-20:30,881126d307fffff,891126d3063ffff,False,1.2,True,-1
+n3934131773,Konttiravintola Morton,restaurant,,60.16287,24.922448,Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 10:00-21:00,881126d307fffff,891126d3063ffff,False,1.2,True,-1
 n3995376835,King Pizzeria,fast_food,,60.251707,25.017889,,881126d0c3fffff,891126d0c27ffff,False,1.5,False,-1
 n4058659424,Qvevri Georgian Vibe,restaurant,,60.18868,24.963471,Tu-Su 16:00-23:00,881126d061fffff,891126d0607ffff,False,1.2,True,61
 n4065463521,K-Supermarket,supermarket,K-Supermarket,60.176753,24.916226,Mo-Sa 08:00-21:00; Su 10:00-21:00,881126d31dfffff,891126d31cbffff,False,1.5,True,-1
@@ -905,14 +904,14 @@ n4254231989,Sports Bar Casino Helsinki,restaurant,,60.171835,24.945558,"Mo-Th,Su
 n4339457366,Pizza Meilahti,restaurant,PizzaExpress,60.195039,24.901346,Mo-Tu 11:00-23:00; We-Th 11:00-00:00; Fr-Su 11:00-01:00,881126d22dfffff,891126d22cfffff,False,1.2,True,-1
 n4339699889,Kaffecentralen,cafe,,60.167612,24.932649,Mo-Fr 08:00-18:00; Sa 11:00-17:00; Su off,881126d339fffff,891126d339bffff,False,0.6,True,-1
 n4341761034,Ravintola Lumbini,restaurant,,60.154104,24.887254,Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00,881126d36bfffff,891126d36b3ffff,False,1.2,True,-1
-n4351743616,The Cock,restaurant,,60.165556,24.949889,Mo-Fr 16:00-23:00; Sa 12:00-23:00,881126d331fffff,891126d330bffff,False,1.2,True,86
+n4351743616,The Cock,restaurant,,60.165556,24.949889,Mo-Fr 16:00-23:00; Sa 12:00-23:00,881126d331fffff,891126d330bffff,False,1.2,True,85
 n4370923573,Sampon Satumainen kahvila,cafe,,60.164891,24.944361,Mo-Fr 10:00-18:00,881126d331fffff,891126d331bffff,False,0.6,True,-1
 n4370935158,Pizzorante Bro,restaurant,,60.177075,24.951442,Mo-Fr 11:00-23:00; Sa-Su 12:00-10:00,881126d333fffff,891126d3337ffff,False,1.2,True,-1
-n4376947670,Kotipizza,fast_food,Kotipizza,60.160573,24.88134,"Mo-Th 10:31-21:00; Fr 10:30-22:00; Sa,Su 10:00-21:00",881126d347fffff,891126d3473ffff,False,1.5,True,40
+n4376947670,Kotipizza,fast_food,Kotipizza,60.160573,24.88134,Mo-Th 10:30-20:50; Fr 10:30-21:50; Sa 11:00-21:50; Su 11:00-20:50,881126d347fffff,891126d3473ffff,False,1.5,True,40
 n4377682992,Fafa's,fast_food,,60.169187,24.933664,Mo-Fr 10:00-21:00; Sa 11:00-21:00; Su 11:30-20:00,881126d339fffff,891126d3383ffff,False,1.5,True,67
 n4391669007,Sherpa Food N' Bar,restaurant,,60.187266,24.959094,Mo-Th 10:30-24:00; Fr-Sa 11:00-24:00; Su 11:00-24:00,881126d061fffff,891126d0603ffff,True,3.5999999999999996,True,61
 n4391747090,Café Solo,cafe,,60.202508,24.935205,,881126d041fffff,891126d0413ffff,False,0.6,False,16
-n4403687291,Espresso House,cafe,Espresso House,60.169605,24.947631,Mo-Fr 07:30-20:00; Sa 08:00-20:00; Su 09:00-19:00,881126d331fffff,891126d3307ffff,False,0.6,True,85
+n4403687291,Espresso House,cafe,Espresso House,60.169605,24.947631,Mo-Fr 07:30-20:00; Sa 08:00-20:00; Su 09:00-19:00,881126d331fffff,891126d3307ffff,False,0.6,True,84
 n4449361053,Hanami Street Kitchen,restaurant,,60.19455,24.957475,"Mo-Fr 11:00-22:00; Sa,Su 12:00-22:00",881126d06bfffff,891126d06a3ffff,False,1.2,True,3
 n4456889965,Ararat Bazaar,supermarket,,60.191371,24.976938,,881126d063fffff,891126d0293ffff,False,1.5,False,-1
 n4471196692,Cafe Wanha Satama,cafe,,60.165436,24.967443,,881126d15dfffff,891126d15d3ffff,False,0.6,False,-1
@@ -920,7 +919,7 @@ n4479286495,Ravintola Salve,restaurant,,60.161246,24.929972,Mo-Fr 11:00-22:30; S
 n4488070413,Thai Vegan Kitchen,restaurant,,60.166736,24.929399,Mo-Fr 11:00-21:00; Sa 12:00-22:00,881126d339fffff,891126d339bffff,False,1.2,True,-1
 n4506604789,Kotipizza,fast_food,Kotipizza,60.224037,25.07334,Mo-Th 10:30-21:00; Fr 10:30-22:00; Sa 11:00-22:00; Su 11:00-21:00,881126d0a5fffff,891126d0a4fffff,False,1.5,True,34
 n4510904189,Malmin hautausmaan lounasravintola,restaurant,,60.233842,25.025782,,881126d0ebfffff,891126d0ea3ffff,False,1.2,False,-1
-n4518279089,Ateneum Bistro,restaurant,,60.170036,24.943799,,881126d331fffff,891126d3317ffff,False,1.2,False,82
+n4518279089,Ateneum Bistro,restaurant,,60.170036,24.943799,,881126d331fffff,891126d3317ffff,False,1.2,False,81
 n4523219227,Harjulan Herkku,restaurant,,60.199542,24.942882,Mo-Fr 11:00-13:00,881126d045fffff,891126d0457ffff,False,1.2,True,21
 n4524298499,Sodexo Pikseli,restaurant,,60.196366,24.943216,Mo-Th 08:00-13:30; Fr 08:00-13:00,881126d045fffff,891126d0443ffff,False,1.2,True,41
 n4529241106,S-market,supermarket,S-market,60.159979,24.880734,Su 09:00-23:00; Mo-Sa 06:30-23:00,881126d347fffff,891126d3447ffff,False,1.5,True,40
@@ -948,7 +947,7 @@ n4689094129,Istanbul Grill,restaurant,,60.162983,24.939107,Mo-Fr 10:00-22:00; We
 n4689094130,Saburo Shokudou,fast_food,,60.16291,24.939211,"Tu-Fr 11:00-15:00, 17:00-20:00; Sa-Su 12:00-19:00",881126d33dfffff,891126d33cfffff,False,1.5,True,55
 n4689094133,Karppi,restaurant,,60.161625,24.938939,"Tu-Th 16:00-22:00; Fr,Sa 16:00-23:00; Su,Mo off",881126d33dfffff,891126d33cbffff,False,1.2,True,55
 n4689250789,Pompier,restaurant,,60.16493,24.9331,,881126d33dfffff,891126d33d7ffff,False,1.2,False,75
-n4690953689,Soppakeittiö,restaurant,,60.166004,24.95269,Mo-Sa 08:00-18:00,881126d337fffff,891126d3373ffff,False,1.2,True,87
+n4690953689,Soppakeittiö,restaurant,,60.166004,24.95269,Mo-Sa 08:00-18:00,881126d337fffff,891126d3373ffff,False,1.2,True,86
 n4691066149,La Tartufata,cafe,,60.158179,24.942021,,881126d323fffff,891126d3227ffff,False,0.6,False,26
 n4691066150,Factory St. Gallery,cafe,,60.158204,24.942743,Tu-Fr 07:30-17:00; Sa-Su 10:00-17:00,881126d323fffff,891126d3227ffff,False,0.6,True,26
 n4691066153,Pontus,restaurant,,60.158851,24.946108,16:00-23:00; Fr-Sa 15:00-24:00; PH off,881126d335fffff,891126d335bffff,False,1.2,True,1
@@ -964,11 +963,11 @@ n4691849231,Bumi Punavuori,restaurant,,60.159311,24.937264,Mo-Th 11:00-21:00; Fr
 n4691897402,Hymy Hetki,cafe,,60.164265,24.939933,Mo-Fr 07:30-15:30,881126d33dfffff,891126d33c7ffff,False,0.6,True,58
 n4691897405,Cafetino,cafe,,60.16398,24.939099,Mo-Fr 09:00-20:00; Sa-Su 11:00-20:00; We closed,881126d33dfffff,891126d33c7ffff,False,0.6,True,-1
 n4691897408,Trocadero,restaurant,,60.164954,24.942479,Mo-Fr 11:00-15:00,881126d331fffff,891126d331bffff,False,1.2,True,58
-n4691897410,Penny,restaurant,,60.164723,24.941212,We-Th 11:00-23:00; Fr 11:00-24:00; Sa 12:00-24:00; Su 12:00-18:00,881126d33dfffff,891126d331bffff,False,1.2,True,58
+n4691897410,Penny,restaurant,,60.164715,24.941187,We-Th 11:00-23:00; Fr 11:00-24:00; Sa 12:00-24:00; Su 12:00-18:00,881126d33dfffff,891126d331bffff,False,1.2,True,58
 n4691897411,Megumi Sushi,restaurant,,60.16324,24.936941,Mo-Fr 11:00-19:00; Sa 12:00-20:00,881126d33dfffff,891126d33c3ffff,False,1.2,True,-1
-n4692013476,Zucchini,restaurant,,60.166138,24.949437,Mo-Th 11:00-16:00; Fr 11:00-15:00; Sa-Su off,881126d331fffff,891126d330bffff,False,1.2,True,86
+n4692013476,Zucchini,restaurant,,60.166138,24.949437,Mo-Th 11:00-16:00; Fr 11:00-15:00; Sa-Su off,881126d331fffff,891126d330bffff,False,1.2,True,85
 n4692013477,Kissakahvila Helkatti,cafe,,60.167238,24.933112,Mo-Fr 12:00-20:00; Sa 10:00-20:00,881126d339fffff,891126d338bffff,False,0.6,True,-1
-n4692013478,Goodwin,restaurant,,60.166367,24.952233,"Mo-Fr 11:00-23:00; Sa,Su 12:00-23:00",881126d337fffff,891126d3373ffff,False,1.2,True,87
+n4692013478,Goodwin,restaurant,,60.166367,24.952233,"Mo-Fr 11:00-23:00; Sa,Su 12:00-23:00",881126d337fffff,891126d3373ffff,False,1.2,True,86
 n4692013480,Pizza Service,fast_food,,60.164611,24.932647,,881126d33dfffff,891126d33d7ffff,False,1.5,False,75
 n4692013481,Café Savoy,cafe,,60.167054,24.947475,"Mo-Th 11:30-14:30,16:30-24:00; Sa 13:30-24:00",881126d331fffff,891126d330bffff,False,0.6,True,-1
 n4692013483,Bröd,restaurant,,60.16397,24.936426,,881126d33dfffff,891126d33c7ffff,False,1.2,False,-1
@@ -980,16 +979,16 @@ n4692325011,Relove,cafe,,60.162521,24.939772,Mo-Fr 10:00-19:00; Sa 10:00-18:00; 
 n4692325013,Andante,cafe,,60.162811,24.938909,We-Fr 09:00-18:00; Sa 11:00-18:00,881126d33dfffff,891126d33cfffff,False,0.6,True,55
 n4692325016,Nom,restaurant,,60.163072,24.940628,,881126d33dfffff,891126d33cfffff,False,1.2,False,55
 n4692325020,Subway,fast_food,Subway,60.162818,24.939932,Mo-Tu 09:00-23:00; We-Fr 09:00-05:00; Sa 10:00-05:00; Su 09:00-23:00,881126d33dfffff,891126d33cfffff,False,1.5,True,55
-n4693464161,Kanniston leipomo,bakery,,60.169901,24.946456,Mo-Fr 07:30-18:00,881126d331fffff,891126d3307ffff,False,0.5,True,85
-n4693464162,Elias Döner Kebab,fast_food,Elias Döner Kebab,60.169371,24.941591,Mo-Fr 10:30-24:00; Sa 11:00-24:00; Su 11:00-21:00,881126d331fffff,891126d3317ffff,False,1.5,True,81
-n4693464164,Caverna,restaurant,,60.16991,24.946664,"Mo-Fr 11:00-15:00, We,Th 16:00-21:00, Fr 16:00-23:00, Sa 12:00-23:00",881126d331fffff,891126d3307ffff,False,1.2,True,85
+n4693464161,Kanniston leipomo,bakery,,60.169901,24.946456,Mo-Fr 07:30-18:00,881126d331fffff,891126d3307ffff,False,0.5,True,84
+n4693464162,Elias Döner Kebab,fast_food,Elias Döner Kebab,60.169371,24.941591,Mo-Fr 10:30-24:00; Sa 11:00-24:00; Su 11:00-21:00,881126d331fffff,891126d3317ffff,False,1.5,True,90
+n4693464164,Caverna,restaurant,,60.16991,24.946664,"Mo-Fr 11:00-15:00, We,Th 16:00-21:00, Fr 16:00-23:00, Sa 12:00-23:00",881126d331fffff,891126d3307ffff,False,1.2,True,84
 n4705755589,Neste K,convenience,Neste K,60.183407,24.96249,Mo-Fr 06:00-21:00; Sa 09:00-21:00; Su 09:00-19:00,881126d061fffff,891126d0657ffff,False,1.0,True,45
 n4705802112,K-Market,convenience,K-Market,60.167842,24.922756,Mo-Fr 07:00-23:00; Sa 08:00-23:00; Su 09:00-23:00,881126d307fffff,891126d302bffff,False,1.0,True,-1
 n4706538204,Lidl,supermarket,Lidl,60.21493,24.879025,Mo-Fr 08:00-22:00; Sa 08:00-21:00; Su 09:00-21:00,881126d20dfffff,891126d20c7ffff,False,1.5,True,-1
-n4714489589,Café Cook,cafe,,60.170152,24.940195,,881126d331fffff,891126d3317ffff,False,0.6,False,81
+n4714489589,Café Cook,cafe,,60.170152,24.940195,,881126d331fffff,891126d3317ffff,False,0.6,False,89
 n4720234538,Kortteli,food_court,,60.16944,24.933509,,881126d339fffff,891126d3383ffff,False,2.0,False,67
-n4727521423,Pizza Hut,restaurant,Pizza Hut,60.169198,24.941396,Mo-Tu 10:30-21:00; We-Th 10:30-22:00; Fr-Sa 10:30-23:00; Su 11:00-21:00,881126d331fffff,891126d3313ffff,True,3.5999999999999996,True,81
-n4727521424,Viking Restaurant Harald,restaurant,,60.169012,24.941616,Mo-Tu 11:00-22:00; We-Fr 11:00-23:00; Sa 12:00-23:00; Su 13:00-22:00,881126d331fffff,891126d3313ffff,False,1.2,True,81
+n4727521423,Pizza Hut,restaurant,Pizza Hut,60.169198,24.941396,Mo-Tu 10:30-21:00; We-Th 10:30-22:00; Fr-Sa 10:30-23:00; Su 11:00-21:00,881126d331fffff,891126d3313ffff,True,3.5999999999999996,True,90
+n4727521424,Viking Restaurant Harald,restaurant,,60.169012,24.941616,Mo-Tu 11:00-22:00; We-Fr 11:00-23:00; Sa 12:00-23:00; Su 13:00-22:00,881126d331fffff,891126d3313ffff,False,1.2,True,90
 n4728078055,Alepa,convenience,Alepa,60.210205,24.889042,Mo-Fr 06:30-23:00; Sa 08:00-23:00; Su 09:00-23:00,881126d205fffff,891126d2043ffff,False,1.0,True,-1
 n4736792284,Lönkka,restaurant,,60.165939,24.936923,"Mo-Th 11:00-23:00; Fr 11:00-01:00, Sa 15:00-01:00",881126d33dfffff,891126d33c7ffff,False,1.2,True,73
 n4738322133,Karaz,restaurant,,60.16563,24.936028,Mo-Sa 11:00-22:30; Su 12:00-20:00,881126d33dfffff,891126d33c7ffff,False,1.2,True,69
@@ -1001,9 +1000,9 @@ n4748671524,Blondie,restaurant,,60.188233,24.95585,Mo-Th 11:00-22:00; Fr 11:00-2
 n4749101639,Caffe Mansku,cafe,,60.167304,24.941715,,881126d331fffff,891126d3313ffff,False,0.6,False,74
 n4749101640,Itamae Sushi,restaurant,,60.168247,24.939487,Mo-Fr 11:00-21:00;Sa-Su 12:00-18:00,881126d331fffff,891126d3313ffff,False,1.2,True,79
 n4749101648,Tamarin,restaurant,,60.168319,24.939382,Mo-Fr 11:00-21:00; Sa-Su 12:00-18:00,881126d331fffff,891126d3313ffff,False,1.2,True,79
-n4751244140,Cafe Esplanad,cafe,,60.167812,24.944011,Mo-Fr 08:00-21:00; Sa 10:00-20:00; Su 11:00-20:00,881126d331fffff,891126d3303ffff,False,0.6,True,81
+n4751244140,Cafe Esplanad,cafe,,60.167812,24.944011,Mo-Fr 08:00-21:00; Sa 10:00-20:00; Su 11:00-20:00,881126d331fffff,891126d3303ffff,False,0.6,True,-1
 n4754875478,The Ounce,cafe,,60.167165,24.93325,Mo-Fr 11:00-18:00; Sa 11:00-17:00; Su off,881126d339fffff,891126d338bffff,False,0.6,True,-1
-n4754875491,Well Coffee,cafe,,60.169173,24.940768,,881126d331fffff,891126d3313ffff,False,0.6,False,81
+n4754875491,Well Coffee,cafe,,60.169173,24.940768,,881126d331fffff,891126d3313ffff,False,0.6,False,88
 n4754875504,Bumi,cafe,,60.163105,24.941963,,881126d33dfffff,891126d33cfffff,False,0.6,False,55
 n4757306924,Picnic,cafe,,60.228287,24.963582,Mo-Fr 08:30-18:00; Sa 10:00-16:00,881126d053fffff,891126d0523ffff,False,0.6,True,-1
 n4776225421,Barbarossa Pizza & Kebab,restaurant,,60.168186,24.930916,Mo-Sa 10:00-21:30; Su 11:00-21:30,881126d339fffff,891126d339bffff,False,1.2,True,68
@@ -1021,7 +1020,7 @@ n4858188410,Fazer Café,cafe,,60.164917,24.93822,,881126d33dfffff,891126d33c7fff
 n4865782332,Paulette,restaurant,,60.15852,24.945893,Tu-Sa 16:00-22:00,881126d335fffff,891126d335bffff,False,1.2,True,1
 n4866097650,Kungfu Kitchen,restaurant,,60.164991,24.934887,,881126d33dfffff,891126d33d7ffff,False,1.2,False,69
 n4866904257,Manna,restaurant,,60.160516,24.938977,"Mo-Fr 11:00-15:00,17:00-21:00; Sa 12:00-21:00",881126d33dfffff,891126d33cbffff,False,1.2,True,56
-n4867546225,Lidl,supermarket,Lidl,60.169688,24.941848,Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 10:00-22:00,881126d331fffff,891126d3317ffff,False,1.5,True,81
+n4867546225,Lidl,supermarket,Lidl,60.169688,24.941848,Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 10:00-22:00,881126d331fffff,891126d3317ffff,False,1.5,True,89
 n4867707160,Chaos,restaurant,,60.163672,24.943034,,881126d33dfffff,891126d33cfffff,False,1.2,False,55
 n4879156041,Kuuma,cafe,,60.16005,24.939073,Tu-Fr 08:00-17:00; Sa 10:00-16:00,881126d33dfffff,891126d33cbffff,False,0.6,True,56
 n4879156046,Cafe Daja,cafe,,60.160171,24.939345,,881126d33dfffff,891126d33cbffff,False,0.6,False,56
@@ -1048,7 +1047,7 @@ n4975327492,Pho17,restaurant,,60.224115,24.8601,"Mo-Fr 10:00-20:00, Sa-Su 12:00-
 n4989964824,Huippu 34,restaurant,,60.168429,24.934243,Mo-Fr 08:00-15:00,881126d339fffff,891126d338bffff,False,1.2,True,-1
 n4990390222,Espresso House,cafe,Espresso House,60.170346,24.94555,Mo-Fr 07:30-20:00; Sa 08:30-20:00; Su 08:30-19:30,881126d331fffff,891126d3307ffff,False,0.6,True,-1
 n5010060723,Daddy Greens Pizzabar,restaurant,,60.185005,24.920648,Tu-Th 16:00-22:00; Fr 16:00-23:00; Sa 12:00-23:00; Su 12:00-23:00,881126d311fffff,891126d3113ffff,False,1.2,True,15
-n5012343136,Espresso House,cafe,Espresso House,60.170265,24.941032,,881126d331fffff,891126d3317ffff,False,0.6,False,81
+n5012343136,Espresso House,cafe,Espresso House,60.170265,24.941032,,881126d331fffff,891126d3317ffff,False,0.6,False,89
 n5019537637,Skiffer Liuskaluoto,restaurant,,60.152968,24.946308,,881126d149fffff,891126d1493ffff,False,1.2,False,-1
 n5019852101,Petiscaria,restaurant,,60.163044,24.929295,"Mo-Th 11:00-18:00, Fr-Sa 11:00-21:30, Su 11:00-16:00",881126d307fffff,891126d33d3ffff,False,1.2,True,7
 n5032299621,Flytour Cafe Helsinki,cafe,,60.167574,24.958207,,881126d337fffff,891126d3363ffff,False,0.6,False,-1
@@ -1068,14 +1067,14 @@ n5148062639,Subway,fast_food,Subway,60.192197,24.909592,24/7,881126d225fffff,891
 n5148062647,Scandic Bistro Meilahti,restaurant,,60.19091,24.911451,"Mo-Fr 06:30-10:00,11:00-13:30,16:00-22:00, Sa,Su 07:30-10:30, Sa 17:00-22:00",881126d225fffff,891126d224bffff,False,1.2,True,39
 n5148062649,Mate-Rest Cafe,cafe,,60.193878,24.906133,,881126d225fffff,891126d2243ffff,False,0.6,False,33
 n5170957221,Deliberi,restaurant,,60.16944,24.943619,"Mo,Tu 10:30-23:00, We,Th 10:30-24:00, Fr 10:30-02:00, Sa 12:00-02:00, Su 12:00-22:00",881126d331fffff,891126d3317ffff,False,1.2,True,-1
-n5212514052,Dylan Marmoripiha,restaurant,,60.168392,24.943609,,881126d331fffff,891126d3303ffff,False,1.2,False,81
+n5212514052,Dylan Marmoripiha,restaurant,,60.168392,24.943609,,881126d331fffff,891126d3303ffff,False,1.2,False,-1
 n5212533136,Yes Yes Yes,restaurant,,60.164198,24.943894,Mo-Fr 16:00-23:00; Sa 12:00-23:00; Su 16:00-21:00,881126d331fffff,891126d331bffff,False,1.2,True,55
 n5237498076,Lidl,supermarket,Lidl,60.210311,25.057471,Mo-Fr 08:00-22:00; Sa 08:00-21:00; Su 09:00-21:00,881126d1d7fffff,891126d1d77ffff,False,1.5,True,-1
 n5239255587,Ravintola Kaarti,restaurant,,60.176834,24.917124,"Mo-Fr 11:00-14:00, Sa,Su 10:30-15:00, Th-Sa 16:00-21:00",881126d31dfffff,891126d31cbffff,False,1.2,True,-1
 n5287639023,Grön,restaurant,,60.164718,24.932478,"Mo-Tu,Su off; We-Sa 17:00-24:00",881126d33dfffff,891126d33d7ffff,False,1.2,True,75
 n5291887400,Kahvila Lähde,cafe,,60.1675,24.9129,Mo-Sa 11:00-19:00; Su 12:00-16:00,881126d301fffff,891126d3007ffff,False,0.6,True,-1
 n5308449825,Sokerileipuri Alenius,cafe,,60.156114,24.94979,Mo-Fr 09:00-18:00; PH off,881126d149fffff,891126d1497ffff,False,0.6,True,-1
-n5348733002,Think Corner,cafe,,60.169731,24.948622,,881126d331fffff,891126d3307ffff,False,0.6,False,85
+n5348733002,Think Corner,cafe,,60.169731,24.948622,,881126d331fffff,891126d3307ffff,False,0.6,False,84
 n5393393226,Helsingin Suomalainen Klubi,restaurant,,60.167425,24.934075,Mo-Th 11:00-00:00; Fr 11:00-23:00,881126d339fffff,891126d338bffff,False,1.2,True,-1
 n5403751533,Äffä,restaurant,,60.189042,24.948002,,881126d069fffff,891126d0683ffff,False,1.2,False,-1
 n5403969434,Thai O'Cha Sörnäinen,restaurant,,60.187472,24.956803,"Mo-Fr 11:00-22:00; Sa,Su 12:00-22:00",881126d061fffff,891126d0613ffff,False,1.2,True,62
@@ -1089,14 +1088,14 @@ n5527479019,Wino,restaurant,,60.186011,24.953489,"Mo-Th 17:00-24:00; Fr,Sa 17:00
 n5528054925,Subway,fast_food,Subway,60.194268,24.947772,Mo-Fr 08:30-20:00; Sa 11:00-20:00; Su 12:00-18:00,881126d045fffff,891126d044bffff,False,1.5,True,28
 n5556228958,Toki Toki,restaurant,,60.199652,24.942127,Mo-Fr 10:30-20:00; Sa-Su 11:30-20:00,881126d045fffff,891126d0457ffff,False,1.2,True,21
 n5562601884,La Bottega 13,restaurant,,60.158313,24.944889,Tu-Sa 16:00-23:00,881126d335fffff,891126d335bffff,False,1.2,True,1
-n5566807323,Espresso House,cafe,Espresso House,60.170159,24.94153,Mo-Fr 07:00-22:00; Sa 08:30-22:30; Su 08:30-21:00,881126d331fffff,891126d3317ffff,False,0.6,True,81
+n5566807323,Espresso House,cafe,Espresso House,60.170159,24.94153,Mo-Fr 07:00-22:00; Sa 08:30-22:30; Su 08:30-21:00,881126d331fffff,891126d3317ffff,False,0.6,True,89
 n5566828415,Espresso House,cafe,Espresso House,60.168782,24.932282,Mo-Fr 07:00-22:00; Sa 08:30-22:00; Su 09:30-21:00,881126d339fffff,891126d3383ffff,False,0.6,True,67
 n5571907693,King Kebab,fast_food,,60.205982,25.052726,"Mo-Fr 10:00-00:30, Sa,Su 10:00-02:00",881126d1d5fffff,891126d1d47ffff,False,1.5,True,-1
 n5602379727,Lidl,supermarket,Lidl,60.203065,24.969212,Mo-Sa 07:00-22:00; Su 09:00-22:00,881126d00dfffff,891126d00c7ffff,True,4.5,True,23
 n5604166537,My Lunch,restaurant,,60.163935,24.907098,,881126d301fffff,891126d301bffff,False,1.2,False,-1
 n5604168449,Brooklyn Baking Co.,bakery,,60.162311,24.940065,Mo-Sa 09:00-16:00,881126d33dfffff,891126d33cfffff,False,0.5,True,55
 n5608030967,Lidl,supermarket,Lidl,60.169694,24.932085,Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 10:00-22:00,881126d339fffff,891126d3383ffff,False,1.5,True,-1
-n5623628721,Miller's BBQ,restaurant,,60.183018,24.924989,,881126d311fffff,891126d311bffff,False,1.2,False,15
+n5623628721,Miller's BBQ,restaurant,,60.183085,24.924858,,881126d311fffff,891126d311bffff,False,1.2,False,15
 n5648878021,La Torrefazione,cafe,,60.170577,24.936107,Mo-Fr 07:30-20:00; Sa 09:00-19:00; Su 10:00-18:00,881126d339fffff,891126d338fffff,False,0.6,True,-1
 n5654245060,Cafe Avella,cafe,,60.184835,24.923063,,881126d311fffff,891126d3103ffff,False,0.6,False,15
 n5667545896,Chuan Chim Thai Kitchen,restaurant,,60.193254,24.943669,Mo-Sa 11:00-21:00; Su 12:00-19:00; PH off,881126d045fffff,891126d045bffff,False,1.2,True,48
@@ -1104,11 +1103,11 @@ n5673032787,"Henkilöstöravintola, ravintola Spora",restaurant,,60.195119,24.96
 n5673053869,Ravintola Kapusta,restaurant,,60.217278,24.963572,,881126d055fffff,891126d0547ffff,False,1.2,False,-1
 n5679128035,Robert's Coffee,cafe,,60.236937,24.891431,Mo-Fr 09:00-20:00; Sa 10:00-19:00; Su 11:00-18:00,881126d219fffff,891126d218bffff,False,0.6,True,24
 n5706110999,Green Hippo Cafe,cafe,,60.161639,24.94003,Mo-Th 08:00-21:00; Fr 08:00-22:00; Sa 09:00-22:00; Su 09:00-18:00,881126d33dfffff,891126d33cfffff,False,0.6,True,55
-n5736315921,Luckiefuns,restaurant,,60.154362,24.881426,Mo-Fr 10:30-21:00; Sa-Su 11:00-20:00,881126d345fffff,891126d344bffff,False,1.2,True,8
-n5736315922,Pizza Maggio,restaurant,,60.154369,24.882033,,881126d345fffff,891126d344bffff,False,1.2,False,8
+n5736315921,Luckiefun's,restaurant,,60.154362,24.881426,Mo-Fr 10:30-20:00; Sa-Su 12:00-19:00,881126d345fffff,891126d344bffff,False,1.2,True,8
+n5736315922,Pizza Maggio,restaurant,,60.154369,24.882033,Mo-Fr 10:00-22:00; Sa 11:00-22:00; Su 11:00-21:00,881126d345fffff,891126d344bffff,False,1.2,True,8
 n5834886109,Alice Italian,restaurant,,60.191207,24.949268,Mo-Fr 08:00-16:00,881126d069fffff,891126d0687ffff,False,1.2,True,-1
 n5851428302,Inari,restaurant,,60.162647,24.935903,We - Fr 17:00-24:00; Sa 14:00-24:00,881126d33dfffff,891126d33c3ffff,False,1.2,False,-1
-n5906657572,Bangkok9,restaurant,,60.169939,24.94143,"Mo-Th 11:00-21:00; Fr,Sa 11:00-22:00; Su 12:00-20:00",881126d331fffff,891126d3317ffff,False,1.2,True,81
+n5906657572,Bangkok9,restaurant,,60.169939,24.94143,"Mo-Th 11:00-21:00; Fr,Sa 11:00-22:00; Su 12:00-20:00",881126d331fffff,891126d3317ffff,False,1.2,True,89
 n5909973797,Levain Ullanlinna,restaurant,,60.162731,24.946462,09:00-16:00,881126d335fffff,891126d3357ffff,False,1.2,True,-1
 n5920088557,Tanner,restaurant,,60.183192,24.958793,"Mo,Tu 08:30-24:00; We,Th 08:30-01:00, Fr 08:30-02:00, Sa 10:00-02:00",881126d061fffff,891126d061bffff,False,1.2,True,66
 n5922170206,Subway,fast_food,Subway,60.188217,24.918014,"Mo-Th 09:00-01:00, Fr 09:00-06:00, Sa 10:00-06:00, Su 10:00-01:00",881126d319fffff,891126d318fffff,False,1.5,True,10
@@ -1116,18 +1115,18 @@ n5944074726,Pizza House Pohjois-Haaga,fast_food,,60.225834,24.894412,Mo-Fr 10:00
 n5944074729,Makiata,cafe,,60.225755,24.894396,Mo-Tu 07:30-16:00; We-Fr 07:30-18:00; Sa 10:00-16:00,881126d203fffff,891126d2027ffff,False,0.6,True,-1
 n5950615655,Café Cucca,cafe,,60.18242,24.948803,We-Fr 09:00-17:00; Sa-Su 10:00-16:00,881126d06dfffff,891126d06d7ffff,False,0.6,True,60
 n5976365118,Cafe Silo,cafe,,60.148384,24.984579,Tu-Fr 11:00-16:00,881126d147fffff,891126d146fffff,False,0.6,True,-1
-n5976422536,Story,cafe,,60.166039,24.952756,Mo-Sa 08:00-18:00,881126d337fffff,891126d3373ffff,False,0.6,True,87
+n5976422536,Story,cafe,,60.166039,24.952756,Mo-Sa 08:00-18:00,881126d337fffff,891126d3373ffff,False,0.6,True,86
 n5998126928,Lidl,supermarket,Lidl,60.182122,24.953389,Mo-Sa 08:00-22:00; Su 10:00-22:00,881126d06dfffff,891126d06c3ffff,False,1.5,True,-1
 n6007131385,Ravintola Factory Salmisaari,restaurant,,60.165397,24.90125,,881126d309fffff,891126d308bffff,False,1.2,False,-1
 n6014032808,Burger King,fast_food,Burger King,60.241893,24.976009,Mo-Su 10:00-22:00,881126d2a1fffff,891126d2a0fffff,False,1.5,True,-1
 n6026050448,Osaka Sushi,restaurant,,60.151227,24.886135,,881126d369fffff,891126d36bbffff,False,1.2,False,-1
 n6030442452,Espresso House,cafe,Espresso House,60.236728,24.890799,Mo-Fr 07:30-21:00; Sa 07:30-20:00; Su 08:30-20:00,881126d219fffff,891126d218bffff,False,0.6,True,24
 n6048288789,Satama Bar & Bistro,restaurant,,60.18783,24.976516,"Mo-Tu 10:30-15:00, We-Th 10:30-21:00, Fr 10:30-24:00",881126d067fffff,891126d0667ffff,False,1.2,True,43
-n6049453018,Fazer Café 8th Floor,cafe,,60.168449,24.942269,Mo-Fr 10:00-19:30; Sa 10:00-18:30; Su 12:00-17:30,881126d331fffff,891126d3313ffff,False,0.6,True,81
-n6049453047,Pupu,restaurant,,60.168185,24.942496,Mo-Fr 10:00-21:00; Sa 10:00-19:00; Su 12:00-18:00,881126d331fffff,891126d3313ffff,False,1.2,True,81
-n6049453048,Robert's Coffee Netcup,cafe,,60.168659,24.941633,Mo-Fr 07:00-20:00; Sa 08:00-19:00; Su 10:30-18:00,881126d331fffff,891126d3313ffff,False,0.6,True,81
-n6049453049,Robert’s Coffee Bubbles & Bites,cafe,,60.168341,24.942464,Mo-Fr 08:00-21:00; Sa 09:00-19:00; Su 11:00-18:00,881126d331fffff,891126d3313ffff,False,0.6,True,81
-n6049453051,Joe & The Juice,cafe,Joe & The Juice,60.168353,24.942568,Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00,881126d331fffff,891126d3313ffff,False,0.6,True,81
+n6049453018,Fazer Café 8th Floor,cafe,,60.168449,24.942269,Mo-Fr 10:00-19:30; Sa 10:00-18:30; Su 12:00-17:30,881126d331fffff,891126d3313ffff,False,0.6,True,91
+n6049453047,Pupu,restaurant,,60.168185,24.942496,Mo-Fr 10:00-21:00; Sa 10:00-19:00; Su 12:00-18:00,881126d331fffff,891126d3313ffff,False,1.2,True,91
+n6049453048,Robert's Coffee Netcup,cafe,,60.168659,24.941633,Mo-Fr 07:00-20:00; Sa 08:00-19:00; Su 10:30-18:00,881126d331fffff,891126d3313ffff,False,0.6,True,-1
+n6049453049,Robert’s Coffee Bubbles & Bites,cafe,,60.168341,24.942464,Mo-Fr 08:00-21:00; Sa 09:00-19:00; Su 11:00-18:00,881126d331fffff,891126d3313ffff,False,0.6,True,91
+n6049453051,Joe & The Juice,cafe,Joe & The Juice,60.168353,24.942568,Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00,881126d331fffff,891126d3313ffff,False,0.6,True,91
 n6054365876,Murasaki,restaurant,,60.16985,24.927387,"Sa 12:00-15:00,17:00-22:00; We,Th 11:00-15:00,17:00-21:00; Tu 17:00-21:00; Fr 11:00-15:00,17:00-22:00",881126d339fffff,891126d3393ffff,False,1.2,True,53
 n6060937277,Jungle Juice Bar,fast_food,,60.18683,24.978426,Mo-Fr 07:30-21:00; Sa 09:00-18:00; Su 12:00-18:00,881126d067fffff,891126d066fffff,False,1.5,True,43
 n6060937278,Makaronitehdas,restaurant,,60.186458,24.979312,Mo-Fr 11:00-21:00; Sa 11:00-18:00; Su 12:00-18:00,881126d067fffff,891126d066fffff,False,1.2,True,43
@@ -1176,18 +1175,18 @@ n6252399997,John Scott’s,restaurant,,60.17066,24.934965,Mo-Tu 11:00-23:00; We-
 n6282875185,Café Kasarmi,cafe,,60.176675,24.916266,Mo-Fr 08:00-14:00; Sa 09:00-14:00,881126d31dfffff,891126d31cbffff,False,0.6,True,-1
 n6284009629,Meiccu,restaurant,,60.194752,24.899835,Mo-Tu 11:00-15:00; We-Th 11:00-22:00; Fr 11:00-23:00; Sa 15:00-23:00,881126d22dfffff,891126d22cfffff,False,1.2,True,-1
 n6286518101,Friends & Brgrs,restaurant,,60.160043,24.881173,Mo-Sa 10:00-21:00; Su 12:00-20:00,881126d347fffff,891126d3447ffff,False,1.2,True,40
-n6286518102,Kahvila Puhuri,cafe,,60.159632,24.879212,Mo-Fr 10:00-18:00; Sa 09:00-17:00,881126d345fffff,891126d3447ffff,False,0.6,True,40
+n6286518102,Kahvila Puhuri,cafe,,60.159632,24.879212,Mo-We 10:00-17:00; Th-Fr 10:00-18:00; Sa 09:00-17:00,881126d345fffff,891126d3447ffff,False,0.6,True,40
 n6301483255,Pizza Benitto,fast_food,,60.224022,24.860843,Mo-Su 10:00-24:00; Mo-Fr 00:00-02:00; Sa-Su 00:00-05:00,881126d243fffff,891126d2427ffff,False,1.5,True,-1
 n6303070674,JK Shop,convenience,,60.184925,24.916602,Mo-Fr 09:00-21:00; Sa 10:00-20:00; Su 11:00-20:00,881126d319fffff,891126d318bffff,False,1.0,True,14
 n6313848939,Levant,restaurant,,60.148887,24.882147,,881126d369fffff,891126d3683ffff,False,1.2,False,-1
 n6325027128,Paiste,restaurant,,60.191479,25.023958,,881126d1c9fffff,891126d1c8bffff,False,1.2,False,-1
-n6326864346,Luckiefun's,restaurant,,60.169898,24.940511,Mo-Th 10:30-21:00; Fr 10:30-22:00; Sa 12:00-22:00; Su 12:00-21:00,881126d331fffff,891126d3317ffff,False,1.2,True,81
-n6326867734,Social Burgerjoint,fast_food,,60.170108,24.941462,Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 12:00-21:00,881126d331fffff,891126d3317ffff,False,1.5,True,81
-n6326871950,Döner Harju,restaurant,,60.169788,24.941438,Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 11:00-22:00; Su 12:00-20:00,881126d331fffff,891126d3317ffff,False,1.2,True,81
-n6326877371,Sushibar+wine,restaurant,,60.169711,24.941723,,881126d331fffff,891126d3317ffff,False,1.2,False,81
-n6328867286,Gateau,bakery,,60.169981,24.941746,Mo-Fr 07:00-20:00; Sa 10:00-19:00; Su 12:00-18:00,881126d331fffff,891126d3317ffff,False,0.5,True,81
-n6328867287,Jungle Juice Bar,fast_food,,60.169949,24.941588,,881126d331fffff,891126d3317ffff,False,1.5,False,81
-n6328879941,Fazer Café,cafe,,60.169696,24.941762,Mo-Sa 07:30-21:00; Su 09:00-20:00,881126d331fffff,891126d3317ffff,False,0.6,True,81
+n6326864346,Luckiefun's,restaurant,,60.169898,24.940511,Mo-Th 10:30-21:00; Fr 10:30-22:00; Sa 12:00-22:00; Su 12:00-21:00,881126d331fffff,891126d3317ffff,False,1.2,True,89
+n6326867734,Social Burgerjoint,fast_food,,60.170108,24.941462,Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 12:00-21:00,881126d331fffff,891126d3317ffff,False,1.5,True,89
+n6326871950,Döner Harju,restaurant,,60.169788,24.941438,Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 11:00-22:00; Su 12:00-20:00,881126d331fffff,891126d3317ffff,False,1.2,True,89
+n6326877371,Sushibar+wine,restaurant,,60.169711,24.941723,,881126d331fffff,891126d3317ffff,False,1.2,False,89
+n6328867286,Gateau,bakery,,60.169981,24.941746,Mo-Fr 07:00-20:00; Sa 10:00-19:00; Su 12:00-18:00,881126d331fffff,891126d3317ffff,False,0.5,True,89
+n6328867287,Jungle Juice Bar,fast_food,,60.169949,24.941588,,881126d331fffff,891126d3317ffff,False,1.5,False,89
+n6328879941,Fazer Café,cafe,,60.169696,24.941762,Mo-Sa 07:30-21:00; Su 09:00-20:00,881126d331fffff,891126d3317ffff,False,0.6,True,89
 n6362280896,Ravintola Mäkenlänkulma,restaurant,,60.196991,24.95174,"Su-Th 10:30-22:00; Fr,Sa 10:30-04:00",881126d06bfffff,891126d044fffff,False,1.2,True,4
 n6371960758,Alepa,convenience,Alepa,60.241578,24.885068,24/7,881126d219fffff,891126d2197ffff,False,1.0,True,44
 n6378543394,King Kebab Kallio,restaurant,,60.18848,24.956083,Mo-Th 10:30-22:30; Fr-Sa 11:00-24:00; Su 11:00-22:30,881126d061fffff,891126d0617ffff,False,1.2,True,62
@@ -1213,7 +1212,7 @@ n6644109785,PRIMO,bakery,,60.168797,24.912274,"Fr 12:00-18:00; Sa, Su 10:00-18:0
 n6654531585,Café Meli,cafe,,60.187456,24.956607,"Mo,We-Fr 08:00-20:00; Tu 07:00-20:00; Sa 09:00-20:00; Su 10:00-18:00",881126d061fffff,891126d0613ffff,False,0.6,True,62
 n6660555490,Ravintola Bruket,restaurant,,60.182535,24.959507,Mo-Fr 08:00-16:00,881126d065fffff,891126d0657ffff,False,1.2,True,-1
 n6680376297,RAMS ROASTERS,cafe,,60.158091,24.949074,"Mo-Fr 10:00-17:00; Sa,Su 11:00-16:00",881126d335fffff,891126d335bffff,False,0.6,True,-1
-n6691797488,Pihka,restaurant,,60.165925,24.948005,,881126d331fffff,891126d330bffff,False,1.2,False,83
+n6691797488,Pihka,restaurant,,60.165925,24.948005,,881126d331fffff,891126d330bffff,False,1.2,False,82
 n6695374725,Napos,restaurant,,60.158897,24.946134,Mo-Th 11:00-19:00; Fr 11:00-21:00; Sa 13:00-22:00,881126d335fffff,891126d335bffff,False,1.2,True,1
 n6697287985,Cafe Pacifico,cafe,,60.166689,24.935858,We-Th 11:00-23:00; Fr-Sa 11:00-02:00; Su 11:00-16:00,881126d339fffff,891126d338bffff,False,0.6,True,-1
 n6742391537,Sandro Kortteli,restaurant,,60.169782,24.933629,Mo-Th 11:00-20:00; Fr 11:00-21:00; Sa 12:00-21:00; Su 12:00-16:00,881126d339fffff,891126d3383ffff,False,1.2,True,67
@@ -1230,7 +1229,7 @@ n6791974363,Pizzakuningas,fast_food,,60.248896,25.008856,,881126d0cbfffff,891126
 n6830009428,Gohan Wine Bar,restaurant,,60.168886,24.95223,,881126d331fffff,891126d330fffff,False,1.2,False,54
 n6833186947,Lie Mi,restaurant,,60.181475,24.949891,"Mo-Th 11:00-22:00, Fr-Sa 12:00-23:00, Su 12:00-22:00",881126d06dfffff,891126d06c3ffff,True,3.5999999999999996,True,60
 n6834235485,K-Market,convenience,K-Market,60.167451,24.962208,Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 09:00-22:00,881126d337fffff,891126d336fffff,False,1.0,True,-1
-n6845359098,Namnam,restaurant,,60.187877,24.953308,Tu-Fr 10:30-20:00; Sa 12:00-20:00,881126d069fffff,891126d068fffff,False,1.2,True,62
+n6845359098,Namnam,restaurant,,60.187877,24.953291,Tu-Fr 10:30-20:00; Sa 12:00-20:00,881126d069fffff,891126d068fffff,False,1.2,True,62
 n6853046556,Alepa,convenience,Alepa,60.174789,25.037878,Mo-Sa 06:30-22:00; Su 09:00-22:00,881126d1e9fffff,891126d1e9bffff,False,1.0,True,-1
 n6872639594,Ravintola Perho,restaurant,,60.170782,24.920973,,881126d303fffff,891126d3023ffff,False,1.2,False,-1
 n6875223266,Buenos Aires Cafe/Bar,cafe,,60.166064,24.932312,,881126d339fffff,891126d33d7ffff,False,0.6,False,-1
@@ -1271,7 +1270,7 @@ n7222041370,The Souk,restaurant,,60.169561,24.933945,Mo-Th 11:00-21:00; Fr-Sa 11
 n7222846002,Café Saurahuone,cafe,,60.216484,24.95401,Mo-Th 11:00-20:00; Fr 11:00-22:00; Sa 10:00-22:00,881126d055fffff,891126d05cfffff,False,0.6,True,-1
 n7223091608,Victoria Patisserie Jätkäsaari,cafe,,60.158709,24.915383,,881126d305fffff,891126d3043ffff,False,0.6,False,42
 n7229899529,Lofi Tea,cafe,,60.166697,24.95144,,881126d331fffff,891126d3373ffff,False,0.6,False,-1
-n7230539497,Scolare,restaurant,,60.165798,24.949863,"Mo 17:00-00:00; Tu-Fr 11:30-15:00, 17:00-00:00; Sa 16:00-00:00",881126d331fffff,891126d330bffff,False,1.2,True,86
+n7230539497,Scolare,restaurant,,60.165798,24.949863,"Mo 17:00-00:00; Tu-Fr 11:30-15:00, 17:00-00:00; Sa 16:00-00:00",881126d331fffff,891126d330bffff,False,1.2,True,85
 n7250272756,Café Linkosuo Esplanadi,cafe,,60.167097,24.949202,Mo-Fr 08:00-15:00,881126d331fffff,891126d330bffff,False,0.6,True,54
 n7265779807,Trattoria Sogno,restaurant,,60.181657,24.926566,Tu-Th 11:00-22:00; Fr-Sa 11:00-00:00,881126d311fffff,891126d310bffff,False,1.2,True,9
 n7271219100,Ravintola Vesilinna,restaurant,,60.20687,24.917142,,881126d223fffff,891126d222fffff,False,1.2,False,-1
@@ -1295,7 +1294,7 @@ n7625151589,Robert's Coffee,cafe,,60.166541,24.942881,Mo-Th 07:30-20:00; Fr 07:3
 n7625370479,Farouge,restaurant,,60.164696,24.94999,,881126d335fffff,891126d330bffff,False,1.2,False,-1
 n7629116265,Ravintola skörd,restaurant,,60.163977,24.937715,,881126d33dfffff,891126d33c7ffff,False,1.2,False,-1
 n7646214407,Kaupungintalon ravintola,restaurant,,60.168546,24.953033,,881126d337fffff,891126d330fffff,False,1.2,False,54
-n7646246528,Biblos,restaurant,,60.166916,24.945006,Mo-Fr 10:30-18:00,881126d331fffff,891126d3303ffff,False,1.2,True,84
+n7646246528,Biblos,restaurant,,60.166916,24.945006,Mo-Fr 10:30-18:00,881126d331fffff,891126d3303ffff,False,1.2,True,83
 n7648491057,La Galleria,restaurant,,60.16854,24.950821,Tu-Fr 16:00-23:00; Sa 13:00-23:00; Su 12:00-22:00,881126d331fffff,891126d330fffff,False,1.2,True,54
 n7648491060,Neuhaus Café,cafe,,60.168636,24.950811,Mo-Sa 11:00-17:00; Su 12:00-17:00,881126d331fffff,891126d330fffff,False,0.6,True,54
 n7648535938,Sofia Bistro,restaurant,,60.168586,24.951237,,881126d331fffff,891126d330fffff,False,1.2,False,54
@@ -1306,7 +1305,7 @@ n7655246570,Sen Viet,restaurant,,60.153351,24.910393,Mo-Fr 10:30-21:00; Sa 11:00
 n7663173755,Norilla,restaurant,,60.174013,24.922769,Mo-Fr 11:00-21:00; Sa 12:00-21:00,881126d303fffff,891126d3027ffff,False,1.2,True,-1
 n7669285437,Proggis,cafe,,60.160953,24.943111,Mo-Fr 10:00-17:00; Sa-Su 12:00-16:00,881126d335fffff,891126d3353ffff,False,0.6,True,56
 n7669516093,Salajar,restaurant,,60.163091,24.941981,,881126d33dfffff,891126d33cfffff,False,1.2,False,55
-n7673005236,Rue Madame,restaurant,,60.167937,24.948107,Mo-Th 08:00-23:00; Fr 08:00-24:00; Sa 09:00-24:00; Su 10:00-18:00,881126d331fffff,891126d3303ffff,False,1.2,True,88
+n7673005236,Rue Madame,restaurant,,60.167937,24.948107,Mo-Th 08:00-23:00; Fr 08:00-24:00; Sa 09:00-24:00; Su 10:00-18:00,881126d331fffff,891126d3303ffff,False,1.2,True,87
 n7673280560,Pitäjänmäen osuusruokala,restaurant,,60.221103,24.868582,Mo-Fr 07:00-17:30,881126d209fffff,891126d2097ffff,False,1.2,True,-1
 n7673283345,Hörnan,cafe,,60.161481,24.945519,,881126d335fffff,891126d3353ffff,False,0.6,False,1
 n7673571009,Harbour Tap & Taste,restaurant,,60.183914,24.983137,"Mo-Th 10:00-24:00; Fr,Sa 10:00-02:00; Su 12:00-24:00",881126d02dfffff,891126d02d3ffff,False,1.2,True,-1
@@ -1341,13 +1340,13 @@ n8345449585,Lounasravintola Antell Allergiatalo,restaurant,,60.193965,24.894134,
 n8355681385,Bella Marina,restaurant,,60.185113,25.028388,,881126d1cdfffff,891126d1ccfffff,False,1.2,False,-1
 n8377913157,Kirkuk,restaurant,,60.150684,24.886389,Mo-Fr 10:00-21:30; Sa 11:00-22:00; Su 11:00-21:00,881126d369fffff,891126d36bbffff,False,1.2,True,-1
 n8496240687,K-Market,convenience,K-Market,60.230573,24.998386,Mo-Fr 06:30-23:00; Sa 08:00-23:00; Su 09:00-23:00,881126d013fffff,891126d0133ffff,False,1.0,True,-1
-n8527470833,Fazer Cafe Lauttasaari,cafe,Fazer,60.160553,24.881124,Mo-Sa 09:00-17:00,881126d347fffff,891126d3473ffff,False,0.6,True,40
+n8527470833,Fazer Cafe Lauttasaari,cafe,Fazer,60.160553,24.881124,Mo-Fr 07:30-18:00; Sa-Su 09:00-18:00,881126d347fffff,891126d3473ffff,False,0.6,True,40
 n8601392838,Brasserie Grand,restaurant,,60.172072,24.942269,Tu-Sa 17:00-22:00,881126d33bfffff,891126d3317ffff,False,1.2,True,-1
 n8700462717,Eestin Herkut,convenience,,60.231344,24.882851,Mo-Fr 11:00-20:00; Sa 11:00-19:00; Su 12:00-18:00,881126d257fffff,891126d21d3ffff,False,1.0,True,-1
 n8705159718,S-market,supermarket,S-market,60.242422,24.995501,24/7,881126d0c9fffff,891126d0cd7ffff,False,1.5,True,-1
 n8741525698,Casa Haga,cafe,,60.217808,24.893332,Tu-Th 11:00-18:00; Fr-Sa 11:00-19:00,881126d207fffff,891126d2077ffff,False,0.6,True,-1
 n8768084124,Fazer Café Kaisaniemi,cafe,Fazer,60.172282,24.947723,Mo-Fr 07:30-19:00; Sa 09:00-19:00; Su 09:30-18:00,881126d331fffff,891126d3307ffff,True,1.7999999999999998,True,59
-n8781440149,Relove Café Stockmann,cafe,,60.167999,24.94253,Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00,881126d331fffff,891126d3313ffff,False,0.6,True,81
+n8781440149,Relove Café Stockmann,cafe,,60.167999,24.94253,Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00,881126d331fffff,891126d3313ffff,False,0.6,True,91
 n8808860757,Golden Cafe & Pizza,fast_food,,60.241262,24.884476,Mo-Fr 10:00-22:00; Sa-Su 11:00-22:00,881126d219fffff,891126d2197ffff,False,1.5,True,44
 n8813067606,Subway,fast_food,Subway,60.214935,24.875719,Mo-Fr 08:00-23:00; Sa 10:00-23:00; Su 11:00-23:00,881126d20dfffff,891126d20c7ffff,False,1.5,True,-1
 n8823633240,Miss Sushi,restaurant,,60.171323,24.958711,,881126d333fffff,891126d332bffff,False,1.2,False,20
@@ -1403,7 +1402,7 @@ n9015171074,Bakery Manteli,bakery,,60.198793,24.930853,Mo-Su 09:00-21:00,881126d
 n9015171082,Dolce Italia,restaurant,,60.19865,24.930064,,881126d04dfffff,891126d04c3ffff,False,1.2,False,38
 n9051770491,Alepa,convenience,Alepa,60.187815,24.982351,Mo-Fr 07:00-23:00; Sa 08:00-23:00; Su 10:00-23:00,881126d029fffff,891126d029bffff,False,1.0,True,43
 n9066596128,Alepa,convenience,Alepa,60.219689,24.928694,Mo-Sa 06:30-23:00; Su 09:00-23:00,881126d237fffff,891126d2373ffff,False,1.0,True,49
-n9126228702,Kakkugalleria,cafe,,60.168347,24.942687,Mo-Fr 09:30-20:00; Sa 10:00-19:00; Su 11:30-18:00,881126d331fffff,891126d3313ffff,False,0.6,True,81
+n9126228702,Kakkugalleria,cafe,,60.168347,24.942687,Mo-Fr 09:30-20:00; Sa 10:00-19:00; Su 11:30-18:00,881126d331fffff,891126d3313ffff,False,0.6,True,91
 n9126238136,Third Place,restaurant,,60.171506,24.925282,We-Th 16:00-23:00; Fr 16:00-24:00; Sa 12:00-24:00,881126d303fffff,891126d302fffff,False,1.2,True,-1
 n9126336010,Ravintola Töölö,restaurant,,60.171597,24.923091,"Mo-We 11:00-15:00; Th,Fr 11:00-22:00; Sa 14:00-22:00",881126d303fffff,891126d302fffff,False,1.2,True,-1
 n9166059022,Rummun Ruoka&Puoti,restaurant,,60.182815,24.923019,,881126d311fffff,891126d311bffff,False,1.2,False,15
@@ -1428,7 +1427,7 @@ n9570368598,Foody,restaurant,,60.194301,25.03317,Mo-Fr 10:30-14:30,881126d1c1fff
 n9570368607,Luckiefun's Sushibuffet,restaurant,,60.194148,25.0338,Mo-Fr 10:30-20:45; Sa 12:00-20:45; Su 12:00-18:45,881126d1c1fffff,891126d1c07ffff,False,1.2,True,36
 n9571241108,Penang Kitchen,restaurant,,60.211169,25.054157,"Mo-Fr 11:00-15:00, 15:00-20:00; Sa, Su 12:00-18:00",881126d1d1fffff,891126d1d0fffff,False,1.2,True,-1
 n9581650464,Lidl,supermarket,Lidl,60.190403,24.912409,Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 10:00-22:00,881126d319fffff,891126d224bffff,False,1.5,True,39
-n9595092848,Olivia Central Station,restaurant,,60.170897,24.940781,"Mo-Th 11:00-22:00; Su 12:00-21:30; Fr, Sa 11:00-23:00",881126d331fffff,891126d3317ffff,False,1.2,True,81
+n9595092848,Olivia Central Station,restaurant,,60.170897,24.940781,"Mo-Th 11:00-22:00; Su 12:00-21:30; Fr, Sa 11:00-23:00",881126d331fffff,891126d3317ffff,False,1.2,True,92
 n9620810044,Putte's,restaurant,,60.181364,24.97873,Mo-Fr 16:00-22:00; Sa 12:00-22:00; Su 13:00-21:00,881126d15bfffff,891126d15a7ffff,True,3.5999999999999996,True,-1
 n9663354817,Tandoori Villa,restaurant,,60.185108,24.983768,,881126d02dfffff,891126d02d7ffff,False,1.2,False,-1
 n9679985017,St george bakery,bakery,,60.166694,24.94079,Mo-Fr 08:00-18:00; Sa 09:00-19:00; Su 09:00-18:00,881126d331fffff,891126d3313ffff,False,0.5,True,-1
@@ -1451,7 +1450,7 @@ n9754245274,Bistro Bryk,restaurant,,60.208551,24.975453,Mo-Fr 11:00-23:00; Sa 13
 n9754264197,Bistro K,restaurant,,60.19019,24.964046,,881126d061fffff,891126d0607ffff,False,1.2,False,-1
 n9754280497,Nordic Light Restaurant,restaurant,,60.207936,24.97788,,881126d001fffff,891126d0007ffff,False,1.2,False,-1
 n9755027806,Niska,restaurant,,60.169014,24.959615,Tu-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 13:00-20:00,881126d337fffff,891126d3367ffff,False,1.2,True,2
-n9776452062,Ruohonjuuri,supermarket,,60.169829,24.939166,Mo-Fr 09:00-21:00; Sa 09:00-19:00; Su 12:00-18:00,881126d339fffff,891126d338fffff,False,1.5,True,81
+n9776452062,Ruohonjuuri,supermarket,,60.169829,24.939166,Mo-Fr 09:00-21:00; Sa 09:00-19:00; Su 12:00-18:00,881126d339fffff,891126d338fffff,False,1.5,True,-1
 n9807326517,Burgers & Wine,restaurant,,60.197841,24.928756,"Mo-Tu 16:00-22:00, We-Th 11:00-23:00, Fr 11:00-24:00, Sa 13:00-24:00",881126d04dfffff,891126d04c3ffff,False,1.2,True,38
 n9807394617,Tower,restaurant,,60.198882,24.930587,Mo-Tu 09:00-22:00; We-Fr 09:00-01:00; Sa 11:00-01:00,881126d04dfffff,891126d04c3ffff,False,1.2,True,38
 n9807394717,Limone,restaurant,Limone,60.198648,24.930423,Mo-Th 09:00-21:00; Fr 09:00-22:00; Sa 11:00-22:00; Su 12:00-21:00,881126d04dfffff,891126d04c3ffff,False,1.2,True,38
@@ -1465,7 +1464,7 @@ n9870770490,Krung Thep Thai Bistro,restaurant,,60.211777,24.978267,Tu-Th 11:00-2
 n9871776944,Gastrogrill Muré,restaurant,,60.168005,24.951373,Mo 16:00-22:00; Tu 11:30-22:00; We-Th 11:30-22:30; Fr 11:30-23:00; Sa 15:00-23:00,881126d331fffff,891126d330fffff,False,1.2,True,54
 n9914707053,Alepa,convenience,Alepa,60.166664,24.964861,24/7,881126d337fffff,891126d336fffff,False,1.0,True,51
 n9946866517,DIF Döner,restaurant,,60.163294,24.916545,,881126d307fffff,891126d3073ffff,False,1.2,False,5
-n9947829717,Rioni Helsinki,restaurant,,60.166563,24.94788,"Mo-Th 16:00-23:00, Fr 16:00-24:00, Sa 13:00-24:00, Su 13:00-22:00",881126d331fffff,891126d330bffff,False,1.2,True,83
+n9947829717,Rioni Helsinki,restaurant,,60.166563,24.94788,"Mo-Th 16:00-23:00, Fr 16:00-24:00, Sa 13:00-24:00, Su 13:00-22:00",881126d331fffff,891126d330bffff,False,1.2,True,82
 n9953372417,Puksun Pizza,restaurant,,60.251894,24.98651,"Mo-Fr 10:30-22:00; Sa,Su 11:00-22:00",881126d2b5fffff,891126d2b53ffff,False,1.2,True,-1
 n9955646877,Inferno Kebab ja Pizza,restaurant,,60.219645,24.927114,"Tu-Th 10:30-22:00, Fr 10:30-23:00, Sa 11:00-23:00, Su 11:00-21:00",881126d237fffff,891126d2373ffff,False,1.2,True,49
 n9955885017,K-Market,convenience,K-Market,60.203595,24.894678,Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 09:00-21:00,881126d229fffff,891126d228fffff,False,1.0,True,-1
@@ -1491,12 +1490,12 @@ n10100186340,Wan Aroy,restaurant,,60.197,25.054574,Mo 11:00-15:00; Tu-Sa 11:00-2
 n10102670472,Yesterday,cafe,,60.224218,25.072564,"Mo-Fr 09:00-18:00, Sa 10:00-18:00",881126d0a5fffff,891126d0a47ffff,False,0.6,True,34
 n10102818186,Lopez Tacos,restaurant,,60.16917,24.933579,Mo-Fr 11:00-21:30; Sa 12:00-22:00; Su off,881126d339fffff,891126d3383ffff,False,1.2,True,67
 n10102871123,Lie Mi,restaurant,,60.169274,24.933423,Mo-Fr 11:00-21:00; Sa 12:00-21:00; Su 12:00-18:00,881126d339fffff,891126d3383ffff,False,1.2,True,67
-n10110539113,Bastard Burgers,fast_food,,60.169281,24.945327,Mo-Th 10:30-22:00; Fr-Sa 10:30-01:00; Su 12:00-22:00,881126d331fffff,891126d3303ffff,False,1.5,True,82
+n10110539113,Bastard Burgers,fast_food,,60.169281,24.945327,Mo-Th 10:30-22:00; Fr-Sa 10:30-01:00; Su 12:00-22:00,881126d331fffff,891126d3303ffff,False,1.5,True,81
 n10116628053,Levain Merikortteli,restaurant,,60.158512,24.93326,Mo-Fr 08:00-18:00; Sa 08:30-18:00; Su 09:00-17:00,881126d33dfffff,891126d33dbffff,False,1.2,True,19
 n10116667154,Kamalig,restaurant,,60.16315,24.9296,,881126d33dfffff,891126d33d3ffff,False,1.2,False,7
 n10137231377,Le Jardin,cafe,,60.161341,24.890232,Tu-Fr 08:00-17:00; Sa 08:00-15:00; Su 08:00-13:00,881126d347fffff,891126d346fffff,False,0.6,True,-1
 n10154100647,Lidl,supermarket,Lidl,60.193043,24.946846,Mo-Sa 08:00-21:00; Su 10:00-21:00,881126d045fffff,891126d044bffff,False,1.5,True,48
-n10160995173,Zhao Tea,cafe,,60.169795,24.944645,Mo-Sa 12:00-19:00; Su 12:00-18:00; PH off,881126d331fffff,891126d3317ffff,False,0.6,True,82
+n10160995173,Zhao Tea,cafe,,60.169795,24.944645,Mo-Sa 12:00-19:00; Su 12:00-18:00; PH off,881126d331fffff,891126d3317ffff,False,0.6,True,81
 n10174419774,Bolle,bakery,,60.204723,25.034464,We-Fr 10:00-14:00; Sa 10:00-13:00,881126d1ddfffff,891126d1dd3ffff,False,0.5,True,-1
 n10197832359,Ax Restaurant,restaurant,,60.158325,24.913992,"Mo-We 07:00-22:00; Th, Fr 07:00-00:00; Sa 07:30-22:00",881126d305fffff,891126d3043ffff,False,1.2,True,42
 n10202231026,Ravintola Masala Hut,restaurant,,60.188833,24.974894,Mo-Fr 11:00-21:00; Sa 12:00-21:00,881126d067fffff,891126d0667ffff,True,3.5999999999999996,True,43
@@ -1507,19 +1506,19 @@ n10215539072,YLE STUDIO 10,restaurant,,60.205395,24.92266,,881126d049fffff,89112
 n10224934146,Cafe Metsäpaahtimo,cafe,,60.168716,24.91206,"Sa, Su 10:00-18:00",881126d301fffff,891126d3007ffff,False,0.6,True,-1
 n10228753317,Osteria dei Gusti,restaurant,,60.173465,24.931692,"Mo-We 11:00-14:30,17:00-23:00; Th,Fr 11:00-23:00; Sa 13:00-23:00",881126d339fffff,891126d314bffff,False,1.2,True,11
 n10240278501,Ravintola Svengi,fast_food,Palmia,60.220574,24.943805,Mo-Fr 07:30-14:00,881126d05dfffff,891126d05d7ffff,False,1.5,True,-1
-n10271203910,Jungle Juice Bar,fast_food,,60.171007,24.941382,Mo-Fr 06:30-21:00; Sa 07:30-20:00; Su 09:00-18:00,881126d331fffff,891126d3317ffff,False,1.5,True,81
-n10271214809,Gateau,cafe,,60.171017,24.941594,Mo-Fr 06:00-21:00; Sa 07:30-20:00; Su 08:30-19:00,881126d331fffff,891126d3317ffff,False,0.6,True,81
+n10271203910,Jungle Juice Bar,fast_food,,60.171007,24.941382,Mo-Fr 06:30-21:00; Sa 07:30-20:00; Su 09:00-18:00,881126d331fffff,891126d3317ffff,False,1.5,True,92
+n10271214809,Gateau,cafe,,60.171017,24.941594,Mo-Fr 06:00-21:00; Sa 07:30-20:00; Su 08:30-19:00,881126d331fffff,891126d3317ffff,False,0.6,True,92
 n10293610009,Bär Bar Freda,cafe,,60.164855,24.936026,Mo-Fr 08:00-18:00; Sa 08:30-16:00; Su 08:30-14:00,881126d33dfffff,891126d33c7ffff,False,0.6,True,69
-n10300470509,Cafe Eliel,cafe,,60.171046,24.940611,Mo-Sa 07:00-21:00; Su 08:00-20:00,881126d331fffff,891126d3317ffff,False,0.6,True,81
+n10300470509,Cafe Eliel,cafe,,60.171046,24.940611,Mo-Sa 07:00-21:00; Su 08:00-20:00,881126d331fffff,891126d3317ffff,False,0.6,True,92
 n10304551071,Seksico Viiskulma,fast_food,,60.160532,24.941727,"Mo-Fr 11:00-22:00; Sa,Su 12:00-22:00",881126d33dfffff,891126d3353ffff,False,1.5,True,56
 n10304582809,Enchanté Café,bakery,,60.16708,24.934649,Mo-Fr 10:00-19:00; Sa 10:00-20:00; Su 10:00-18:00,881126d339fffff,891126d338bffff,False,0.5,True,70
 n10553197380,Quê Em,restaurant,,60.168169,24.934163,Mo-Th 11:00-22:00; Fr 11:00-24:00; Sa 12:00-24:00; Su 12:00-22:00,881126d339fffff,891126d338bffff,False,1.2,True,-1
 n10556811306,Garden By Olo,restaurant,,60.168305,24.954876,Mo-Su 08:00-23:00,881126d337fffff,891126d3377ffff,False,1.2,True,54
-n10559145548,My Salad Bar,restaurant,,60.170257,24.940809,,881126d331fffff,891126d3317ffff,False,1.2,False,81
+n10559145548,My Salad Bar,restaurant,,60.170257,24.940809,,881126d331fffff,891126d3317ffff,False,1.2,False,89
 n10563588575,Espresso House,cafe,Espresso House,60.250987,25.012587,Mo-Fr 07:30-20:00; Sa 09:00-19:00; Su 10:00-19:00,881126d0c3fffff,891126d0c33ffff,False,0.6,True,17
 n10563588580,Kahvila Loiske,cafe,,60.251209,25.016381,Mo-Fr 08:00-20:00; Sa 10:00-17:00; Su 10:00-16:00,881126d0c3fffff,891126d0c37ffff,False,0.6,True,-1
-n10574301409,QiTea,cafe,,60.170158,24.940812,Mo-Sa 11:00-21:30; Su 12:00-21:00,881126d331fffff,891126d3317ffff,False,0.6,True,81
-n10574301410,Tap & Table,restaurant,,60.168903,24.941053,Mo-Th 11:00-23:00; Fr 11:00-01:00; Sa 12:00-01:00; Su 12:00-23:00,881126d331fffff,891126d3313ffff,False,1.2,True,81
+n10574301409,QiTea,cafe,,60.170158,24.940812,Mo-Sa 11:00-21:30; Su 12:00-21:00,881126d331fffff,891126d3317ffff,False,0.6,True,89
+n10574301410,Tap & Table,restaurant,,60.168903,24.941053,Mo-Th 11:00-23:00; Fr 11:00-01:00; Sa 12:00-01:00; Su 12:00-23:00,881126d331fffff,891126d3313ffff,False,1.2,True,90
 n10577317522,Kirkkokahvila,cafe,,60.158472,24.869037,,881126d34dfffff,891126d34cfffff,False,0.6,False,-1
 n10577675571,Brokadi Tripla,restaurant,,60.198823,24.932502,"Mo-Fr 10:30-21:00; Sa,Su 12:00-21:00",881126d04dfffff,891126d04c3ffff,False,1.2,True,38
 n10578487659,Urban Rabbit,restaurant,,60.198186,24.931163,Mo-Th 14:00-22:00; Fr 14:00-23:00; Sa 12:00-23:00,881126d04dfffff,891126d04c3ffff,False,1.2,True,38
@@ -1569,7 +1568,7 @@ n10930004025,Uuno Pinza,restaurant,,60.152343,24.91131,Mo-Th 11:00-21:00; Fr 11:
 n10931534921,Laulu,restaurant,,60.169691,24.926075,,881126d339fffff,891126d3393ffff,False,1.2,False,53
 n10936600328,Umami Taste,restaurant,,60.193136,24.959166,Mo-Su 10:30-22:00,881126d06bfffff,891126d06abffff,False,1.2,True,3
 n10951816077,Pizzeria Via Tribunali,restaurant,,60.166299,24.96594,,881126d15dfffff,891126d336fffff,False,1.2,False,51
-n10968928005,Vibami,restaurant,,60.169639,24.94756,Mo-Th 11:00-21:30; Fr 11:00-22:00; Sa 12:00-22:00; Su 13:00-19:00,881126d331fffff,891126d3307ffff,False,1.2,True,85
+n10968928005,Vibami,restaurant,,60.169639,24.94756,Mo-Th 11:00-21:30; Fr 11:00-22:00; Sa 12:00-22:00; Su 13:00-19:00,881126d331fffff,891126d3307ffff,False,1.2,True,84
 n10970581662,Al-aqsa market,convenience,,60.251026,25.008935,Mo-Th 09:00-21:00; Fr 09:00-21:00; Sa 09:00-20:00; Su 10:00-20:00,881126d0cbfffff,891126d0cafffff,False,1.0,True,17
 n10973435865,Adzika Georgian Street Kitchen,restaurant,,60.181477,24.949084,Mo-Th 11:00-20:00; Fr-Sa 11:00-22:00,881126d06dfffff,891126d06c3ffff,False,1.2,True,60
 n10989018488,Elias Döner Kebab Töölö,restaurant,,60.189711,24.91397,Mo-Su 10:30-24:00,881126d319fffff,891126d3187ffff,False,1.2,True,-1
@@ -1581,15 +1580,15 @@ n10994592162,Mundial Oy,convenience,,60.18123,24.954296,Mo-Fr 09:00-19:00; Sa 10
 n11012063503,Tacoria,restaurant,,60.188465,24.954266,,881126d069fffff,891126d068fffff,False,1.2,False,62
 n11018182659,PSH-LOVE-KA by Pyshburg,cafe,,60.168683,24.935689,,881126d339fffff,891126d338bffff,False,0.6,False,77
 n11048551144,Huili,restaurant,Huili,60.220602,24.940509,Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 09:00-22:00,881126d059fffff,891126d059bffff,False,1.2,True,-1
-n11051991405,Olivia Kluuvi,restaurant,,60.169246,24.947644,Th 11:30-23:00; Su-We 11:30-22:00; Fr 12:00-23:00; Sa 13:00-21:00,881126d331fffff,891126d3303ffff,False,1.2,True,85
+n11051991405,Olivia Kluuvi,restaurant,,60.169246,24.947644,Th 11:30-23:00; Su-We 11:30-22:00; Fr 12:00-23:00; Sa 13:00-21:00,881126d331fffff,891126d3303ffff,False,1.2,True,84
 n11071067192,Cafe Taideterassi,cafe,,60.181606,24.936536,Mo-Su 10:00-21:00,881126d317fffff,891126d317bffff,False,0.6,True,-1
-n11079384605,Alexanderplats,restaurant,,60.166801,24.944627,"Mo-Fr 11:00-14:30,16:30-24:00; Sa 13:00-24:00",881126d331fffff,891126d3303ffff,False,1.2,True,84
+n11079384605,Alexanderplats,restaurant,,60.166801,24.944627,"Mo-Fr 11:00-14:30,16:30-24:00; Sa 13:00-24:00",881126d331fffff,891126d3303ffff,False,1.2,True,83
 n11084262002,Boneless,fast_food,,60.24086,24.885277,Mo-Th 10:30-21:00; Fr 10:30-22:00; Sa 11:00-22:00; Su 12:00-20:00,881126d219fffff,891126d2197ffff,False,1.5,True,44
-n11089376426,Chatime,cafe,Chatime,60.169745,24.94177,,881126d331fffff,891126d3317ffff,False,0.6,False,81
+n11089376426,Chatime,cafe,Chatime,60.169745,24.94177,,881126d331fffff,891126d3317ffff,False,0.6,False,89
 n11091802435,Kiina Supermarket,supermarket,,60.170079,24.933332,"Mo-Fr 10:00-20:00; Sa,Su 11:00-19:00",881126d339fffff,891126d3383ffff,False,1.5,True,67
-n11093303830,Biang!,restaurant,,60.169845,24.941435,"Mo-Th 11:00-21:00; Fr,Sa 11:00-22:00; Su 12:00-19:00",881126d331fffff,891126d3317ffff,False,1.2,True,81
-n11093304270,Espresso House,cafe,Espresso House,60.169556,24.940807,Mo-Fr 07:00-21:00; Sa 08:00-22:00; Su 09:00-21:00,881126d331fffff,891126d3317ffff,False,0.6,True,81
-n11093307442,Seastea,cafe,,60.169669,24.940791,,881126d331fffff,891126d3317ffff,False,0.6,False,81
+n11093303830,Biang!,restaurant,,60.169845,24.941435,"Mo-Th 11:00-21:00; Fr,Sa 11:00-22:00; Su 12:00-19:00",881126d331fffff,891126d3317ffff,False,1.2,True,89
+n11093304270,Espresso House,cafe,Espresso House,60.169556,24.940807,Mo-Fr 07:00-21:00; Sa 08:00-22:00; Su 09:00-21:00,881126d331fffff,891126d3317ffff,False,0.6,True,88
+n11093307442,Seastea,cafe,,60.169669,24.940791,,881126d331fffff,891126d3317ffff,False,0.6,False,-1
 n11093447536,Jungle Juice Bar,fast_food,,60.169606,24.943119,Mo-Fr 08:00-20:00; Sa 11:00-17:00; Su 12:00-16:00,881126d331fffff,891126d3317ffff,False,1.5,True,-1
 n11117323163,No. 5 Coffee,restaurant,,60.171047,24.957471,Mo-Fr 10:00-16:00,881126d333fffff,891126d332bffff,False,1.2,True,20
 n11119186712,Food&Co.,restaurant,,60.177063,24.950499,Mo-Fr 08:00-15:00,881126d333fffff,891126d3337ffff,False,1.2,True,-1
@@ -1628,18 +1627,18 @@ n11343787592,Picnic,fast_food,,60.169392,24.933274,Mo-Sa 07:00-22:00; Su 08:00-2
 n11350442774,UniCafe Kaisa-talo,cafe,UniCafe,60.171144,24.947861,Mo-Fr 08:00-19:45,881126d331fffff,891126d3307ffff,False,0.6,True,59
 n11352080850,Vene Bar & Bistro,restaurant,,60.169308,25.015904,Mo 10:30-22:00; Tu 10:30-00:00; We 10:30-22:00; Th 10:30-00:00; Fr 10:30-02:00; Sa 12:00-02:00; Su 12:00-22:00,881126d111fffff,891126d111bffff,False,1.2,True,-1
 n11356537195,Chingu BBQ,restaurant,,60.189915,24.976382,Mo-Th 10:30-21:00; Fr 10:30-23:00; Sa 11:00-23:00; Su 12:00-21:00,881126d063fffff,891126d062bffff,False,1.2,True,-1
-n11361588341,Subway,fast_food,Subway,60.169507,24.9478,,881126d331fffff,891126d3307ffff,False,1.5,False,85
-n11361602705,Holy Crab,restaurant,,60.169504,24.947625,Mo-Th 11:00-22:00; Fr 11:00-24:00; Sa 13:00-24:00; Su 13:00-22:00,881126d331fffff,891126d3307ffff,False,1.2,True,85
+n11361588341,Subway,fast_food,Subway,60.169507,24.9478,,881126d331fffff,891126d3307ffff,False,1.5,False,84
+n11361602705,Holy Crab,restaurant,,60.169504,24.947625,Mo-Th 11:00-22:00; Fr 11:00-24:00; Sa 13:00-24:00; Su 13:00-22:00,881126d331fffff,891126d3307ffff,False,1.2,True,84
 n11370535366,Cafe & Terrace,cafe,,60.167142,24.957996,,881126d337fffff,891126d3363ffff,False,0.6,False,-1
 n11371603779,Little Big Café,cafe,,60.172494,24.940299,Mo-Fr 07:00-20:00; Sa 09:00-18:00; Su 10:00-18:00,881126d33bfffff,891126d33bbffff,False,0.6,True,-1
 n11377513963,Mogs Soppakeittiö,restaurant,,60.163065,24.929634,Mo-Fr 10:30-16:00; Sa 12:00-16:00,881126d33dfffff,891126d33d3ffff,False,1.2,True,7
-n11400030056,Street Canteen,restaurant,,60.168918,24.941164,Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 13:00-20:00,881126d331fffff,891126d3313ffff,False,1.2,True,81
+n11400030056,Street Canteen,restaurant,,60.168918,24.941164,Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 13:00-20:00,881126d331fffff,891126d3313ffff,False,1.2,True,90
 n11411948092,Thai Orchid Villa,restaurant,,60.168858,24.931835,,881126d339fffff,891126d3383ffff,False,1.2,False,67
 n11411948097,Luckiefun's,restaurant,,60.168986,24.932377,Mo-Fr 10:30-21:00; Sa 11:00-21:00; Su 12:00-21:00,881126d339fffff,891126d3383ffff,False,1.2,True,67
 n11415473315,,cafe,,60.152978,24.94649,,881126d149fffff,891126d1493ffff,False,0.6,False,-1
 n11415473316,HSS Paviljonki,restaurant,,60.151359,24.947274,,881126d149fffff,891126d1493ffff,False,1.2,False,-1
 n11462694744,Seoul 88,restaurant,,60.169189,24.933739,,881126d339fffff,891126d3383ffff,False,1.2,False,67
-n11492410864,Korat,restaurant,,60.160233,24.877716,,881126d345fffff,891126d340bffff,False,1.2,False,-1
+n11492410864,Korat Cafe Helsinki,restaurant,,60.160233,24.877716,Mo-Fr 11:00-21:00,881126d345fffff,891126d340bffff,False,1.2,True,-1
 n11500882229,K-Market,convenience,K-Market,60.181387,24.949403,Mo-Fr 07:00-23:00; Sa 09:00-23:00; Su 10:00-23:00,881126d06dfffff,891126d06c3ffff,False,1.0,True,60
 n11523759869,Pizzeria Via Tribunali,restaurant,,60.159195,24.937584,Su-We 11:00-21:00; Th 11:00-22:00; Fr 12:00-22:00; Sa 12:00-21:00,881126d33dfffff,891126d33cbffff,False,1.2,True,56
 n11523774269,,cafe,,60.168075,24.946804,Su-Tu 11:00-15:00; We-Th 11:00-20:00; Fr 11:00-18:00,881126d331fffff,891126d3303ffff,False,0.6,True,-1
@@ -1650,7 +1649,7 @@ n11584485060,Madam Roza Bistro & Cafe,restaurant,,60.191292,25.033722,Mo-Su 10:0
 n11597726246,Ravintola Kuutio,restaurant,,60.225721,24.90616,Mo-Fr 08:00-15:00,881126d239fffff,891126d2397ffff,False,1.2,True,-1
 n11597743622,Ravintola Chic,restaurant,,60.226972,24.90596,Mo-Fr 08:00-15:00,881126d215fffff,891126d214bffff,False,1.2,True,-1
 n11618638552,Ravintola Piano,restaurant,,60.19797,24.927857,Mo-Fr 10:30-14:00,881126d04dfffff,891126d04d3ffff,False,1.2,True,38
-n11621762390,By the Way,restaurant,,60.229649,24.970581,Mo-Th 10:00-21:00; Sa 12:00-23:00; Fr 10:00-23:00; Su 12:00-18:00,881126d053fffff,891126d052fffff,False,1.2,True,-1
+n11621762390,By the Way,restaurant,,60.229649,24.970581,"off ""toistaiseksi""",881126d053fffff,891126d052fffff,False,1.2,True,-1
 n11662312912,Three Belly's,restaurant,,60.189836,24.913731,"Tu-Th 16:00-22:00; Fr 11:00-23:00; Sa 14:00-23:00; Su,Mo off",881126d319fffff,891126d3187ffff,False,1.2,True,39
 n11663466603,Sture 16,restaurant,,60.192918,24.951785,Mo-Fr 11:00-13:30,881126d06bfffff,891126d06b3ffff,False,1.2,True,-1
 n11663466604,Green Factory Vallila,restaurant,,60.193722,24.951944,Mo-Fr 08:00-14:00,881126d06bfffff,891126d06b3ffff,False,1.2,True,-1
@@ -1661,8 +1660,8 @@ n11666874159,Ravintola Platta,restaurant,,60.202079,24.936639,"Mo-Fr 16:30-21:30
 n11688165369,Ristorante Argegno,restaurant,,60.167241,24.935065,"Mo-Fr 10:00-22:00; Sa,Su 12:00-22:00",881126d339fffff,891126d338bffff,False,1.2,True,70
 n11700007866,Matcha Crew,cafe,,60.166697,24.929714,Mo-Sa 12:00-18:00,881126d339fffff,891126d339bffff,False,0.6,True,78
 n11701088973,Friends & Brgrs Kulttuurikasarmi,fast_food,,60.170066,24.935375,Mo-Th 10:30-21:00; Fr-Sa 10:30-23:00; Su 11:00-21:00,881126d339fffff,891126d338fffff,False,1.5,True,-1
-n11701376610,Tawook Lab,restaurant,,60.169258,24.941356,Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-21:00; Su 12:00-19:00,881126d331fffff,891126d3317ffff,False,1.2,True,81
-n11701408332,Kiila Food & Bar,restaurant,,60.168937,24.941404,"Mo, Tu 10:30-22:00; We, Th 10:30-23:00; Fr 10:30-01:00; Sa 12:00-01:00",881126d331fffff,891126d3313ffff,False,1.2,True,81
+n11701376610,Tawook Lab,restaurant,,60.169258,24.941356,Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-21:00; Su 12:00-19:00,881126d331fffff,891126d3317ffff,False,1.2,True,90
+n11701408332,Kiila Food & Bar,restaurant,,60.168937,24.941404,"Mo, Tu 10:30-22:00; We, Th 10:30-23:00; Fr 10:30-01:00; Sa 12:00-01:00",881126d331fffff,891126d3313ffff,False,1.2,True,90
 n11702302632,Ravintola Särkänlinna,restaurant,,60.150435,24.966524,,881126d141fffff,891126d1403ffff,False,1.2,False,-1
 n11704290533,Freshman,restaurant,,60.171651,24.946793,"Mo-Fr 11:00-20:00; Sa,Su off",881126d331fffff,891126d3307ffff,False,1.2,True,59
 n11704290534,Baba Döner,fast_food,,60.171697,24.946817,,881126d331fffff,891126d3307ffff,False,1.5,False,59
@@ -1672,10 +1671,10 @@ n11704290543,OnniNepal,restaurant,,60.171703,24.947173,,881126d331fffff,891126d3
 n11708583966,Hello America,convenience,,60.169426,24.937721,,881126d339fffff,891126d338fffff,False,1.0,False,72
 n11708584109,Plants By Us,fast_food,,60.169031,24.937809,,881126d339fffff,891126d338fffff,False,1.5,False,72
 n11711182849,Sale e Pepe,restaurant,,60.244539,24.924835,Tu-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-19:00,881126d2e9fffff,891126d2e87ffff,False,1.2,True,-1
-n11712023729,Wok and Noodle,restaurant,,60.169251,24.948558,,881126d331fffff,891126d330fffff,False,1.2,False,85
-n11712023746,The Other One Thai Kitchen,restaurant,,60.169646,24.94784,,881126d331fffff,891126d3307ffff,False,1.2,False,85
-n11712023747,Poke Amigos,restaurant,,60.169735,24.947843,,881126d331fffff,891126d3307ffff,False,1.2,False,85
-n11712023748,Fratello,restaurant,,60.16974,24.948113,,881126d331fffff,891126d3307ffff,False,1.2,False,85
+n11712023729,Wok and Noodle,restaurant,,60.169251,24.948558,,881126d331fffff,891126d330fffff,False,1.2,False,84
+n11712023746,The Other One Thai Kitchen,restaurant,,60.169646,24.94784,,881126d331fffff,891126d3307ffff,False,1.2,False,84
+n11712023747,Poke Amigos,restaurant,,60.169735,24.947843,,881126d331fffff,891126d3307ffff,False,1.2,False,84
+n11712023748,Fratello,restaurant,,60.16974,24.948113,,881126d331fffff,891126d3307ffff,False,1.2,False,84
 n11712182003,Ravintola Lilja,restaurant,,60.173985,24.956639,,881126d333fffff,891126d3323ffff,False,1.2,False,20
 n11712182004,Café Clé,cafe,,60.173056,24.956633,Tu-Su 09:00-16:00,881126d333fffff,891126d3323ffff,False,0.6,True,20
 n11716782885,AM Herkut,bakery,,60.179898,24.951673,,881126d06dfffff,891126d06c3ffff,False,0.5,False,60
@@ -1694,21 +1693,21 @@ n11755758828,Hanko Aasia,restaurant,,60.203388,24.934832,,881126d041fffff,891126
 n11759127468,Ravintola Fulbari,restaurant,,60.157344,24.932072,Mo-Fr 10:30-15:00; Sa-Su 12:00-22:00,881126d32bfffff,891126d32afffff,False,1.2,True,19
 n11764038814,Ne Keksit,bakery,,60.163298,24.918663,,881126d307fffff,891126d3073ffff,False,0.5,False,30
 n11768490775,Restaurant Elm,restaurant,,60.156979,24.952702,"Mo-Fr 11:30-14:30,17:00-22:30; Sa 13:00-23:00",881126d149fffff,891126d334bffff,False,1.2,True,-1
-n11771650439,Shin Café,cafe,,60.170119,24.941361,,881126d331fffff,891126d3317ffff,False,0.6,False,81
-n11771717314,Aito Fresh,restaurant,,60.170079,24.941423,Mo-Sa 11:00-21:00; Su 12:00-19:00,881126d331fffff,891126d3317ffff,False,1.2,True,81
-n11771752799,Naked Taco,restaurant,,60.170114,24.941539,,881126d331fffff,891126d3317ffff,False,1.2,False,81
-n11772137557,King Kebab,fast_food,,60.170364,24.941837,Mo-Fr 10:00-22:00; Su 11:00-22:00,881126d331fffff,891126d3317ffff,False,1.5,True,81
+n11771650439,Shin Café,cafe,,60.170119,24.941361,,881126d331fffff,891126d3317ffff,False,0.6,False,89
+n11771717314,Aito Fresh,restaurant,,60.170079,24.941423,Mo-Sa 11:00-21:00; Su 12:00-19:00,881126d331fffff,891126d3317ffff,False,1.2,True,89
+n11771752799,Naked Taco,restaurant,,60.170114,24.941539,,881126d331fffff,891126d3317ffff,False,1.2,False,89
+n11772137557,King Kebab,fast_food,,60.170364,24.941837,Mo-Fr 10:00-22:00; Su 11:00-22:00,881126d331fffff,891126d3317ffff,False,1.5,True,89
 n11775248366,Café Korvari,cafe,,60.188717,24.913564,Mo-Fr 06:00-14:00; Sa 07:00-12:00,881126d319fffff,891126d3187ffff,False,0.6,True,-1
 n11775372975,Marmarissa Pizza & Kebab,fast_food,,60.187376,24.959257,Mo-Th 15:00-03:00; Fr-Su 15:00-04:00,881126d061fffff,891126d0603ffff,False,1.5,True,61
 n11775681305,KOTO BENTO,restaurant,,60.184935,25.02848,,881126d1cdfffff,891126d1ccfffff,False,1.2,False,-1
 n11775735371,Teurastamon portti,restaurant,,60.18976,24.971767,,881126d063fffff,891126d062bffff,False,1.2,False,27
-n11778939922,Aito Fresh,restaurant,,60.169698,24.944622,,881126d331fffff,891126d3317ffff,False,1.2,False,82
-n11778939925,Day to Day,restaurant,,60.169784,24.944186,,881126d331fffff,891126d3317ffff,False,1.2,False,82
+n11778939922,Aito Fresh,restaurant,,60.169698,24.944622,,881126d331fffff,891126d3317ffff,False,1.2,False,81
+n11778939925,Day to Day,restaurant,,60.169784,24.944186,,881126d331fffff,891126d3317ffff,False,1.2,False,81
 n11784643814,Kotipizza,fast_food,Kotipizza,60.211455,24.979922,Mo-Th 10:30-21:00; Fr 10:30-22:00; Sa 11:00-22:00; Su 11:00-21:00,881126d003fffff,891126d0033ffff,False,1.5,True,-1
-n11799942753,JK Shop,convenience,,60.170059,24.940508,Mo-Sa 09:00-21:00; Su 12:00-19:00,881126d331fffff,891126d3317ffff,False,1.0,True,81
-n11799946679,Pizza Cook,fast_food,,60.170053,24.94038,,881126d331fffff,891126d3317ffff,False,1.5,False,81
+n11799942753,JK Shop,convenience,,60.170059,24.940508,Mo-Sa 09:00-21:00; Su 12:00-19:00,881126d331fffff,891126d3317ffff,False,1.0,True,89
+n11799946679,Pizza Cook,fast_food,,60.170053,24.94038,,881126d331fffff,891126d3317ffff,False,1.5,False,89
 n11813448300,BRASA Cabinet 36 person,restaurant,,60.16898,24.952698,,881126d331fffff,891126d330fffff,False,1.2,False,54
-n11813659679,Café Höijer,cafe,,60.169846,24.944095,Mo off; Tu-Fr 11:00-19:00; Sa-Su 11:00-17:00,881126d331fffff,891126d3317ffff,False,0.6,True,82
+n11813659679,Café Höijer,cafe,,60.169846,24.944095,Mo off; Tu-Fr 11:00-19:00; Sa-Su 11:00-17:00,881126d331fffff,891126d3317ffff,False,0.6,True,81
 n11834619369,Malati,restaurant,,60.218874,24.929008,,881126d237fffff,891126d2373ffff,False,1.2,False,49
 n11835131559,Hokkaido Sushi,restaurant,,60.250901,25.012465,Mo-Fr 10:30-21:00; Sa-Su 12:00-20:30,881126d0c3fffff,891126d0c33ffff,False,1.2,True,17
 n11876086574,Wanha Pehtoori Leipomo-myymälä,cafe,,60.229211,24.88129,"We-Fr 11:00-16:00, Sa-Su 09:00-16:00",881126d20bfffff,891126d20a7ffff,False,0.6,True,-1
@@ -1719,7 +1718,7 @@ n11915649618,Ravintola Factory Tali,restaurant,,60.216437,24.869063,Mo-Fr 10:00-
 n11916537949,Kotipizza,fast_food,Kotipizza,60.179018,24.971963,Mo-Fr 10:30-21:00; Sa-Su 11:00-21:00,881126d15bfffff,891126d064fffff,False,1.5,True,-1
 n11930255398,Dolce Italia,restaurant,,60.215636,24.897113,,881126d207fffff,891126d2063ffff,False,1.2,False,-1
 n11933545120,Treffi Pub & Bistro,restaurant,,60.188087,24.983702,,881126d029fffff,891126d029bffff,False,1.2,False,43
-n11937197788,Subway,fast_food,Subway,60.171263,24.940489,Mo-Th 08:00-23:00; Fr 08:00-01:00; Sa 09:00-01:00; Su 09:00-23:00,881126d331fffff,891126d3317ffff,False,1.5,True,81
+n11937197788,Subway,fast_food,Subway,60.171263,24.940489,Mo-Th 08:00-23:00; Fr 08:00-01:00; Sa 09:00-01:00; Su 09:00-23:00,881126d331fffff,891126d3317ffff,False,1.5,True,92
 n11949883340,Café Normal,cafe,,60.168738,24.944372,Mo-Sa 09:00-20:00; Su 12:00-18:00,881126d331fffff,891126d3303ffff,False,0.6,True,-1
 n11971616817,Cafe & Bar Kingi,restaurant,,60.18765,24.941672,,881126d069fffff,891126d0693ffff,False,1.2,False,50
 n11971616822,Ravintola Spasso Pizzeria,restaurant,,60.188719,24.939578,,881126d313fffff,891126d312bffff,False,1.2,False,32
@@ -1731,7 +1730,7 @@ n11971616827,Terassiravintola Keidas,restaurant,,60.188553,24.940594,,881126d313
 n11978144020,Ravintola Eka,restaurant,,60.175491,24.921133,,881126d303fffff,891126d3027ffff,False,1.2,False,47
 n11982534602,Dagmar,restaurant,,60.173764,24.930826,Mo 11:00-14:00; Tu-Th 11:00-22:00; Fr 11:00-23:00; Sa 14:00-23:00; Su off,881126d315fffff,891126d314bffff,False,1.2,True,11
 n11982861930,Kavall,convenience,,60.165839,24.928498,,881126d307fffff,891126d306fffff,False,1.0,False,-1
-n11989830596,99 TopMeal,restaurant,,60.169398,24.944957,Mo-Sa 11:00-20:00,881126d331fffff,891126d3303ffff,False,1.2,True,82
+n11989830596,99 TopMeal,restaurant,,60.169398,24.944957,Mo-Sa 11:00-20:00,881126d331fffff,891126d3303ffff,False,1.2,True,81
 n11991579775,Ravintola Maukku,restaurant,,60.183088,24.957599,"Mo,Su off; Tu-Sa 17:00-24:00",881126d06dfffff,891126d06cfffff,False,1.2,True,66
 n12000587624,Gina,restaurant,,60.166449,24.945618,,881126d331fffff,891126d331bffff,False,1.2,False,-1
 n12022595258,Old Durbar,restaurant,,60.167972,24.935604,Mo-Tu 11:00-22:00; We-Th off; Fr 11:00-22:30; Sa-Su 12:00-22:30,881126d339fffff,891126d338bffff,False,1.2,True,70
@@ -1754,11 +1753,11 @@ n12129766791,Miniprix Market,convenience,,60.252641,25.005617,,881126d0cbfffff,8
 n12135928201,Sodexo Metropolia Myllypuro,restaurant,,60.223952,25.078993,Mo-Fr 07:30-14:00,881126d19bfffff,891126d19b7ffff,False,1.2,True,-1
 n12137428601,Amos Café,cafe,,60.168398,24.937627,,881126d339fffff,891126d338bffff,False,0.6,False,72
 n12137488201,Bentosi,restaurant,,60.17136,24.926116,Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-19:00,881126d339fffff,891126d302fffff,False,1.2,True,-1
-n12137709938,Notes by Kämp,restaurant,,60.168419,24.947325,,881126d331fffff,891126d3303ffff,False,1.2,False,88
+n12137709938,Notes by Kämp,restaurant,,60.168419,24.947325,,881126d331fffff,891126d3303ffff,False,1.2,False,87
 n12151886005,Finca Las Ventanas,cafe,,60.166342,24.964846,Mo-Fr 07:30-14:30; Sa-Su 08:30-15:00,881126d337fffff,891126d336fffff,False,0.6,True,51
 n12153257540,Mashiro Pukinmäki,restaurant,,60.245986,24.990823,Mo-Fr 11:00-23:00; Sa-Su 12:00-23:00,881126d0c9fffff,891126d0c93ffff,False,1.2,True,-1
 n12153987544,ARKET Café,cafe,,60.168527,24.945808,Mo-Fr 09:00-20:00; Sa 11:00-18:00; Su 12:00-17:00,881126d331fffff,891126d3303ffff,False,0.6,True,-1
-n12153987695,Le Grec,restaurant,,60.166008,24.947003,"Mo,Su off; Tu-Th 11:00-14:00,16:00-23:00; Fr 11:00-14:00,16:00-24:00; Sa 14:00-24:00",881126d331fffff,891126d330bffff,False,1.2,True,83
+n12153987695,Le Grec,restaurant,,60.166008,24.947003,"Mo,Su off; Tu-Th 11:00-14:00,16:00-23:00; Fr 11:00-14:00,16:00-24:00; Sa 14:00-24:00",881126d331fffff,891126d330bffff,False,1.2,True,82
 n12155962112,Lohtu,restaurant,,60.180207,24.951475,Mo-Fr 08:00-16:00,881126d06dfffff,891126d06c3ffff,False,1.2,True,60
 n12160495333,Ravintola Akseli,restaurant,,60.206669,24.920581,Mo-Fr 08:00-14:00,881126d223fffff,891126d222fffff,False,1.2,True,-1
 n12178464379,Georgian Supra,cafe,,60.184397,24.959532,Mo-Th 08:00-19:00; Fr off; Sa 09:00-18:00; Su 10:00-18:00,881126d061fffff,891126d061bffff,False,0.6,True,66
@@ -1796,7 +1795,7 @@ n12551283902,FLQ,restaurant,,60.171477,24.946731,,881126d331fffff,891126d3307fff
 n12553471767,Mandraki,restaurant,,60.188088,25.03117,Mo-Th 11:00-22:00; Fr-Sa 12:00-23:00; Su 12:00-18:00,881126d1c1fffff,891126d1c1bffff,False,1.2,True,-1
 n12554710592,Dos Tecolotes,convenience,,60.180816,24.952031,Tu-We 12:00-18:00; Th-Fr 12:00-18:00; Sa-Su 12:00-16:00,881126d06dfffff,891126d06c3ffff,False,1.0,True,60
 n12556815155,Dylan La Ilma,restaurant,,60.207981,24.916667,Mo-Fr 08:00-14:00,881126d223fffff,891126d2223ffff,False,1.2,True,-1
-n12559529501,Hansa Café Bar & Brasserie,restaurant,,60.16945,24.940221,,881126d331fffff,891126d3313ffff,False,1.2,False,81
+n12559529501,Hansa Café Bar & Brasserie,restaurant,,60.16945,24.940221,,881126d331fffff,891126d3313ffff,False,1.2,False,-1
 n12559812467,Moi Market,convenience,,60.241168,24.884703,"Mo-Fr 10:00-20:00; Sa,Su 10:00-19:00",881126d219fffff,891126d2197ffff,False,1.0,True,44
 n12581553017,Mr.Pastrami,restaurant,,60.196895,25.036965,,881126d1c3fffff,891126d1c33ffff,False,1.2,False,-1
 n12581995040,Myllyn murkina,restaurant,,60.224463,25.078039,Mo-Fr 09:00-16:00,881126d0a7fffff,891126d0a7bffff,False,1.2,True,-1
@@ -1805,15 +1804,15 @@ n12613548052,Ravintola Merihaka,restaurant,,60.179738,24.961053,Mo-Th 10:00-00:0
 n12626093698,Subway,fast_food,Subway,60.192941,24.946828,Mo-Sa 10:00-21:00; Su 11:00-18:00,881126d045fffff,891126d044bffff,False,1.5,True,48
 n12629878761,Subway,fast_food,Subway,60.187162,24.961152,,881126d061fffff,891126d0603ffff,False,1.5,False,61
 n12633120354,Heritage Cafe,cafe,,60.167926,24.932191,Mo-Fr 09:00-20:00; Sa 11:00-18:00; Su 12:00-18:00,881126d339fffff,891126d339bffff,False,0.6,True,-1
-n12666876558,Starbucks,cafe,Starbucks,60.171095,24.941031,Mo-Sa 06:00-20:00; Su 07:00-20:00,881126d331fffff,891126d3317ffff,False,0.6,True,81
-n12688142626,Burger King,fast_food,Burger King,60.171172,24.940919,,881126d331fffff,891126d3317ffff,False,1.5,False,81
+n12666876558,Starbucks,cafe,Starbucks,60.171095,24.941031,Mo-Sa 06:00-20:00; Su 07:00-20:00,881126d331fffff,891126d3317ffff,False,0.6,True,92
+n12688142626,Burger King,fast_food,Burger King,60.171172,24.940919,,881126d331fffff,891126d3317ffff,False,1.5,False,92
 n12688184853,II Caldo di Napoli,restaurant,,60.231744,25.06673,,881126d0a1fffff,891126d0a07ffff,False,1.2,False,-1
 n12692915144,Joe & The Juice,cafe,Joe & The Juice,60.169313,24.933487,,881126d339fffff,891126d3383ffff,False,0.6,False,67
 n12694117713,Fazer Café Vallila,cafe,,60.189587,24.955732,Mo-Fr 07:30-18:00; Sa 09:00-17:00,881126d061fffff,891126d0617ffff,False,0.6,True,-1
 n12696486709,Yellow Mart,convenience,,60.229548,24.8965,Mo-Su 11:00-22:00,881126d21dfffff,891126d2153ffff,False,1.0,True,12
-n12697106598,Robert’s Coffee Espressobaari,cafe,,60.168651,24.941793,Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00,881126d331fffff,891126d3313ffff,False,0.6,True,81
+n12697106598,Robert’s Coffee Espressobaari,cafe,,60.168651,24.941793,Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00,881126d331fffff,891126d3313ffff,False,0.6,True,-1
 n12709342577,Mashiro,restaurant,,60.173009,24.91924,,881126d303fffff,891126d3023ffff,False,1.2,False,18
-n12709342579,QiTea,cafe,,60.169565,24.948129,,881126d331fffff,891126d3307ffff,False,0.6,False,85
+n12709342579,QiTea,cafe,,60.169565,24.948129,,881126d331fffff,891126d3307ffff,False,0.6,False,84
 n12709342580,JK Shop,convenience,,60.17996,24.95319,Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 12:00-18:00,881126d06dfffff,891126d06cbffff,True,3.0,True,60
 n12709342581,Hachi Tea,cafe,,60.171568,24.947179,Tu-Fr 11:30-18:00; Sa 12:00-18:00; Su 12:30-18:00; Mo off,881126d331fffff,891126d3307ffff,False,0.6,True,59
 n12709366617,The Avocado Cafeteria,cafe,,60.198825,24.930763,Mo-Sa 09:00-21:00; Su 11:00-19:00,881126d04dfffff,891126d04c3ffff,False,0.6,True,38
@@ -1822,7 +1821,7 @@ n12709366619,JK Shop,convenience,,60.169123,24.934817,,881126d339fffff,891126d33
 n12709366621,Daebak,cafe,,60.159924,24.939128,We-Su 12:00-18:00,881126d33dfffff,891126d33cbffff,False,0.6,True,56
 n12709415081,Gateau,cafe,,60.169334,24.933181,,881126d339fffff,891126d3383ffff,False,0.6,False,67
 n12709415082,Onigiri Musubi,restaurant,,60.160529,24.941343,Tu-Fr 10:00-17:00; Sa 12:00-17:00,881126d33dfffff,891126d33cbffff,False,1.2,True,56
-n12709415083,Chéri Chou,cafe,,60.168959,24.94123,,881126d331fffff,891126d3313ffff,False,0.6,False,81
+n12709415083,Chéri Chou,cafe,,60.168959,24.94123,,881126d331fffff,891126d3313ffff,False,0.6,False,90
 n12709767305,Saint Chihuahua,restaurant,,60.157915,24.935392,,881126d323fffff,891126d3237ffff,False,1.2,False,19
 n12709913753,Villa Nepal,restaurant,,60.16923,24.933532,,881126d339fffff,891126d3383ffff,False,1.2,False,67
 n12709921660,Crazy Bing,restaurant,,60.186448,24.97911,,881126d067fffff,891126d066fffff,False,1.2,False,43
@@ -1848,7 +1847,7 @@ n12810960563,Shoku burger,restaurant,,60.17163,24.947172,Mo-Tu 11:00-18:30; We-F
 n12811714204,UniCafe Infokeskus alakerta,restaurant,UniCafe,60.227583,25.013015,closed,881126d0e9fffff,891126d0e9bffff,False,1.2,True,-1
 n12816402110,Cafe Onni,cafe,,60.188562,24.94355,,881126d069fffff,891126d0693ffff,False,0.6,False,50
 n12817090567,BISOUBISOU brasserie & bar,restaurant,,60.187699,24.977944,"Mo-Fr 11:00-14:00,16:30-24:00; Sa 14:00-24:00",881126d067fffff,891126d0667ffff,False,1.2,True,43
-n12832984368,Shii,restaurant,,60.165474,24.949908,,881126d331fffff,891126d330bffff,False,1.2,False,86
+n12832984368,Shii,restaurant,,60.165474,24.949908,,881126d331fffff,891126d330bffff,False,1.2,False,85
 n12836546653,Kotipizza,fast_food,Kotipizza,60.19301,24.930145,"Mo-Tu,Sa 10:30-22:00; We-Fr,Su 10:30-21:00",881126d313fffff,891126d3137ffff,False,1.5,True,-1
 n12841589974,Old Captain,restaurant,,60.188238,24.983252,,881126d029fffff,891126d029bffff,False,1.2,False,43
 n12848436677,RF Asian Market,convenience,,60.171266,24.947397,,881126d331fffff,891126d3307ffff,False,1.0,False,59
@@ -1861,13 +1860,14 @@ n12876817601,Viet Kitchen,restaurant,,60.184333,24.948194,Mo-Su 11:00-21:00,8811
 n12892520650,Ravintola Aperte,restaurant,,60.181367,24.927162,,881126d311fffff,891126d310bffff,False,1.2,False,9
 n12895552074,Friends 66,restaurant,,60.184449,24.948401,,881126d06dfffff,891126d06d7ffff,False,1.2,False,-1
 n12896247801,La Casetta Nostra,restaurant,,60.201811,24.882677,Mo-Th 10:00-22:00; Fr 10:00-23:00; Sa 11:00-23:00; Su 11:00-22:00,881126d263fffff,891126d262bffff,False,1.2,True,-1
-n12916941601,Tian Tian: Every Day dumplings & noodles,restaurant,,60.188251,24.958257,Tu-Su 10:30-21:00,881126d061fffff,891126d0617ffff,False,1.2,True,62
+n12916941601,Hymy Sushi,restaurant,,60.188251,24.958257,,881126d061fffff,891126d0617ffff,False,1.2,False,62
 n12970496963,Ding Ding Restaurant,restaurant,,60.19555,24.943246,Mo 10:30-15:00; Tu-Fr 10:30-21:00; Sa 12:00-21:00; Su 12:00-18:00,881126d045fffff,891126d0443ffff,False,1.2,True,41
 n12978916799,Tropical Kioski,fast_food,,60.196989,24.925341,Mo-Su 10:00-22:00,881126d04dfffff,891126d04d3ffff,False,1.5,True,-1
 n12985334306,Café Adjutant,cafe,,60.18971,24.882794,We-Su 11:00-17:00; Oct-Mar Sa-Su 11:00-17:00,881126d35bfffff,891126d35b3ffff,False,0.6,True,-1
 n12987223101,Lykke,cafe,,60.17004,24.92799,,881126d339fffff,891126d3393ffff,False,0.6,False,53
-n12994909677,Papa Andreas,restaurant,,60.168032,24.94414,Mo-Th 11:00-23:00; Fr 11:00-24:00; Sa 12:00-24:00; Su 12:00-21:00,881126d331fffff,891126d3303ffff,False,1.2,True,81
+n12994909677,Papa Andreas,restaurant,,60.168032,24.94414,Mo-Th 11:00-23:00; Fr 11:00-24:00; Sa 12:00-24:00; Su 12:00-21:00,881126d331fffff,891126d3303ffff,False,1.2,True,-1
 n13001048001,Owan,restaurant,,60.164625,24.940924,"Tu-Fr 11:00-15:00,17:00-20:00; Sa 12:00-20:00",881126d33dfffff,891126d331bffff,False,1.2,True,58
+n13001049328,Spice Central,restaurant,,60.170586,24.9416,,881126d331fffff,891126d3317ffff,False,1.2,False,-1
 n13001520258,Lönnrotin Terassi,restaurant,,60.166882,24.938696,Mo-Tu 11:00-20:00; We-Sa 11:00-22:00; Su 11:00-20:00,881126d331fffff,891126d3313ffff,False,1.2,True,-1
 n13008842344,Noodle Story,restaurant,,60.162533,24.91371,"Mo-Fr 11:00-21:00; Sa, Su 12:00-21:00",881126d305fffff,891126d300bffff,False,1.2,True,5
 n13019011891,Kahvila Päijänne,cafe,,60.192109,24.963983,Tu-Fr 10:00-17:00; Sa 11:00-15:00,881126d063fffff,891126d0633ffff,False,0.6,True,-1
@@ -1879,7 +1879,7 @@ n13055787001,Cafe Braku,cafe,,60.18692,24.950643,"Mo 17:00-18:30; Tu 19:30-22:00
 n13057494739,Gateu,bakery,Gateu,60.210421,25.079548,Mo-Fr 07:00-20:00; Sa 09:00-20:00; Su 10:00-18:00,881126d191fffff,891126d19c7ffff,False,0.5,True,-1
 n13058623709,14 Peaks,restaurant,,60.181936,24.949822,Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 12:00-23:00; Su 13:00-21:00,881126d06dfffff,891126d06c3ffff,False,1.2,True,60
 n13060141669,AM Herkut leipomo & kahvila,cafe,,60.219615,24.935605,,881126d237fffff,891126d2363ffff,False,0.6,False,-1
-n13064891737,Bistro Bardot,restaurant,,60.168143,24.947721,Mo-Th 11:30-23:30; Fr 11:30-24:00; Sa 12:00-24:00; Su 13:00-22:00,881126d331fffff,891126d3303ffff,False,1.2,True,88
+n13064891737,Bistro Bardot,restaurant,,60.168143,24.947721,Mo-Th 11:30-23:30; Fr 11:30-24:00; Sa 12:00-24:00; Su 13:00-22:00,881126d331fffff,891126d3303ffff,False,1.2,True,87
 n13065503807,Pizza Box,restaurant,,60.22975,24.967906,,881126d053fffff,891126d0523ffff,False,1.2,False,-1
 n13076216370,Adams Plaza,restaurant,,60.243988,24.8992,Mo-Fr 10:30-21:00; Sa-Su 11:00-21:00,881126d21bfffff,891126d21abffff,False,1.2,True,-1
 n13078727264,Kantin Lunch Club,restaurant,,60.171506,24.925164,Mo-Fr 11:00-14:00,881126d303fffff,891126d302fffff,False,1.2,True,-1
@@ -1894,11 +1894,11 @@ n13114017401,Bui Ramen,restaurant,,60.182192,24.979072,Mo-Th 11:00-20:00; Fr 11:
 n13116794401,Kanokchai,restaurant,,60.175037,24.928976,,881126d315fffff,891126d315bffff,False,1.2,False,31
 n13125048256,Pizza Express,fast_food,,60.170659,24.925143,,881126d303fffff,891126d302fffff,False,1.5,False,-1
 n13125072268,Nanapo,restaurant,,60.169121,24.929861,Mo-Fr 11:00-21:00; Sa-Su 12:00-21:00,881126d339fffff,891126d3393ffff,False,1.2,True,71
-n13127905786,Hanoi Vietnam,restaurant,,60.16597,24.952692,,881126d337fffff,891126d3373ffff,False,1.2,False,87
+n13127905786,Hanoi Vietnam,restaurant,,60.16597,24.952692,,881126d337fffff,891126d3373ffff,False,1.2,False,86
 n13137759893,Mikivi,restaurant,,60.170682,24.927875,,881126d339fffff,891126d3393ffff,False,1.2,False,53
 n13138322909,Antell Berlin/Vallila,restaurant,,60.196963,24.948153,,881126d045fffff,891126d044fffff,False,1.2,False,-1
 n13140692378,Arnolds,fast_food,,60.160979,24.941974,,881126d33dfffff,891126d3353ffff,False,1.5,False,56
-n13142823061,Wohveli Café,cafe,,60.169767,24.941684,,881126d331fffff,891126d3317ffff,False,0.6,False,81
+n13142823061,Wohveli Café,cafe,,60.169767,24.941684,,881126d331fffff,891126d3317ffff,False,0.6,False,89
 n13143989866,Fry Day,restaurant,,60.194347,25.03308,,881126d1c1fffff,891126d1c07ffff,False,1.2,False,36
 n13143989867,Mian,restaurant,,60.194431,25.032596,,881126d1c1fffff,891126d1c17ffff,False,1.2,False,36
 n13143989868,Ravintola Kampung,restaurant,,60.194443,25.032829,,881126d1c1fffff,891126d1c17ffff,False,1.2,False,36
@@ -1916,12 +1916,12 @@ n13245369201,Belle Baguette,cafe,,60.158229,24.917165,,881126d305fffff,891126d30
 n13253901354,Ylistalo,restaurant,,60.179207,25.053154,,881126d1ebfffff,891126d1eabffff,False,1.2,False,52
 n13253901355,Brita,cafe,,60.179108,25.053165,,881126d1ebfffff,891126d1eabffff,False,0.6,False,52
 n13261205532,Ekeko Restobar,restaurant,,60.187484,24.964262,Mo-Th 11:00-21:00; Fr-Sa 12:00-24:00,881126d061fffff,891126d060fffff,False,1.2,True,61
-n13279158733,Café Noir,cafe,,60.167839,24.945096,Mo-Fr 08:00-18:00; Sa 09:00-18:00; Su 10:00-16:00,881126d331fffff,891126d3303ffff,False,0.6,True,81
+n13279158733,Café Noir,cafe,,60.167839,24.945096,Mo-Fr 08:00-18:00; Sa 09:00-18:00; Su 10:00-16:00,881126d331fffff,891126d3303ffff,False,0.6,True,-1
 n13293958458,Sodexo Helsingin yliopisto Päärakennus,restaurant,,60.169159,24.950131,,881126d331fffff,891126d330fffff,False,1.2,False,54
 n13303083926,Wave of flavours,restaurant,,60.194315,24.956195,Mo-Su 10:30-21:00,881126d06bfffff,891126d06a3ffff,False,1.2,True,3
-n13304356586,Pronto,cafe,,60.170813,24.941198,Mo-Th 08:00-19:00; Fr-Sa 08:00-20:00; Su 10:00-19:00,881126d331fffff,891126d3317ffff,False,0.6,True,81
+n13304356586,Pronto,cafe,,60.170813,24.941198,Mo-Th 08:00-19:00; Fr-Sa 08:00-20:00; Su 10:00-19:00,881126d331fffff,891126d3317ffff,False,0.6,True,92
 n13313664965,Greenfinch,restaurant,,60.16351,24.905449,Mo 08:00-14:30;Tu-Fr 08:00-18:00;Sa-Su off,881126d301fffff,891126d301bffff,False,1.2,True,-1
-n13316950245,Seksico,fast_food,,60.169451,24.941347,"Mo-Th 11:00-22:00; Fr,Sa 11:00-23:00; Su 12:00-21:30",881126d331fffff,891126d3317ffff,False,1.5,True,81
+n13316950245,Seksico,fast_food,,60.169451,24.941347,"Mo-Th 11:00-22:00; Fr,Sa 11:00-23:00; Su 12:00-21:30",881126d331fffff,891126d3317ffff,False,1.5,True,90
 n13335767018,Officine Brera,restaurant,,60.158713,24.932515,We 16:00-24:00; Th 16:00-01:00; Fr 16:00-02:30; Sa 17:00-02:30,881126d32bfffff,891126d33dbffff,False,1.2,True,19
 n13335788909,Esmes,restaurant,,60.162935,24.940872,Tu-Th 17:00-23:00; Fr-Sa 16:00-23:00,881126d33dfffff,891126d33cfffff,False,1.2,True,55
 n13335806334,Demo,restaurant,,60.163322,24.905859,"Mo 11:00-15:00; Tu-Fr 11:00-15:00,18:00-23:00; Sa 17:00-23:00",881126d301fffff,891126d301bffff,False,1.2,True,-1
@@ -1934,7 +1934,7 @@ n13377607437,UniCafe Terkko,restaurant,UniCafe,60.189565,24.909843,Mo-Fr 08:00-1
 n13377607438,UniCafe Biokeskus 2,restaurant,UniCafe,60.226247,25.016273,Mo-Su 11:00-15:00,881126d0e9fffff,891126d0e8bffff,False,1.2,True,-1
 n13378001806,Tropic Café,restaurant,,60.212595,25.076209,Mo-Su 09:00-20:00,881126d199fffff,891126d198bffff,False,1.2,True,-1
 n13388340525,Vazi,restaurant,,60.178627,24.971667,Th-Sa 12:00-23:00; Su 12:00-22:00,881126d15bfffff,891126d15b3ffff,True,3.5999999999999996,True,-1
-n13390623901,Puolenkuun Pelit Helsinki,cafe,,60.168331,24.943536,Mo-Sa 10:00-20:00; Su 10:00-18:00,881126d331fffff,891126d3303ffff,False,0.6,True,81
+n13390623901,Puolenkuun Pelit Helsinki,cafe,,60.168331,24.943536,Mo-Sa 10:00-20:00; Su 10:00-18:00,881126d331fffff,891126d3303ffff,False,0.6,True,-1
 n13392697101,Uyghur Noodle House,restaurant,,60.166861,24.931073,Tu-Fr 11:00-21:00; Sa-Su 11:30-21:30,881126d339fffff,891126d339bffff,False,1.2,True,78
 n13398030002,Itsuyaki,restaurant,,60.168811,24.938276,,881126d339fffff,891126d338fffff,False,1.2,False,72
 n13408633026,Miss Yao,restaurant,,60.169682,24.9336,,881126d339fffff,891126d3383ffff,False,1.2,False,67
@@ -1943,7 +1943,7 @@ n13415516317,Ravintola Loru,restaurant,,60.153285,24.880236,Mo-Fr 10:30-14:00,88
 n13423478652,The Tart,restaurant,,60.163648,24.944612,Tu-Th 11:30-23:00; Fr-Sa 11:30-24:00; Su 11:30-20:00,881126d335fffff,891126d3357ffff,False,1.2,True,55
 n13429132565,Presto Pizza,restaurant,,60.200851,24.928262,Mo-Th 10:30-21:00; Fr 10:30-22:00; Sa 12:00-22:00; Su 12:00-20:00,881126d04dfffff,891126d04d7ffff,False,1.2,True,-1
 n13458396934,Nemrut pizza kebab,restaurant,,60.234834,24.929942,,881126d2edfffff,891126d2ecfffff,False,1.2,False,-1
-n13512132501,Ravintola Base Camp,restaurant,,60.169168,24.940565,Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00,881126d331fffff,891126d3313ffff,False,1.2,True,81
+n13512132501,Ravintola Base Camp,restaurant,,60.169168,24.940565,Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00,881126d331fffff,891126d3313ffff,False,1.2,True,88
 n13520947130,Herkkuhetki Pitäjänmäki Tali,restaurant,,60.215982,24.8688,Mo-Fr 10:00-14:00; PH off,881126d209fffff,891126d209bffff,False,1.2,True,-1
 n13525985599,Krung Thep Thai Bistro Oulunkylä,restaurant,,60.231959,24.957575,Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 13:00-20:00,881126d05bfffff,891126d05afffff,True,3.5999999999999996,True,-1
 n13528198431,Chitir Chicken,restaurant,,60.187911,24.962208,Mo-Th 11:00-24:00; Fr-Sa 11:00-03:00; Su 11:00-24:00,881126d061fffff,891126d0603ffff,False,1.2,True,61
@@ -1955,7 +1955,7 @@ n13547174450,Thai Noodle (Lung Tum Tom Tun),restaurant,,60.159566,24.938613,Tu-T
 n13571496767,Pyshburg Cafe,cafe,,60.168731,24.935743,,881126d339fffff,891126d338bffff,False,0.6,False,77
 n13575171796,Tajima,restaurant,,60.169863,24.927418,We-Fr 11:15-15:00; Sa 12:00-15:00,881126d339fffff,891126d3393ffff,False,1.2,True,53
 n13597662209,Himalayan Tandoor,restaurant,,60.180119,24.975331,Mo-Fr 10:30-22:00; Sa 12:00-22:00; Su 12:00-22:00,881126d15bfffff,891126d15b7ffff,False,1.2,True,-1
-n13612280601,Biblos Helsinki,restaurant,,60.166588,24.944734,,881126d331fffff,891126d331bffff,False,1.2,False,84
+n13612280601,Biblos Helsinki,restaurant,,60.166588,24.944734,,881126d331fffff,891126d331bffff,False,1.2,False,83
 n13615218879,Café 5,cafe,,60.202908,24.933508,,881126d041fffff,891126d0413ffff,False,0.6,False,16
 n13615218880,Café Milano,cafe,,60.20279,24.935696,,881126d041fffff,891126d0413ffff,False,0.6,False,16
 n13615218881,Café Trio,cafe,,60.20299,24.9335,,881126d041fffff,891126d0413ffff,False,0.6,False,16
@@ -1979,7 +1979,7 @@ n13712451459,Victory pizza,fast_food,,60.243318,24.864012,,881126d25bfffff,89112
 n13724950612,Cafe Bertha,cafe,,60.179969,24.914326,Mo-Fr 09:00-20:00; Sa 09:00-19:00; Su 10:00-18:00,881126d31dfffff,891126d31c3ffff,False,0.6,True,-1
 n13734214401,Fucina,restaurant,,60.216869,24.87677,,881126d20dfffff,891126d20c7ffff,False,1.2,False,-1
 n13734453174,Susav,restaurant,,60.169311,25.016549,"Mo-Fr 11:00-21:00; Sa,Su 12:00-21:00",881126d111fffff,891126d111bffff,False,1.2,True,-1
-n13738229922,Alma,restaurant,,60.165822,24.949862,We-Sa 19:00-21:00,881126d331fffff,891126d330bffff,False,1.2,True,86
+n13738229922,Alma,restaurant,,60.165822,24.949862,We-Sa 19:00-21:00,881126d331fffff,891126d330bffff,False,1.2,True,85
 n13806917234,Pilkku,cafe,,60.187332,24.955217,"Mo-Th 09:00-21:00, Fr 09:00-23:00, Sa 10:00-23:00, Su 11:00-20:00",881126d061fffff,891126d0613ffff,False,0.6,True,62
 n13811603892,Äfra café,cafe,,60.174253,24.955717,Mo 15:00-21:00; Tu 11:30-20:00; We 11:00-20:00; Th 15:00-20:00; Fr 13:00-21:00; Sa 11:30-21:00; Su 11:30-20:00,881126d333fffff,891126d3323ffff,False,0.6,True,20
 n13827239750,Boneless Oulunkylä,restaurant,,60.231875,24.958776,Mo-Th 10:30-21:00; Fr 10:30-22:00; Sa 11:00-22:00; Su 12:00-20:00,881126d05bfffff,891126d05afffff,False,1.2,True,-1
@@ -2017,7 +2017,7 @@ n14040915439,Kesäkahvila Laivaranta,cafe,,60.174923,24.980316,,881126d15bfffff,
 n14041090255,Jungle Juice Bar Linnanmäki JJBox,fast_food,,60.18802,24.939693,,881126d313fffff,891126d312bffff,False,1.5,False,32
 n14051042991,Ravintola Abyssinia,restaurant,,60.214148,24.873624,,881126d20dfffff,891126d20d7ffff,False,1.2,False,-1
 n14051863218,Palace,restaurant,,60.165244,24.952273,,881126d337fffff,891126d3373ffff,False,1.2,False,-1
-n14051863220,Victor's Garden,restaurant,,60.16651,24.952181,,881126d337fffff,891126d3373ffff,False,1.2,False,87
+n14051863220,Victor's Garden,restaurant,,60.16651,24.952181,,881126d337fffff,891126d3373ffff,False,1.2,False,86
 n14053296206,Ravintola Pause,restaurant,,60.214909,24.875856,Mo-Fr 08:00-13:30,881126d20dfffff,891126d20c7ffff,False,1.2,True,-1
 n14071275297,Kotitila,convenience,,60.179691,24.958781,Tu-Fr 10:00-18:00; Sa 10:00-16:00,881126d065fffff,891126d0653ffff,False,1.0,True,-1
 n14086857403,Ravintola Laziz,restaurant,,60.206623,24.899697,Mo-Th 10:30-14:00; Fr 10:30-21:00; Sa 11:00-21:00; Su 11:00-20:00,881126d22bfffff,891126d22bbffff,False,1.2,True,-1
@@ -2035,19 +2035,19 @@ n14107073354,Roots Herttoniemi,cafe,,60.193472,25.033113,,881126d1c1fffff,891126
 n14118559301,Tapulikahvila Pietari,cafe,,60.169976,24.951466,,881126d331fffff,891126d333bffff,False,0.6,False,-1
 n14120256001,Flor,restaurant,,60.163398,24.942245,We-Su 17:00-23:00,881126d33dfffff,891126d33cfffff,False,1.2,True,55
 n14132806965,K-Market,convenience,K-Market,60.178649,24.976127,Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 09:00-22:00,881126d15bfffff,891126d15a3ffff,True,3.0,True,-1
-n14152279083,Döner Harju,restaurant,,60.169399,24.945137,Mo-Fr 11:00-21:30; We-Sa 11:00-22:30; Su 12:00-21:30,881126d331fffff,891126d3303ffff,False,1.2,True,82
+n14152279083,Döner Harju,restaurant,,60.169399,24.945137,Mo-Fr 11:00-21:30; We-Sa 11:00-22:30; Su 12:00-21:30,881126d331fffff,891126d3303ffff,False,1.2,True,81
 n14160280901,ERiC‘s Café,restaurant,,60.187391,24.95976,Mo-Th 07:00-00:00; Fr 07:00-03:00; Sa 09:00-03:00; Su 11:00-00:00,881126d061fffff,891126d0603ffff,False,1.2,True,61
 n14162891434,KATANA RAMEN RESTAURANT,restaurant,,60.158918,24.93243,"Mo-Sa 11:00-14:00, 17:00-21:00",881126d33dfffff,891126d33dbffff,False,1.2,True,19
 n14167560306,Kamu,restaurant,,60.200742,24.929522,Mo-Fr 10:30-18:00; Sa 11:00-15:00,881126d04dfffff,891126d04d7ffff,False,1.2,True,38
 n14169170501,Akari Izakaya,restaurant,,60.161608,24.938982,,881126d33dfffff,891126d33cbffff,False,1.2,False,55
-n14177928010,Cloudspoon,cafe,,60.168957,24.941239,Mo-Sa 11:00-21:00; Su 11:00-20:00,881126d331fffff,891126d3313ffff,False,0.6,True,81
+n14177928010,Cloudspoon,cafe,,60.168957,24.941239,Mo-Sa 11:00-21:00; Su 11:00-20:00,881126d331fffff,891126d3313ffff,False,0.6,True,90
 n14188906990,Papa Giovanni,restaurant,,60.187533,24.978049,Mo-Fr 11:00-19:00; Sa-Su 12:00-18:00,881126d067fffff,891126d0667ffff,False,1.2,True,43
 n14191017230,Ambra Bar & Kitchen,restaurant,,60.233656,25.011691,"Mo-Th 10:00-00:00; Fr, Sa 10:00-02:00; Su 10:00-00:00",881126d0c5fffff,891126d0c5bffff,False,1.2,True,-1
 n14191075684,Taco Bell,fast_food,Taco Bell,60.186357,24.979341,,881126d067fffff,891126d066fffff,True,4.5,False,43
-n14191163129,Månsas Deli,cafe,,60.231015,24.933107,Mo-Fr 10:00-15:00,881126d2e5fffff,891126d2e53ffff,False,0.6,True,-1
+n14191163129,Månsas Deli,cafe,,60.231015,24.933107,closed,881126d2e5fffff,891126d2e53ffff,False,0.6,True,-1
 n14210242839,Restaurant Syke,restaurant,,60.189915,24.962917,,881126d061fffff,891126d0607ffff,False,1.2,False,-1
 n14213819701,Ravintola Laziz,restaurant,,60.206606,24.899655,,881126d22bfffff,891126d22bbffff,False,1.2,False,-1
-n14213832125,Hua Du Esplanadi,restaurant,,60.168155,24.944261,Mo-Th 11:00-21:00; Fr 11:00-23:00; Sa 12:00-23:00,881126d331fffff,891126d3303ffff,False,1.2,True,81
+n14213832125,Hua Du Esplanadi,restaurant,,60.168155,24.944261,Mo-Th 11:00-21:00; Fr 11:00-23:00; Sa 12:00-23:00,881126d331fffff,891126d3303ffff,False,1.2,True,-1
 n14221317183,Harodi,restaurant,,60.188467,24.952651,,881126d069fffff,891126d068fffff,False,1.2,False,62
 n14221325749,Pulla & Piirakka,bakery,,60.188226,24.95354,Mo-Fr -18:00; Sa 10:00-16:00,881126d069fffff,891126d068fffff,False,0.5,False,62
 n14221330614,Mex-Man,restaurant,,60.188192,24.959165,Mo-Tu 16:00-22:00; We 10:30-24:00; Th 10:30-22:00; Fr 10:30-02:00; Sa 12:00-02:00; Su 12:00-22:00,881126d061fffff,891126d0617ffff,True,3.5999999999999996,True,62
@@ -2063,7 +2063,7 @@ n14332735440,Gradus,restaurant,,60.194831,24.892324,,881126d22dfffff,891126d22d3
 n14333311100,Tanskalainen Voileipä,restaurant,,60.175078,24.92899,"Mo-Fr 10:00-16:00, 10:00-13:00",881126d315fffff,891126d315bffff,False,1.2,True,31
 n14398887602,Bali Autotalo,restaurant,,60.169203,24.928256,,881126d339fffff,891126d3393ffff,False,1.2,False,-1
 n14398973396,KFC,fast_food,KFC,60.1873,24.977683,,881126d067fffff,891126d0667ffff,True,4.5,False,43
-n14398986240,KFC,fast_food,KFC,60.168897,24.941015,,881126d331fffff,891126d3313ffff,False,1.5,False,81
+n14398986240,KFC,fast_food,KFC,60.168897,24.941015,,881126d331fffff,891126d3313ffff,False,1.5,False,90
 n14399837557,KFC,fast_food,KFC,60.237369,24.891565,"Mo-Fr 09:00-21:00; Sa,Su 10:00-21:00",881126d219fffff,891126d218bffff,False,1.5,True,24
 n14407421450,Poke Mood,restaurant,,60.159954,24.880492,Mo-Fr 10:30-20:00; Sa-Su 12:00-19:00,881126d347fffff,891126d3447ffff,False,1.2,True,40
 n14410832381,Basilico,restaurant,,60.167917,25.020378,,881126d115fffff,891126d1157ffff,False,1.2,False,-1
@@ -2073,6 +2073,8 @@ n14413319383,Villa Nepal,restaurant,,60.237228,24.891401,Mo-Su 10:30-21:00,88112
 n14413319384,Picnic,cafe,,60.237365,24.891372,Mo-Fr 09:00-20:00; Sa 10:00-19:00; Su 10:00-18:00,881126d219fffff,891126d218bffff,False,0.6,True,24
 n14413319385,Eat Poke,restaurant,,60.237071,24.891459,Mo-Fr 10:30-20:00; Sa 11:00-20:00; Su 11:00-18:00,881126d219fffff,891126d218bffff,False,1.2,True,24
 n14415886083,Arnolds,cafe,,60.172359,24.939597,Mo-Fr 08:30-19:00; Sa 08:00-19:00; Su 09:00-19:00,881126d33bfffff,891126d33bbffff,False,0.6,True,-1
+n14472256200,"Kotipizza Helsinki Pukinmäki, Ratavallintie",fast_food,Kotipizza,60.241024,24.995763,,881126d0cdfffff,891126d0cd7ffff,False,1.5,False,-1
+n14503561212,Café Pullantuoksu,cafe,,60.21012,24.889158,"Mo-Fr 08:00-18:00; Sa,Su 10:00-18:00; PH off",881126d205fffff,891126d2043ffff,False,0.6,True,-1
 w6188230,K-Supermarket,supermarket,K-Supermarket,60.194172,25.028621,Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 10:00-21:00,881126d1c1fffff,891126d1c17ffff,False,1.5,True,0
 w10528734,K-Supermarket Viikki,supermarket,K-Supermarket,60.233733,25.03238,Mo-Fr 06:30-00:00; Sa 08:00-00:00; Su 09:00-00:00,881126d0e3fffff,891126d0e33ffff,False,1.5,True,-1
 w12607497,Prisma Viikki,supermarket,Prisma,60.227511,25.008312,Mo-Su 06:00-24:00,881126d0e9fffff,891126d0167ffff,False,1.5,True,-1
@@ -2084,7 +2086,7 @@ w18589947,K-Market,convenience,K-Market,60.233373,25.062963,Mo-Fr 07:00-22:00; S
 w19372650,Alepa,convenience,Alepa,60.239923,25.074039,24/7,881126d0bdfffff,891126d0bcbffff,False,1.0,True,-1
 w23229457,McDonald's,fast_food,McDonald's,60.190043,24.917388,24/7,881126d31bfffff,891126d31bbffff,False,1.5,True,10
 w23462268,Marina Cafe,cafe,,60.169054,24.963407,,881126d337fffff,891126d3367ffff,False,0.6,False,-1
-w23815666,Fat Lizard,restaurant,,60.182538,24.931236,,881126d317fffff,891126d3173ffff,False,1.2,False,-1
+w23815666,Fat Lizard,restaurant,,60.182538,24.931236,Tu-Th 16:00-22:00; Fr 15:00-23:00; Sa 13:00-23:00; Su 12:00-21:00,881126d317fffff,891126d3173ffff,False,1.2,True,-1
 w23899733,Alepa,convenience,Alepa,60.185313,24.944239,Mo-Sa 06:00-24:00; Su 09:00-24:00,881126d317fffff,891126d069bffff,False,1.0,True,-1
 w24440909,McDonald's,fast_food,McDonald's,60.24289,24.978061,24/7,881126d2a1fffff,891126d2a0fffff,False,1.5,True,-1
 w24904043,Bastion Bistro,restaurant,,60.148306,24.983419,,881126d147fffff,891126d146bffff,False,1.2,False,-1
@@ -2124,7 +2126,7 @@ w93983220,Blue Peter,restaurant,,60.151642,24.891512,Mo-Fr 11:00-22:00; Sa 12:00
 w115475357,NJK,restaurant,,60.161259,24.96411,Mo-Sa 17:00-24:00,881126d14bfffff,891126d14a7ffff,False,1.2,True,-1
 w116620150,Alepa Viikki,convenience,Alepa,60.227285,25.027844,Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 09:00-22:00,881126d0e1fffff,891126d0e03ffff,False,1.0,True,-1
 w122522011,Ravintola Pukki,restaurant,,60.174637,24.983921,,881126d153fffff,891126d1507ffff,False,1.2,False,-1
-w122595277,Vltava,restaurant,,60.17143,24.939625,"Mo 11:00-24:00, Tu-Th 11:00-02:00, Sa 10:00-04:00, Su 11:00-24:00, Fr 11:00-04:00",881126d33bfffff,891126d33bbffff,False,1.2,True,-1
+w122595277,Vltava,restaurant,,60.17143,24.939625,"Mo 11:00-24:00, Tu-Th 11:00-02:00, Sa 10:00-04:00, Su 11:00-23:00, Fr 11:00-04:00",881126d33bfffff,891126d33bbffff,False,1.2,True,-1
 w123825329,Café Carusel,cafe,,60.153702,24.942515,Mo-Sa 10:00-20:00; Su 11:00-18:00,881126d323fffff,891126d322bffff,False,0.6,True,-1
 w130188144,McDonald's,fast_food,McDonald's,60.190396,24.956257,24/7,881126d06bfffff,891126d0617ffff,True,4.5,True,-1
 w133481287,S-market,supermarket,S-market,60.193426,25.031536,24/7,881126d1c1fffff,891126d1c17ffff,False,1.5,True,36

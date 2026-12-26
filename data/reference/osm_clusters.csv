@@ -2,7 +2,7 @@ cluster_id,label,n_places,n_wolt_venues,weight,lat,lon,h3_r8
 0,K-Supermarket,7,0,8.2,60.19479,25.0291,881126d1c1fffff
 1,Boneless,16,0,17.1,60.15978,24.94609,881126d335fffff
 2,shelter,7,0,7.8,60.1692,24.95956,881126d337fffff
-3,King Kebab,14,3,25.3,60.19428,24.95701,881126d06bfffff
+3,King Kebab,14,3,25.3,60.19427,24.957,881126d06bfffff
 4,Lebanese food,7,0,8.2,60.19668,24.95112,881126d045fffff
 5,Hesburger,13,0,13.6,60.1629,24.91482,881126d301fffff
 6,Taksim Pizzeria,10,0,10.9,60.23926,24.8746,881126d253fffff
@@ -14,7 +14,7 @@ cluster_id,label,n_places,n_wolt_venues,weight,lat,lon,h3_r8
 12,Ravintola Tupla Ässä,6,0,7.1,60.22972,24.89615,881126d21dfffff
 13,Kartanon Grilli,7,0,7.9,60.24753,24.86232,8808996d67fffff
 14,Kotipizza,9,0,9.0,60.18409,24.91837,881126d311fffff
-15,Hesburger,16,0,17.9,60.18376,24.92365,881126d311fffff
+15,Hesburger,15,0,16.7,60.18383,24.92344,881126d311fffff
 16,Hesburger,16,0,16.8,60.20296,24.93537,881126d041fffff
 17,Kauppakeskus Malmintori,27,0,32.5,60.25164,25.00959,881126d0cbfffff
 18,Töölön Pizzapalvelu,5,0,6.4,60.17352,24.91957,881126d303fffff
@@ -23,7 +23,7 @@ cluster_id,label,n_places,n_wolt_venues,weight,lat,lon,h3_r8
 21,Bistro Pasila,5,0,5.2,60.19935,24.94207,881126d045fffff
 22,K-Market,5,1,7.8,60.19103,24.94538,881126d069fffff
 23,Kauppakeskus Arabia,12,5,26.9,60.2028,24.96834,881126d00dfffff
-24,Kaari,21,0,23.5,60.23716,24.89125,881126d219fffff
+24,Kaari,21,0,23.1,60.23716,24.89125,881126d219fffff
 25,Kotipizza,8,0,8.3,60.19794,24.87747,881126d267fffff
 26,La Maision,6,0,5.8,60.1581,24.94213,881126d323fffff
 27,Taqueria Lopez y Lopez,13,0,14.0,60.18995,24.97143,881126d063fffff
@@ -52,7 +52,7 @@ cluster_id,label,n_places,n_wolt_venues,weight,lat,lon,h3_r8
 50,Ravintola Hurlumhei,7,0,7.8,60.1882,24.94376,881126d069fffff
 51,Lounasravintola Brasserie,6,0,6.4,60.16635,24.96516,881126d337fffff
 52,Kauppakeskus Saari,11,0,13.8,60.17936,25.05201,881126d1ebfffff
-53,Ateljé Finne,11,0,12.4,60.17032,24.92773,881126d339fffff
+53,Ateljé Finne,11,0,12.4,60.17032,24.92774,881126d339fffff
 54,Samovar,29,0,30.6,60.16837,24.95184,881126d331fffff
 55,DIF Doner,43,0,48.0,60.16313,24.94183,881126d33dfffff
 56,Eira Plaza,22,0,21.7,60.16031,24.94031,881126d33dfffff
@@ -80,11 +80,15 @@ cluster_id,label,n_places,n_wolt_venues,weight,lat,lon,h3_r8
 78,Siipiweikot,6,0,6.6,60.1668,24.93061,881126d339fffff
 79,Grillikioski,9,0,10.8,60.16813,24.93983,881126d331fffff
 80,Phở Việt Vietnamese Kitchen,5,0,4.8,60.16768,24.93813,881126d339fffff
-81,Citycenter,80,1,82.9,60.16957,24.94163,881126d331fffff
-82,Friends & Brgrs,11,0,12.6,60.16967,24.94479,881126d331fffff
-83,Ravintola EMO,6,0,6.6,60.16618,24.94765,881126d331fffff
-84,Samrat,7,0,8.2,60.1668,24.94491,881126d331fffff
-85,Kauppakeskus Kluuvi,18,0,19.1,60.16958,24.94772,881126d331fffff
-86,Ho Khao,7,0,7.8,60.16573,24.94976,881126d331fffff
-87,Soppakeittiö,6,0,6.0,60.16619,24.95255,881126d337fffff
-88,Kämp Galleria,5,0,4.8,60.16818,24.94763,881126d331fffff
+81,Friends & Brgrs,11,0,12.6,60.16967,24.94479,881126d331fffff
+82,Ravintola EMO,6,0,6.6,60.16618,24.94765,881126d331fffff
+83,Samrat,7,0,8.2,60.1668,24.94491,881126d331fffff
+84,Kauppakeskus Kluuvi,18,0,19.1,60.16958,24.94772,881126d331fffff
+85,Ho Khao,7,0,7.8,60.16573,24.94976,881126d331fffff
+86,Soppakeittiö,6,0,6.0,60.16619,24.95255,881126d337fffff
+87,Kämp Galleria,5,0,4.8,60.16818,24.94763,881126d331fffff
+88,Citycenter,5,0,4.8,60.16933,24.94075,881126d331fffff
+89,Citycenter,24,0,24.6,60.17,24.94132,881126d331fffff
+90,Citycenter,12,1,15.9,60.16909,24.94134,881126d331fffff
+91,Pupu,6,0,4.2,60.16828,24.9425,881126d331fffff
+92,Citycenter,9,0,8.7,60.17106,24.94106,881126d331fffff

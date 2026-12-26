@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-26T05:00",
+ "fetched": "2026-12-26T07:19",
  "source": "OpenStreetMap via Overpass API",
  "license": "ODbL, \u00a9 OpenStreetMap contributors",
  "bbox_swne": [
@@ -8,5 +8,5 @@
   60.255,
   25.08
  ],
- "places": 2196
+ "places": 2198
 }

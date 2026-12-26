@@ -4,7 +4,7 @@
   "test_waits": 78,
   "models": {
     "old": {
-      "log_score": -3.75,
+      "log_score": -3.749,
       "log_score_se": 0.159,
       "brier_10min": 0.228
     },
